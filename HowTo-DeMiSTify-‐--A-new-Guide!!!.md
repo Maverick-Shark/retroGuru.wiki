@@ -19,18 +19,18 @@ First, fork a MiST core to your GitHub (bether if it has converted to SiDi128).
 * Add DeMiSTify as a submodule and change to a new branch:
 
 ```sh
-	# git branch demistified
-	# git checkout demistified
-	# git branch
-	* demistified
-	  master
+# git branch demistified
+# git checkout demistified
+# git branch
+* demistified
+  master
 ```
 
 * Add DeMiSTify as a submodule:
 
 ```sh
-	# cd /Cores/VIC20_MiST/
-	# git submodule add git@github.com:Maverick-Shark/DeMiSTify.git
+# cd /Cores/VIC20_MiST/
+# git submodule add git@github.com:Maverick-Shark/DeMiSTify.git
 ```
 
 * And update it
@@ -48,9 +48,9 @@ Submodule path 'mist-modules': checked out '544540d1f69b1cf087a3402242ad7419bfb8
 ```
 
 ```sh
-	# cd DeMiSTify/
-	# git submodule init
-	# git submodule update
+# cd DeMiSTify/
+# git submodule init
+# git submodule update
 ```
 
 ### Create or copy (from other existent project) site.mk file
@@ -60,8 +60,8 @@ This file contents all Quartus routes related with the project.
 * Copy site.mk file from other project to DeMiSTify folder:
 
 ```sh
-	# cd /Cores/VIC20_MiST/DeMiSTify/
-	# cp /Cores/site.mk .
+# cd /Cores/VIC20_MiST/DeMiSTify/
+# cp /Cores/site.mk .
 ```
 
 ### Create files.qip file (project.qip)
@@ -84,7 +84,7 @@ lines.
 * Edit files.qip file
 
 ```sh
-	# vi /Cores/VIC20_MiST/files.qip
+# vi /Cores/VIC20_MiST/files.qip
 ```
 And paste selected entries:
 ```sh
