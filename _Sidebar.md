@@ -1,1 +1,10 @@
-Retro-Wiki
+## Retro-Wiki
+
+## General
+
+## DeMiSTify
+* [HowTo DeMiSTify - A new Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-DeMiSTify-%E2%80%90--A-new-Guide)
+
+## Others
+* [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
+* [Install Ubuntu 22.04 on Win11 (WSL)](https://github.com/Maverick-Shark/retro/wiki/Install-Ubuntu-22.04-on-Win11-(WSL))
