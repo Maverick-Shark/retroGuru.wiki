@@ -1,6 +1,6 @@
 ## Install Ubuntu 22.04 on Win11 using WSL
 
-### Install WSL kernel
+### WSL kernel installation
 * Download the latest package (wsl_update_x64-msi file)
 ```sh
         https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi
