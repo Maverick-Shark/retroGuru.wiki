@@ -236,7 +236,7 @@ root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../rom_reconfig_ntsc.v .
 # vi /Cores/VIC20_MiST/demistify_config_pkg.vhd
 ```
 
-*And comment the following line (CLOCK_27 entry)
+* And comment the following line (CLOCK_27 entry)
 ```sh
 --CLOCK_27      :       IN STD_LOGIC_VECTOR(1 downto 0);        -- to match the guest core
 ```
