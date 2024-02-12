@@ -1,4 +1,4 @@
-## Install Ubuntu 22.04 on Win11 using WSL2
+## Install Ubuntu 22.04 on Win11 using WSL
 
 ### Links
 
