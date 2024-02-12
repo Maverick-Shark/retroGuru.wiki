@@ -1,5 +1,5 @@
 ##CP/M-86
-[HowTo](https://telegra.ph/CPM-86-How-To-09-07)
+* [HowTo](https://telegra.ph/CPM-86-How-To-09-07)
 
 ### Create a hard disk image
 
