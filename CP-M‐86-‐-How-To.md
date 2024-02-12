@@ -4,26 +4,17 @@
 ### Create a hard disk image
 
 * Tools: PCem and cpm86-1.1-xt.img
-
+```sh
 1. Create a new virtual pcxt [8088] IBM XT/4.77
-
 2. Create a 8Mb file (Power Shell):
-
 ```sh
         > fsutil file createnew cpm86-11_8Mb.img 8000000
-
 ```
-
-3. Start pcxt virtual machine selecting cpm86-1.1-xt.img at a:
-
-and the new 8Mb hdd file (cpm86-11_8Mb.img).
-
+3. Start pcxt virtual machine selecting cpm86-1.1-xt.img at a: and the new 8Mb hdd file (cpm86-11_8Mb.img).
 4. PCXT boot with CP/M-86 v1.1
-
 5. Run hdmaint to create a CP/M partition (Remeber to mark as bootable).
-
 6. Install CP/M-86 to the CP/M partition.
-
+```
 
 ### Commands:
 
