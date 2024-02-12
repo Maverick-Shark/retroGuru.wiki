@@ -71,19 +71,15 @@ and the new 8Mb hdd file (cpm86-11_8Mb.img).
 
 ```sh
         sysdisk d:
-
         hdinstal
         pip p:=a:*.*[rvw]
-
 ```
 
 ## Links-Software
 
-* CP/M-86 v1.1 for IBM PCXT
- - https://winworldpc.com/product/cp-m-86/1x
+* CP/M-86 v1.1 for IBM PCXT - https://winworldpc.com/product/cp-m-86/1x
 
-* CP/M OS
- - http://www.retroarchive.org/cpm/archive/unofficial/binary.html
+* CP/M OS - http://www.retroarchive.org/cpm/archive/unofficial/binary.html
 
 
 ### THE CP/M-86 SOFTWARE ARCHIVES *****
@@ -124,9 +120,7 @@ and the new 8Mb hdd file (cpm86-11_8Mb.img).
 
 ```sh
         360k raw to imd: (368,640 bytes)
-
         BIN2IMD <image.img> <image.imd> DM=5 N=40 SS=512 SM=1-9 /2
-
 ```
 
 
@@ -152,7 +146,6 @@ The 720 means a disk with 720 KB capacity. Now this will give you an equation wi
 
 ```sh
        720 = t * s * sz
-
 ```
 where z = tracks, s = sectors and sz = size of a sector.
 
@@ -161,46 +154,29 @@ The appropriate way to use mkfs.cpm and put it on an actual disk might be:
 
 ```sh
      > dd if=/dev/zero of=cpm.img bs=720k count=1
-
      > mkfs.cpm -f cpm86-720 cpm.img
-
      > dd if=cpm.img of=/dev/fd0D720 bs=16k
-
 ```
 
 ```sh
 # IBM CP/M-86
-
 # setfdprm /dev/fd1 sect=8 dtr=1 hd ssize=512 tpi=48
-
 diskdef ibmpc-514ds
-
       seclen 512
-
       tracks 80
-
       sectrk 8
-
       blocksize 2048
-
       maxdir 64
-
       skew 0
-
       boottrk 2
-
       os 2.2
-
       libdsk:format ibm320
-
 end
-
 ```
 
 
 ## Guides
-* Cokbook CP/M-86
- - http://www.primrosebank.net/computers/cpm/cpm_cookbook_user.htm
+* Cokbook CP/M-86 - http://www.primrosebank.net/computers/cpm/cpm_cookbook_user.htm
 
 
 ### CP/M-86
@@ -219,11 +195,8 @@ end
 
 ```sh
 PCem v17
-
 vDos
-
 > use d: c:\Warehouse
-
 ```
 
 
@@ -241,6 +214,5 @@ vDos
 
 
 ### Exploring CP/M for the PC
-
 
 * [#DOScember](https://www.youtube.com/hashtag/doscember) - Concurrent DOS, The Forgotten Multiuser / Multitasking DOS
