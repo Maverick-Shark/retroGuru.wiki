@@ -299,7 +299,6 @@ By:
 ```
 
 * Git master
-
 ```sh
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cd ../mist-modules/
 root@raider:/Cores/VIC20_MiST/mist-modules# git log
@@ -326,21 +325,21 @@ And run it.
 
 * Install make, gcc, build-essencial and ncurses lib
 ```sh
-        # apt install make
-        # apt install gcc
-        # apt install build-essential
-        # gcc --version
-        # apt -y install libncurses-dev
+# apt install make
+# apt install gcc
+# apt install build-essential
+# gcc --version
+# apt -y install libncurses-dev
 ```
 
 * Change environment (LANG)
 ```sh
-        # vi /etc/environment
+# vi /etc/environment
 ```
 add these lines...
 ```sh
-LANG=en_US.utf-8
-LC_ALL=en_US.utf-8
+        LANG=en_US.utf-8
+        LC_ALL=en_US.utf-8
 ```
 
 Alternatively,
