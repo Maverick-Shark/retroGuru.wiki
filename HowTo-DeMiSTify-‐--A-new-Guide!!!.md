@@ -82,13 +82,11 @@ lines.
 ```
 
 * Edit files.qip file
-
 ```sh
 # vi /Cores/VIC20_MiST/files.qip
 ```
 
 * And paste selected entries
-
 ```sh
 set_global_assignment -name VERILOG_FILE ../build_id.v
 set_global_assignment -name QIP_FILE ../T65/T65.qip
@@ -124,12 +122,11 @@ set_global_assignment -name QIP_FILE rom_reconfig_pal.qip
 set_global_assignment -name QIP_FILE rom_reconfig_ntsc.qip
 ```
 
-NOTE: Remember to put the correct path (i.e. adding '../')
+NOTE: Remember to put the correct path (i.e. adding '../').
 
 ### Create Firmware folder
 
 * Create firmware folder and two important files that need to be present (config.h and overrides.c)
-
 ```sh
 root@raider:/Cores/VIC20_MiST# mkdir firmware
 root@raider:/Cores/VIC20_MiST# :> firmware/config.h
@@ -139,7 +136,6 @@ root@raider:/Cores/VIC20_MiST# :> firmware/overrides.c
 ### Makefile file
 
 * Copy template files
-
 ```sh
 root@raider:/Cores/VIC20_MiST# cp DeMiSTify/templates/Makefile .
 root@raider:/Cores/VIC20_MiST# cp DeMiSTify/templates/project_files.rtl .
@@ -148,7 +144,6 @@ root@raider:/Cores/VIC20_MiST# cp DeMiSTify/templates/demistify_config_pkg.vhd .
 ```
 
 * Edit Makefile file
-
 ```sh
 root@raider:/Cores/VIC20_MiST# vi Makefile
 # PROJECT=project
@@ -192,13 +187,11 @@ build_id.tcl
 ```
 
 ### Compile firmware
-
 ```sh
 root@raider:/Cores/VIC20_MiST# make firmware
 ```
 
 ### Board folder
-
 ```sh
 root@raider:/Cores/VIC20_MiST# ls -l DeMiSTify/Board/poseidon-ep4cgx150/
 ```
@@ -207,7 +200,6 @@ root@raider:/Cores/VIC20_MiST# ls -l DeMiSTify/Board/poseidon-ep4cgx150/
 ```sh
 root@raider:/Cores/VIC20_MiST# make BOARD=poseidon-ep4cgx150 init
 ```
-
 ```sh
 root@raider:/Cores/VIC20_MiST# cd poseidon-ep4cgx150
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150#
@@ -251,24 +243,24 @@ root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../rom_reconfig_ntsc.v .
 
 * Edit vic20.sv file and change module entry
 ```sh
-#vi /Cores/VIC20_MiST/vic20.sv
+# vi /Cores/VIC20_MiST/vic20.sv
 ```
 Change:
 ```sh
-   module vic20_mist
+        module vic20_mist
 ```
 By:
 ```sh
--> module guest_top
+        module guest_top
 ```
 ```sh
 root@raider:/Cores/VIC20_MiST# cd poseidon-ep4cgx150
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150#
 ```
 
-## Create top.qip file
+### Create top.qip file
 ```sh
-root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# vi top.qip
+# vi /Cores/VIC20_MiST/poseidon-ep4cgx150/top.qip
 set_global_assignment -name QIP_FILE pll27.qip
 set_global_assignment -name QIP_FILE pll_vic20.qip
 set_global_assignment -name QIP_FILE pll_reconfig.qip
@@ -277,7 +269,6 @@ set_global_assignment -name QIP_FILE rom_reconfig_ntsc.qip
 ```
 
 ### Modify all pll .vhd files (clk and frequency)
-
 ```sh
 # vi /Cores/VIC20_MiST/poseidon-ep4cgx150/pll27.vhd
 ```
@@ -310,15 +301,15 @@ By:
 * Git master
 
 ```sh
-/Cores/VIC20_MiST/poseidon-ep4cgx150# cd ../mist-modules/
-/Cores/VIC20_MiST/mist-modules# git log
-/Cores/VIC20_MiST/mist-modules# git checkout master
+root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cd ../mist-modules/
+root@raider:/Cores/VIC20_MiST/mist-modules# git log
+root@raider:/Cores/VIC20_MiST/mist-modules# git checkout master
 ```
 
 ### Open the project (file .qpf) in Quartus
 
 ```sh
-\Cores\VIC20_MiST\poseidon-ep4cgx150\vic-20_poseidon-ep4cgx150.qpf
+        \Cores\VIC20_MiST\poseidon-ep4cgx150\vic-20_poseidon-ep4cgx150.qpf
 ```
 
 And run it.
