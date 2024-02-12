@@ -1,1 +1,1 @@
-## Welcome to retro-Wiki!
+## Welcome to Retro-Pedia!
