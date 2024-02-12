@@ -315,6 +315,8 @@ And run it.
 
 ### That's all folks!!!
 
+### Script
+[DeMiSTify-Vic20.sh](https://github.com/Maverick-Shark/retro/blob/retro/scripts/DeMiSTify-Vic20.sh)
 
 ### Notes
 
