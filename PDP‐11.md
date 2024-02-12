@@ -123,7 +123,6 @@ NOTAS:
 
 * Controladra rh11, disco db0
 
-
 * Cuando pide fecha, es en el formato "00:00 01-jan-1980"
 
 
@@ -150,9 +149,9 @@ $ set def sys$login
 
 * https://t.me/pdp11_az
 
-* [Maxiol](https://forum.maxiol.com/index.php?showtopic=5118&st=0&p=51847&#entry51847)
+* [Maxiol Forum](https://forum.maxiol.com/index.php?showtopic=5118&st=0&p=51847&#entry51847)
 
-* [Web](http://hobot.pdp-11.ru/BKGAMES/IMG/)
+* [Web BKGAMES](http://hobot.pdp-11.ru/BKGAMES/IMG/)
 
 * PDP11-GUI - https://github.com/j-hoppe/PDP11GUI/releases
 
