@@ -165,6 +165,4 @@ http://hobot.pdp-11.ru/BKGAMES/IMG/)
 
 * File System Exchange, a utility to access data stored in disk images
 
-* simh (emulador)
-
-http://decuser.blogspot.com/2015/12/tutorial-setting-up-rt-11-v53-on-simh.html
+* simh (emulador) - http://decuser.blogspot.com/2015/12/tutorial-setting-up-rt-11-v53-on-simh.html
