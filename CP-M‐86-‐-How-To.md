@@ -29,19 +29,21 @@
 
 ### Step by step:
 ```sh
-1. Boot: PC-DOS from floppy
-2. SpeedStor: low level formatting (LLF) and MediaAnalysis
-3. Fdisk: create (only) 1st partition (4MB)
-   · I use this partition for test purposes under DOS. Later you only have to reset the boot flag with FDISK or HDMAINT!. The boot manager XFDISK unfortunately only works with a 286 or higher.
-4. Format: format c: /s
-5. Boot: CP/M-86 (V1.10) from floppy
-6. Hdmaint: create 2nd partition (243 cyl, 8.192 KB); more is not supported by CP/M-86
-7. Boot: CP/M-86 (V1.10) from floppy
-8. Copy CPM.SYS to fixed disk with PIP
-9. Hdmaint: make 2nd partition bootable
+ 1. Boot: PC-DOS from floppy
+ 2. SpeedStor: low level formatting (LLF) and MediaAnalysis
+ 3. Fdisk: create (only) 1st partition (4MB)
+    · I use this partition for test purposes under DOS.
+    · Later you only have to reset the boot flag with FDISK or HDMAINT!.
+    ·  The boot manager XFDISK unfortunately only works with a 286 or higher.
+ 4. Format: format c: /s
+ 5. Boot: CP/M-86 (V1.10) from floppy
+ 6. Hdmaint: create 2nd partition (243 cyl, 8.192 KB); more is not supported by CP/M-86
+ 7. Boot: CP/M-86 (V1.10) from floppy
+ 8. Copy CPM.SYS to fixed disk with PIP
+ 9. Hdmaint: make 2nd partition bootable
 10. Copy all files and programs to the fixed disk using ...
-.  . .. 22Disk on my (other) PC
-.  . .. serial file transfer
+    .  . .. 22Disk on my (other) PC
+    .  . .. serial file transfer
 ```
 
 ### Install Digital Research Concurrent DOS 4.1
