@@ -21,12 +21,9 @@ For convenience, I’m putting up my base image of 2.11BSD here. It’s installe
 
 * rldisk.dsk - Prueba de una imagen RAW multidisco con 4 discos SCSI.
 
-* Instrucciones:
+* Instrucciones: Grabar esta imagen en una tarjeta microSD e insertarla en la ranura secundaria de la MiSTer!!
 
-Grabar esta imagen en una tarjeta microSD e insertarla en la ranura secundaria de la MiSTer!!
-
-NOTA: Con balena etcher se graba bien
-.
+NOTA: Con balena etcher se graba bien!!
 
 ### Controladora RL11 y PDP-11 Model 70 (o Model 20)
 
@@ -36,16 +33,12 @@ NOTA: Con balena etcher se graba bien
 
 NOTAS:
 
-
 * Antes de arrancar con el comando boot, en el monitor, prueba el comando "ZZ"
- que hace un test de CPU y de RAM. Asi probamos si la SDTRAM es compatible con el Core.
+ que hace un test de CPU y de RAM. Así probamos si la SDRAM (que tiene la MiSTer) es compatible con el Core.
 
-
-* El core arranca con el hello world en vt100
- y deveulve el prompt.
+* El core arranca con el hello world en vt100 y deveulve el prompt.
 
 * Ahí se lanza el comando ZZ.
-
 
 * Si la pantalla muestra la secuencia del End Pass es que detecta la SDRAM.
 
@@ -54,12 +47,11 @@ NOTAS:
 
 ### Controladora en RL11 y PDP11 Model 70 (desde el OSD) o model 20.
 
-1. Poner DL0 en el prompt.
+1. Poned DL0 en el prompt.
 
 2. Muestra el :boot, y hacer un ENTER.
 
-
-3. Probar también con DL1
+3. Probad también con DL1
 
 
 ### NOTA sobre las MiSTer y las microSD no SDHC:
