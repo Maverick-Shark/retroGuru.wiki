@@ -4,7 +4,7 @@
 ### Create a hard disk image
 
 * Tools: PCem and cpm86-1.1-xt.img
-```sh
+
 1. Create a new virtual pcxt [8088] IBM XT/4.77
 2. Create a 8Mb file (Power Shell):
 ```sh
@@ -14,13 +14,11 @@
 4. PCXT boot with CP/M-86 v1.1
 5. Run hdmaint to create a CP/M partition (Remeber to mark as bootable).
 6. Install CP/M-86 to the CP/M partition.
-```
 
 ### Commands:
 
 ```sh
         PIP C:=A:*.*[rvw]
-
 ```
 
 ### Links:
@@ -30,33 +28,21 @@
 
 
 ### Step by step:
-
+```sh
 1. Boot: PC-DOS from floppy
-
 2. SpeedStor: low level formatting (LLF) and MediaAnalysis
-
 3. Fdisk: create (only) 1st partition (4MB)
-
-  · I use this partition for test purposes under DOS. Later you only have to reset the boot flag with FDISK or HDMAINT!. The boot manager XFDISK unfortunately only works with a 286 or higher.
-
+   · I use this partition for test purposes under DOS. Later you only have to reset the boot flag with FDISK or HDMAINT!. The boot manager XFDISK unfortunately only works with a 286 or higher.
 4. Format: format c: /s
-
 5. Boot: CP/M-86 (V1.10) from floppy
-
 6. Hdmaint: create 2nd partition (243 cyl, 8.192 KB); more is not supported by CP/M-86
-
 7. Boot: CP/M-86 (V1.10) from floppy
-
 8. Copy CPM.SYS to fixed disk with PIP
-
 9. Hdmaint: make 2nd partition bootable
-
 10. Copy all files and programs to the fixed disk using ...
-
 .  . .. 22Disk on my (other) PC
-
 .  . .. serial file transfer
-
+```
 
 ### Install Digital Research Concurrent DOS 4.1
 
