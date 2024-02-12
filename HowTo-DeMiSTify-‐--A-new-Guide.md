@@ -162,7 +162,7 @@ root@raider:/Cores/VIC20_MiST# ls -l *.tcl
 
 ```sh
 # vi /Cores/VIC20_MiST/project_files.rtl
-```sh
+```
 Change:
 ```sh
 project.qip
