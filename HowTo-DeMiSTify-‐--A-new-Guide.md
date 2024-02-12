@@ -320,7 +320,7 @@ And run it.
 
 ### Notes
 
-* Thanks to Somhic and Rampa for sharing their knowledge!!!
+* Thanks to [Somhic](https://github.com/somhi) and [Rampa](https://github.com/rampa069) for sharing their knowledge!!!
 
 * The Best Guide
 [DeMiSTifying-a-MiST-core](https://github.com/somhi/DeMiSTify/wiki/DeMiSTifying-a-MiST-core)
