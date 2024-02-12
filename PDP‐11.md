@@ -1,0 +1,170 @@
+### Core (by Rampa)
+
+* https://github.com/MiSTer-Enhanced/PDP2011_MiSTer
+
+
+### PDP2011 (CYC1000)
+
+* https://pdp2011.sytse.net/wordpress/download/
+
+
+### Disk image
+
+For convenience, I’m putting up my base image of 2.11BSD here. It’s installed according to the page under the HOWTO section, and patches have been applied up to #469.
+
+* [211bsd-rp06.dsk.gz](https://pdp2011.sytse.net/wordpress/wp-content/uploads/2020/11/211bsd-rp06.dsk_.gz)
+
+
+
+### PDP2011 (core by Rampa)- HowTo
+
+
+* rldisk.dsk - Prueba de una imagen RAW multidisco con 4 discos SCSI.
+
+* Instrucciones:
+
+Grabar esta imagen en una tarjeta microSD e insertarla en la ranura secundaria de la MiSTer!!
+
+NOTA: Con balena etcher se graba bien
+.
+
+### Controladora RL11 y PDP-11 Model 70 (o Model 20)
+
+* Arrancad con DB0, DB1, DB2
+
+* Después de cambiar cualquier cosa en el OSD, hacer un RESET !!! (desde el OSD de la MiSTer).
+
+NOTAS:
+
+
+* Antes de arrancar con el comando boot, en el monitor, prueba el comando "ZZ"
+ que hace un test de CPU y de RAM. Asi probamos si la SDTRAM es compatible con el Core.
+
+
+* El core arranca con el hello world en vt100
+ y deveulve el prompt.
+
+* Ahí se lanza el comando ZZ.
+
+
+* Si la pantalla muestra la secuencia del End Pass es que detecta la SDRAM.
+
+* Se sale haciendo un RESET (desde el SD de la MiSTer), nunca acaba.
+
+
+### Controladora en RL11 y PDP11 Model 70 (desde el OSD) o model 20.
+
+1. Poner DL0 en el prompt.
+
+2. Muestra el :boot, y hacer un ENTER.
+
+
+3. Probar también con DL1
+
+
+### NOTA sobre las MiSTer y las microSD no SDHC:
+
+* Estas microSD (pequeñas de 1GB o 2GB) deberían dejar un led encendido diciendo que no son SDHC.
+
+* Los 3 leds son bifuncion.
+
+* El primero te dice si es SDHC y lecturas de disco,
+
+* El segundo si hay SD inserrtada y escrituras,
+* y el
+ tercero una suma de la transmision y recepcion de los dos terminales...
+
+
+
+### Imagen Basik
+
+
+* minic_basik_rk.dsk (Basik con gráficos)
+* Para controladora rk11, Model 70 y vt105 en el OSD.
+
+1. Tostar en una microSD
+
+2. Arrancar con DK0 (o DK)
+
+3. Y ejecutar rwiki
+
+4. También ejecucar: run menu (ahí salen cositas, un menu!!!)
+.
+
+
+### Imagen 211bsp
+
+* 211bsd_rp06.dsk (Unix)
+* Para Controladora RH11
+
+* Cuando te deje en RL primer prompt, Ctrl-D para arrancar el multiusuario.
+
+
+* Arranca con DB0
+ y devuelve el prompt
+
+
+* Al darle al un INTRO, hace el boot
+.
+
+* Muestra alertas de no autoconfig routines.
+
+
+* Al terminar, devuelve el prompt #
+
+* Cuando saque el #, -> Ctrl+D
+
+* Y hace un fast boot hasta mostrar el login:
+
+* Que es: root (sin password)
+
+
+### Imagen rsx11m6.dsk
+
+* Controladra rh11, disco db0
+
+
+* Cuando pide fecha, es en el formato "00:00 01-jan-1980"
+
+
+* Haz hello y entra como system y pwd system
+
+* Así serás administrador
+
+
+* Luego:
+
+
+```sh
+> set term cli=dcl
+$ set def sys$login
+
+```
+
+### Imagen games_rl.dsk
+
+* Es un disco RL
+
+
+### Links
+
+* https://t.me/pdp11_az
+
+* [Maxiol](https://forum.maxiol.com/index.php?showtopic=5118&st=0&p=51847&#entry51847)
+
+* [Web](
+http://hobot.pdp-11.ru/BKGAMES/IMG/)
+
+* https://github.com/j-hoppe/PDP11GUI/releases
+
+
+
+### Tools
+
+* FSX (FSX-master)
+
+* File System Exchange, a utility to access data stored in disk images
+
+* simh (emulador)
+
+http://decuser.blogspot.com/2015/12/tutorial-setting-up-rt-11-v53-on-simh.html
