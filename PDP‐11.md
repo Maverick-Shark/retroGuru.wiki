@@ -152,10 +152,9 @@ $ set def sys$login
 
 * [Maxiol](https://forum.maxiol.com/index.php?showtopic=5118&st=0&p=51847&#entry51847)
 
-* [Web](
-http://hobot.pdp-11.ru/BKGAMES/IMG/)
+* [Web](http://hobot.pdp-11.ru/BKGAMES/IMG/)
 
-* https://github.com/j-hoppe/PDP11GUI/releases
+* PDP11-GUI - https://github.com/j-hoppe/PDP11GUI/releases
 
 
 
