@@ -322,7 +322,7 @@ And run it.
 
 * Thanks to [Somhic](https://github.com/somhi) and [Rampa](https://github.com/rampa069) for sharing their knowledge!!!
 
-* The Best Guide
+* The Best Guide (by Somhic)
 [DeMiSTifying-a-MiST-core](https://github.com/somhi/DeMiSTify/wiki/DeMiSTifying-a-MiST-core)
 
 * Install make, gcc, build-essencial and ncurses lib
