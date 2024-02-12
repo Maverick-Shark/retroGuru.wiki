@@ -1,66 +1,33 @@
-## Links
-
-### Gadgets
-
-[Dual/Quad SATA Hat for Raspberry Pi](https://shop.allnetchina.cn/collections/sata-hat/products/dual-sata-hat-open-frame-for-raspberry-pi-4?variant=31200524697702) 
-
-
-
 ### Game and Watch
-
-[EOL - Hilo Game and Watch Super Mario](https://www.elotrolado.net/hilo_game-watch-super-mario_2391666_s1550#p1751675504)
-
-[Guia Retro-Go en la GnW](https://telegra.ph/Retro-Go-on-GnW-08-16)
-
-[GitHub - Game and Watch Retro-Go (kbeckmann)](https://github.com/kbeckmann/game-and-watch-retro-go)
-
-[GitHub - LCD Game Shrinker (bzhxx)](https://github.com/bzhxx/LCD-Game-Shrinker)
-
-[GitHub - Game and Watch Patch (Brian Pugh)](https://github.com/BrianPugh/game-and-watch-patch)
-
-[Game and Watch - Soft](https://www.schuerewegen.tk/gnw/) 
-
+* [EOL - Hilo Game and Watch Super Mario](https://www.elotrolado.net/hilo_game-watch-super-mario_2391666_s1550#p1751675504)
+* [Guia Retro-Go en la GnW](https://telegra.ph/Retro-Go-on-GnW-08-16)
+* [GitHub - Game and Watch Retro-Go (kbeckmann)](https://github.com/kbeckmann/game-and-watch-retro-go)
+* [GitHub - LCD Game Shrinker (bzhxx)](https://github.com/bzhxx/LCD-Game-Shrinker)
+* [GitHub - Game and Watch Patch (Brian Pugh)](https://github.com/BrianPugh/game-and-watch-patch)
+* [Game and Watch - Soft](https://www.schuerewegen.tk/gnw/) 
 
 ### GnW - HowTo
-
 * https://telegra.ph/GnW-Retro-Go-07-25
-
 * https://telegra.ph/Retro-Go-on-GnW-08-16
 * https://telegra.ph/instalandp-retro-go-en-GnW-06-17 (Old)
 
-
 ## FPGAs - Cores
-
 * https://github.com/RW-FPGA-devel-Team
-
 * [https://github.com/MiSTer-Enhanced/](https://github.com/MiSTer-Enhanced/PDP2011_MiSTer)
-
 * https://github.com/Kyp069
-
 * https://github.com/somhi
-
 * https://github.com/DeMistified
 
-
 ## ZXTres
-
 * [GitHub ZXTres](https://github.com/zxtres)
-
 * Wiki: [https://github.com/zxtres/Wiki_ZXTres](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11)
-
 * [Cores](http://github.com/zxtres/cores)
-
 * [OpenOCD](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11)
 
 * [Pinout](https://github.com/zxdos/sources/blob/master/Pinouts_FPGAs.xls)
-
 * [Docu](https://telegra.ph/ZXTres-07-27)
-
 * [Manual](https://github.com/zxdos/zxuno/blob/zxtres_manual/doc/src/Manual%20de%20ZXTRES.adoc)
-
 * [Partición +3DOS](http://retrowiki.es/viewtopic.php?style=1&t=200036182)
-
-
 
 ## MiSTer
 * [GitHub - Mister devel](https://github.com/MiSTer-devel) 
@@ -75,110 +42,68 @@
 
 
 ### MiSTer - Unstable nightlies *****
-
 * https://github.com/MiSTer-unstable-nightlies/
 
-
 ### MiSTer - Manual
-
 * https://github.com/adreeve/MiSTerManual/blob/main/MISTer%20Manual.pdf
 
-
 ### MiSTer - Bible
-
 * https://boogermann.github.io/Bible_MiSTer/
 
-
 ### RW - RetroWiki FPGA Devel Team
-
 * https://github.com/RW-FPGA-devel-Team
-
 
 ### MiSTer - TOSEC Gamepacks Collection for MiSTer
 * https://archive.org/download/htgdb-gamepacks/
 
-
 ### MiSTer - Mac Plus Pack for FPGAs
-
 * https://archive.org/details/macpack-20210619
 
-
-
 ### C128 - MiSTer
-
 * https://github.com/eriks5/C128_MiSTer
-
 * https://github.com/eriks5/C128_MiSTer/releases
 
-
-
 ### GnW MiSTer
-
 * https://github.com/MiSTer-devel/GnW_MiSTer/tree/master/releases
-
 * https://misterfpga.org/viewtopic.php?t=415&start=180
 
-
 ### GnW MiSTer Games
-
 * https://archive.org/details/gnw-games
 
-
 ### PCXT MiSTer
-
 * https://github.com/MiSTer-devel/PCXT_MiSTer#quick-start
 
-
 ### ZX MiSTer - Kyp069
-
 * https://github.com/Kyp069/zx48-MiSTer
 
-
 ### MSX1 Molekula MiSTer
-
 * https://github.com/tdlabac/MSX1_MiSTer/tree/main/releases
-
 * https://github.com/MiSTer-devel/MSX1_MiSTer/tree/MSX2test/releases
 
-
 ### MSX1 ROMs - Philips VG 8020
-
 * https://www.planetemu.net/roms/msx-bios
 
-
 ### M$ y MSX-DOS = CP/M 2.2
-
 * https://telegra.ph/M-y-MSX-DOS--CPM-22-05-22
 
 ### MSX2 Core
 * https://github.com/MiSTer-devel/MSX1_MiSTer/blob/MSX2/releases/MSX1_20230203.rbf
 
-
 ### MSX-DOS - Biblioteca de Programas
-
 * http://msx2.org/Biblioteca/Programas%20MSX/MSX-DOS/
 
-
 ### Core MSX1 para ZXUno
-
 * https://www.zxuno.com/forum/viewtopic.php?t=2080
 
-
 ### Sparc MiSTer
-
 * https://temlib.org/pub/mister/SS/
 
-
 ## QEmu - Emaculation
-
 * https://github.com/mcayland/qemu
-
 * https://www.emaculation.com/forum/viewforum.php?f=37&sid=a00fd7f3b883880b277b3c3bf89af788
 
 ### Networking
-
 * https://www.emaculation.com/doku.php/ppc-osx-on-qemu-for-windows#networking
-
 
 ## DeMiSTify
 
@@ -193,30 +118,22 @@
 
 
 ## Atlas
-
 * https://gitlab.com/fpga-boards/atlas-pico-multicore-adapter
-
 * https://github.com/wuxx/icesugar
 
 ### Atlas - RGB LCD
-
 * https://www.sudomod.com/wiki/index.php/GBZ_Screen
-
 * https://pukepals.com/2014/11/02/sega-nomad-tft-display-mod/
 
 
 ## De10-Lite
 
 ### De10-Lite - pinouts
-
 * https://github.com/DECAfpga/DECA_board/blob/main/Deca_pinout/Pinouts_FPGAs.ods
-
 * [Bus I2C](https://telegra.ph/Bus-I2C---Comunicaci%C3%B3n-RPI-y-Arduino-11-30)
 
 ### De10-Lite - Defender
-
 * https://github.com/w3arycod3r/fpga-defender
-
 * To Flash:
 
 ```sh
@@ -230,30 +147,19 @@ Click Start
 ```
 
 ## Analogue Pocket
-
 * [Cores](https://github.com/spiritualized1997)
-
 * [Other cores](https://github.com/nullobject/openfpga-tecmo/releases/)
-
 * Supervisión: https://github.com/opengateware/console-supervision
-
 * GnW: https://github.com/agg23/fpga-gameandwatch/
 
-
 - HowTo: https://youtu.be/s7Wcoos7n4s
-
 - Pocket Cores: [Pocket Cores – Strt-Slct](https://strt-slct.com/openfpga/)
 
-
 ### GamePacks
-
 * https://archive.org/download/htgdb-gamepacks
 
-
 ### Juegos
-* Aleste 3 para Game Gear
-
-https://www.retroplayingbcn.es/2023/07/disponible-aleste-3-para-la-sega-game.html
+* [Aleste 3 para Game Gear](https://www.retroplayingbcn.es/2023/07/disponible-aleste-3-para-la-sega-game.html)
 
 
 ## PDP11
@@ -455,7 +361,7 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 * https://pickledlight.blogspot.com/p/commodore-64-guides.html
 
 
-##C128
+## C128
 ### C128 - Software
 
 * https://commodore.software/home/commodore-128-software
@@ -500,7 +406,7 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 
 ```
 
-##Vic20
+## Vic20
 ### Vic20 - Downloads
 
 * https://www.uber-leet.com/?page=commodorevic20
@@ -526,7 +432,7 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 
 * Pet Rescue: http://plus4world.powweb.com/software/Pets_Rescue
 
-##Amiga
+## Amiga
 
 ### Amiga - [4GB CompactFlash card-image for Amiga](https://web.archive.org/web/20190125144343/http://www.dig-id.de/?p=277)
 
@@ -626,7 +532,7 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 * [Juegos Clasicos Basicos MsDOS]
 (https://t.me/joinchat/WEUr4etRgq1cyXol)
 
-## Rasoberry Pi
+## Raspberry Pi
 ### Raspberry Pi - Pi1541
 
 * [Project](https://cbm-pi1541.firebaseapp.com/)
@@ -635,11 +541,9 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 
 * Setup - [Setup and first use of Pi1541 (8bithardware.wixsite.com)](https://8bithardware.wixsite.com/website/post/setup-and-first-use-of-pi1541)
 
-
 ### Raspberry Pi - BMC64
 
 * [BMC64 (accentual.com)](https://accentual.com/bmc64/)
-
 
 ### Raspberry Pi - mt32 
 
@@ -650,9 +554,10 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 
 * https://rpilocator.com/
 
+### Raspberry Pi - Gadgets
+* [Dual/Quad SATA Hat for Raspberry Pi](https://shop.allnetchina.cn/collections/sata-hat/products/dual-sata-hat-open-frame-for-raspberry-pi-4?variant=31200524697702) 
 
 ## HP 48G
-
 * [HP Museum - General Forum](https://www.hpmuseum.org/forum/forum-4-page-35.html)
 
 * [HPCalc.org](https://www.hpcalc.org/)
