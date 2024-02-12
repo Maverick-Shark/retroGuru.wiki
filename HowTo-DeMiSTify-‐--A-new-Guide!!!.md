@@ -8,7 +8,7 @@ In this guide, we'll DeMiSTify a Vic-20 core to Poseidon FPGA system.
 
 First, fork a MiST core to your GitHub (bether if it has converted to SiDi128).
 
-* Clone forked project choosing SSH link: 
+* Clone forked project choosing SSH link
 
 ```sh
 # cd /Cores
@@ -16,7 +16,7 @@ First, fork a MiST core to your GitHub (bether if it has converted to SiDi128).
 # cd VIC20_MiST/
 ```
 
-* Add DeMiSTify as a submodule and change to a new branch:
+* Add DeMiSTify as a submodule and change to a new branch
 
 ```sh
 # git branch demistified
@@ -26,7 +26,7 @@ First, fork a MiST core to your GitHub (bether if it has converted to SiDi128).
   master
 ```
 
-* Add DeMiSTify as a submodule:
+* Add DeMiSTify as a submodule
 
 ```sh
 # cd /Cores/VIC20_MiST/
@@ -57,18 +57,18 @@ Submodule path 'mist-modules': checked out '544540d1f69b1cf087a3402242ad7419bfb8
 
 This file contents all Quartus routes related with the project.
 
-* Copy site.mk file from other project to DeMiSTify folder:
+* Copy site.mk file from other project to DeMiSTify folder
 
 ```sh
 # cd /Cores/VIC20_MiST/DeMiSTify/
 # cp /Cores/site.mk .
 ```
 
-### Create files.qip file (project.qip)
+### Create files.qip file (like project.qip)
 
 * Open .qsf file (preferably *_SiDi128.qsf) and select and copy all set_global_assignment entries related with VERILOG, SYSTEMVERILOG and QIP files (MiST project files), then paste to files.qip as a new file.
 
-* Look for:
+* Look for
 ```sh
 	set_global_assignment -name VERILOG_FILE <.v>
 	set_global_assignment -name SYSTEMVERILOG_FILE <.sv>
@@ -76,7 +76,7 @@ This file contents all Quartus routes related with the project.
 ```
 lines.
 
-* Route file
+* File path
 ```sh
 	/Cores/VIC20_MiST/vic20_SiDi128.qsf
 ```
@@ -86,7 +86,9 @@ lines.
 ```sh
 # vi /Cores/VIC20_MiST/files.qip
 ```
-And paste selected entries:
+
+* And paste selected entries
+
 ```sh
 set_global_assignment -name VERILOG_FILE ../build_id.v
 set_global_assignment -name QIP_FILE ../T65/T65.qip
@@ -122,9 +124,11 @@ set_global_assignment -name QIP_FILE rom_reconfig_pal.qip
 set_global_assignment -name QIP_FILE rom_reconfig_ntsc.qip
 ```
 
+NOTE: Remember to put the correct path (i.e. adding '../')
+
 ### Create Firmware folder
 
-* Create firmware folder and two important files that need to be present (config.h and overrides.c):
+* Create firmware folder and two important files that need to be present (config.h and overrides.c)
 
 ```sh
 root@raider:/Cores/VIC20_MiST# mkdir firmware
@@ -132,7 +136,9 @@ root@raider:/Cores/VIC20_MiST# :> firmware/config.h
 root@raider:/Cores/VIC20_MiST# :> firmware/overrides.c
 ```
 
+### Makefile file
 
+* Copy template files
 
 ```sh
 root@raider:/Cores/VIC20_MiST# cp DeMiSTify/templates/Makefile .
@@ -140,6 +146,8 @@ root@raider:/Cores/VIC20_MiST# cp DeMiSTify/templates/project_files.rtl .
 root@raider:/Cores/VIC20_MiST# cp DeMiSTify/templates/project_defs.tcl .
 root@raider:/Cores/VIC20_MiST# cp DeMiSTify/templates/demistify_config_pkg.vhd .
 ```
+
+* Edit Makefile file
 
 ```sh
 root@raider:/Cores/VIC20_MiST# vi Makefile
@@ -153,15 +161,33 @@ root@raider:/Cores/VIC20_MiST# ls -l *.tcl
 -rw-r--r-- 1 root root  102 Feb  1 18:21 project_defs.tcl
 ```
 
+### Edit project_files.rtl file
+
+* Change project.qip file by files.qip
+
 ```sh
-root@raider:/Cores/VIC20_MiST# vi project_files.rtl
-# project.qip
+# vi /Cores/VIC20_MiST/project_files.rtl
+```sh
+Change:
+```sh
+project.qip
+```
+By:
+```sh
 files.qip
 ```
 
+* Remove all lines below line 15 if not used or it will give error
 ```sh
+# or:  standard firmware
+# DeMiSTify/controller/firmware_std.qip
+
 # Pre-flow scripts
 # rtl/build_id.tcl
+```
+
+* And add build_id.tcl (or build_id_altera.tcl) entry at the end of file
+```sh
 build_id.tcl
 ```
 
@@ -177,6 +203,7 @@ root@raider:/Cores/VIC20_MiST# make firmware
 root@raider:/Cores/VIC20_MiST# ls -l DeMiSTify/Board/poseidon-ep4cgx150/
 ```
 
+* Make init
 ```sh
 root@raider:/Cores/VIC20_MiST# make BOARD=poseidon-ep4cgx150 init
 ```
@@ -187,7 +214,6 @@ root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150#
 ```
 
 * Copy all pll related files to the board folder
-
 ```sh
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../pll_vic20.qip .
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../pll_vic20.v .
@@ -200,7 +226,6 @@ root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../pll27.vhd .
 ```
 
 * Copy all memory controllers related files to the board folder
-
 ```sh
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../rom_reconfig_pal.qip .
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../rom_reconfig_pal.v .
@@ -208,17 +233,18 @@ root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../rom_reconfig_ntsc.qip .
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../rom_reconfig_ntsc.v .
 ```
 
-* Copy all memory controllers related files to the board folder
-
+* Copy SYSTEMVERILOG file (.sv)
 ```sh
-root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../DeMiSTify/templates/poseidon-ep4cgx150/poseidon_top.sv .
+# cd /Cores/VIC20_MiST/poseidon-ep4cgx150
+# cp ../DeMiSTify/templates/poseidon-ep4cgx150/poseidon_top.sv .
 ```
 
 * Edit demistify_config_pkg.vhd file
 ```sh
 # vi /Cores/VIC20_MiST/demistify_config_pkg.vhd
 ```
-And comment the following line (CLOCK_27 entry):
+
+*And comment the following line (CLOCK_27 entry)
 ```sh
 --CLOCK_27      :       IN STD_LOGIC_VECTOR(1 downto 0);        -- to match the guest core
 ```
@@ -239,6 +265,8 @@ By:
 root@raider:/Cores/VIC20_MiST# cd poseidon-ep4cgx150
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150#
 ```
+
+## Create top.qip file
 ```sh
 root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# vi top.qip
 set_global_assignment -name QIP_FILE pll27.qip
@@ -248,10 +276,12 @@ set_global_assignment -name QIP_FILE rom_reconfig_pal.qip
 set_global_assignment -name QIP_FILE rom_reconfig_ntsc.qip
 ```
 
+### Modify all pll .vhd files (clk and frequency)
+
 ```sh
-root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# vi pll27.vhd
+# vi /Cores/VIC20_MiST/poseidon-ep4cgx150/pll27.vhd
 ```
-Change:
+And change:
 ```sh
         clk0_divide_by => 27,
         inclk0_input_frequency => 37037,
@@ -262,9 +292,9 @@ By:
         inclk0_input_frequency => 20000,
 ```
 
-* Edit pll_vic20.v file:
+* Edit pll_vic20.v file
 ```sh
-/Cores/VIC20_MiST/poseidon-ep4cgx150# vi pll_vic20.v
+# vi /Cores/VIC20_MiST/poseidon-ep4cgx150/pll_vic20.v
 ```
 And change:
 ```sh
@@ -277,7 +307,7 @@ By:
         altpll_component.inclk0_input_frequency = 20000,
 ```
 
-* 
+* Git master
 
 ```sh
 /Cores/VIC20_MiST/poseidon-ep4cgx150# cd ../mist-modules/
@@ -296,11 +326,11 @@ And run it.
 ### That's all folks!!!
 
 
-### Notes:
+### Notes
 
 * Thanks to Somhic and Rampa for sharing their knowledge!!!
 
-* The Best Guide:
+* The Best Guide
 [DeMiSTifying-a-MiST-core](https://github.com/somhi/DeMiSTify/wiki/DeMiSTifying-a-MiST-core)
 
 * Install make, gcc, build-essencial and ncurses lib
