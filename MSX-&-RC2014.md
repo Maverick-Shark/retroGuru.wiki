@@ -45,7 +45,7 @@
         Ok
 ```
 
-### Commandos
+### Comandos
 
 * Saltar al modo 40 columnas
 ```sh
