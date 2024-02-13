@@ -32,3 +32,9 @@
 
 * [Pouet Atari 800XL/XE](https://www.pouet.net/prodlist.php?platform%5B%5D=Atari%20XL%2FXE)
 * [BabyJag - Atari XL/XE](https://www.pouet.net/prod.php?which=95701)
+
+* Atari64.xex - ROM Cart del c64 para Atari800XL
+* Microsoft Basic 2.rom - ROM Cart con el Microsoft Basic II
+NOTA: Las ROM Cart no som ROMs del sistema, se cargan desde el Cart del OSD!!!
+
+* [ROMs](http://ftp.pigwa.net/stuff/collections/nir_dary_cds/ROMS/Games%20Roms%20Cart%20Images/)
