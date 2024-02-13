@@ -74,14 +74,13 @@ This file contents all Quartus routes related with the project.
 	set_global_assignment -name SYSTEMVERILOG_FILE <.sv>
 	set_global_assignment -name QIP_FILE <.qip>
 ```
-lines.
 
-* File path
+* vic20_SiDi128.qsf file path
 ```sh
 	/Cores/VIC20_MiST/vic20_SiDi128.qsf
 ```
 
-* Edit files.qip file
+* Edit (create) files.qip file
 ```sh
 # vi /Cores/VIC20_MiST/files.qip
 ```
@@ -146,8 +145,8 @@ root@raider:/Cores/VIC20_MiST# cp DeMiSTify/templates/demistify_config_pkg.vhd .
 * Edit Makefile file
 ```sh
 root@raider:/Cores/VIC20_MiST# vi Makefile
-# PROJECT=project
-PROJECT=vic-20
+# PROJECT=project                  // <- Remove this line!!!
+PROJECT=vic-20                     // <- Add this!!!
 ```
 
 ```sh
@@ -236,7 +235,7 @@ root@raider:/Cores/VIC20_MiST/poseidon-ep4cgx150# cp ../rom_reconfig_ntsc.v .
 # vi /Cores/VIC20_MiST/demistify_config_pkg.vhd
 ```
 
-* And comment the following line (CLOCK_27 entry)
+* And comment the following line (CLOCK_27 entry) or you can't delete the line bellow if you want
 ```sh
 --CLOCK_27      :       IN STD_LOGIC_VECTOR(1 downto 0);        -- to match the guest core
 ```
@@ -321,6 +320,8 @@ And run it.
 ### Notes
 
 * Thanks to [Somhic](https://github.com/somhi) and [Rampa](https://github.com/rampa069) for sharing their knowledge!!!
+
+* All repos (vic20_mist and DeMiSTify) have been cloned from rampa069 github.
 
 * The Best Guide (by Somhic)
 [DeMiSTifying-a-MiST-core](https://github.com/somhi/DeMiSTify/wiki/DeMiSTifying-a-MiST-core)
