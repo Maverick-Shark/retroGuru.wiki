@@ -6,6 +6,8 @@
 * [CP/M-86 - How To](https://github.com/Maverick-Shark/retro/wiki/CP-M%E2%80%9086-%E2%80%90-How-To)
 * [CP/M 2.2 (MSXDOS)](https://github.com/Maverick-Shark/retro/wiki/M$-y-MSX%E2%80%90DOS-=-CP-M-2.2)
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
+* [RC2014](https://github.com/Maverick-Shark/retro/wiki/RC2014)
+* [RC2014 & MSX](https://github.com/Maverick-Shark/retro/wiki/RC2014-&-MSX)
 
 ## DeMiSTify
 * [HowTo DeMiSTify - A new Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-DeMiSTify-%E2%80%90--A-new-Guide)
