@@ -11,7 +11,7 @@
 * [C16](https://github.com/Maverick-Shark/retro/wiki/C16)
 * [C64](https://github.com/Maverick-Shark/retro/wiki/C64)
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
-* [Spectrum QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
+* [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
 
 ## DeMiSTify
 * [HowTo DeMiSTify - A new Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-DeMiSTify-%E2%80%90--A-new-Guide)
