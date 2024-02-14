@@ -1,5 +1,7 @@
 ### Core Atari 800XL
 
+**NOTE:** Some parts have been cloned from **[MiSTer Manual](https://github.com/adreeve/MiSTerManual/blob/main/MISTer%20Manual.pdf)**, [Wiki MiSTer](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki) and [MiSTer MkDocs](https://mister-devel.github.io/MkDocs_MiSTer/)
+
 The Atari computers started with 8K/16K of memory, but 48K quickly became a standard. With the
 release of the XL line of computers Atari allowed the 10K that the OS originally occupied and the unused
 4K of address space in the 400/800 to be banked out and replaced with RAM giving access to almost a
