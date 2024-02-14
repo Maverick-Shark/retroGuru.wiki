@@ -15,7 +15,7 @@
        Custom hi-res modes:       Off
 ```
 
-### Juegos y Demos
+### Games & Demos
 
 * En Disk 1 (*.xex)`, probad las siguientes demos descargadas de Pouet
 ```sh
@@ -38,3 +38,28 @@
 NOTA: Las ROM Cart no som ROMs del sistema, se cargan desde el Cart del OSD!!!
 
 * [ROMs](http://ftp.pigwa.net/stuff/collections/nir_dary_cds/ROMS/Games%20Roms%20Cart%20Images/)
+
+### Disks
+* A800: After mounting the disk, press F10 to boot.
+* Some games don't like the Basic ROM. Keep F8(Option) pressed while pressing F10 to skip the Basic.
+
+### Special/console keys:
+* F5  - Help
+* F6  - Start
+* F7  - Select
+* F8  - Option
+* F9  - Reset
+* F10 - Cold start (clear base 64KB RAM and reset) 
+* F11 - Select drive 1 and cold start
+```sh
+	Use joystick to make selection in menu
+		Left - up several lines
+		Right - down several lines
+		Up - up 1 line
+		Down - down 1 line
+		Fire - select
+	Remember many titles require holding 'option'
+	Select "DIR .." to go up a directory
+	Select "DIR xxx" to go down a directory
+```
+* F12 - System settings menu
