@@ -1,7 +1,7 @@
 ## CP/M-86
 * [HowTo](https://telegra.ph/CPM-86-How-To-09-07)
 
-* Some parts have been cloned from **MiSTer Manual** [Wiki MiSTer](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki)
+* Some parts have been cloned from **[MiSTer Manual](https://github.com/adreeve/MiSTerManual/blob/main/MISTer%20Manual.pdf)** [Wiki MiSTer](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki) [MiSTer MkDocs](https://mister-devel.github.io/MkDocs_MiSTer/)
 
 ### Create a hard disk image
 
@@ -90,7 +90,7 @@
 * http://cpmarchives.classiccmp.org/cpm/mirrors/www.cpm8680.com/cpmtools/index.htm
 
 
-### -DOS tools (22DISK) *****
+### DOS tools (22DISK) *****
 
 * http://www.gaby.de/edownl.htm
 
