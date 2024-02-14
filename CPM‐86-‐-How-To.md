@@ -1,6 +1,8 @@
 ## CP/M-86
 * [HowTo](https://telegra.ph/CPM-86-How-To-09-07)
 
+* Some parts have been cloned from **MiSTer Manual** [Wiki MiSTer](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki)
+
 ### Create a hard disk image
 
 * Tools: PCem and cpm86-1.1-xt.img
