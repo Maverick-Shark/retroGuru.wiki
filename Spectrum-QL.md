@@ -1,6 +1,8 @@
-**From MiSTer Manual** [Wiki MiSTer](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki)
+### Core Spectrum QL
 
-The Sinclair QL was a 68k based, high-end follow up to the Sinclair ZX Spectrum and was meant for more
+**NOTE:** Some parts have been cloned from **[MiSTer Manual](https://github.com/adreeve/MiSTerManual/blob/main/MISTer%20Manual.pdf)**, [Wiki MiSTer](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki) and [MiSTer MkDocs](https://mister-devel.github.io/MkDocs_MiSTer/)
+
+* The Sinclair QL was a 68k based, high-end follow up to the Sinclair ZX Spectrum and was meant for more
 of a professional user. It used microdrives for storage which used magnetic tape and were meant to be
 more cost effective versus floppy disks however reliability got the better of that and soon floppy disk
 interfaces because available and that became the more preferred method of storage.
