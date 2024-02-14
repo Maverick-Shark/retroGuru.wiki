@@ -1,4 +1,4 @@
-### Core Spectrum QL
+### Core Sinclair QL
 
 **NOTE:** Some parts have been cloned from **[MiSTer Manual](https://github.com/adreeve/MiSTerManual/blob/main/MISTer%20Manual.pdf)**, [Wiki MiSTer](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki) and [MiSTer MkDocs](https://mister-devel.github.io/MkDocs_MiSTer/)
 
