@@ -71,19 +71,20 @@ NOTA: Las ROM Cart no som ROMs del sistema, se cargan desde el Cart del OSD!!!
 ```
 * F12 - System settings menu
 
-Keyboard Mapping
-On the right side of the Atari XL keyboard (above) are 5 keys: Help, Start, Select Option and Reset. Help
+### Keyboard Mapping
+* On the right side of the Atari XL keyboard (above) are 5 keys: Help, Start, Select Option and Reset. Help
 appears with the XL line of computers and was never really used outside of the built in diagnostics on
 those computers. These keys can be accessed via a PC keyboard as follows:
-F5 = Help
-F6 = Start
-F7 = Select
-F8 = Option (hold down on boot when in XL/XE mode to disable BASIC ROM)
-F9 = Reset (Warm Start)
-F10 = Cold Start (aka power cycle)
-F11 = Select and disk image for drive 1 and reboot (load selected disk)
-Shift+Control+N/H = Disable/Enable high speed SIO (aka speed up disk I/O)
-
+```sh
+        F5 = Help
+        F6 = Start
+        F7 = Select
+        F8 = Option (hold down on boot when in XL/XE mode to disable BASIC ROM)
+        F9 = Reset (Warm Start)
+        F10 = Cold Start (aka power cycle)
+        F11 = Select and disk image for drive 1 and reboot (load selected disk)
+        Shift+Control+N/H = Disable/Enable high speed SIO (aka speed up disk I/O)
+```
 
 ### ROM OSs
 * In the OSD you can select between OS A, OS B, XL OS and the XL OS without BASIC. OS A was an early OS
@@ -96,12 +97,14 @@ there may be some older games that used undocumented OS calls that require OS B 
 that’s quite rare). There was a translator disk for XL/XE computers to address this issue, but no need for
 that with MiSTer.
 
+
 ### Startup
 * When initially running this core you’ll end up in one of three places. At a BASIC ‘READY’ prompt if you
 have the BASIC ROM inserted, in the Self Diagnostic tool (on an XL/XE without BASIC) or in MEMO PAD
 mode (on a 400/800 [use the OS B instead of an XL OS ROM]). The initial gurgle sound is the computer
 looking for a disk to boot from and failing to find one. You could also hold down the Start key at bootup
 to try and load from cassette, but cassettes are not supported in this core.
+
 
 ### DOS
 * There are several Disk Operating Systems for the Atari 8-bit computers, but Atari’s DOS 2.5 was probably
@@ -110,9 +113,14 @@ not run machine language programs from Atari BASIC. Instead you would need to ty
 BASIC’s READY prompt to return to the DOS menu (which would take time to load from the disk) and
 then you would choose the Run Cartridge option from DOS to return to BASIC. From BASIC you would
 benefit from DOS providing file system support and could, of course, load and save BASIC programs via
-the LOAD/SAVE commands specifying which disk drive to load from/save to e.g. LOAD
-“D1:MYFILE.BAS” and SAVE “D1:MYFILE.BAS” where D1 meant disk drive #1 (the only one in
-a single drive system). You could, of course, run DOS without BASIC (or any cartridge) and in many cases
+the LOAD/SAVE commands specifying which disk drive to load from/save to.
+* e.g.
+```sh
+        LOAD “D1:MYFILE.BAS”
+        SAVE “D1:MYFILE.BAS”
+```
+* where D1 meant disk drive #1 (the only one in a single drive system).
+* You could, of course, run DOS without BASIC (or any cartridge) and in many cases
 (where machine language programs would occupy the memory use by ROM cartridges) would have to.
 
 
@@ -123,7 +131,7 @@ possible).
 * Press and hold F8 (the Option key to disable BASIC on XL OS unless BASIC is required) while
 pressing F10 (Cold start) to simulate turning the computer on with the Option button being held
 down (optionally you can also choose XL without BASIC from the OSD, but as an old Atari owner
-holding down Option feels more authentic .
+holding down Option feels more authentic.
 * NOTE: If the disk image isn’t bootable (most should be as there were many tiny menu programs
 available) then you might need to load DOS and run the program from there. .EXE was the most
 common file extension for machine language programs, but .COM would also be used.
