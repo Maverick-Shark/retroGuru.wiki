@@ -18,14 +18,23 @@
 * [DeMiSTify by Robinsonb5](https://github.com/robinsonb5/DeMiSTify)
 * [DeMiSTify by Rampa069](https://github.com/rampa069/DeMiSTify)
 
+## MiST
+* [Cores](https://github.com/mist-devel/mist-binaries/tree/master/cores)
+* [Firmware](https://github.com/mist-devel/mist-binaries/tree/master/firmware)
+* [MiST-Devel](https://github.com/orgs/mist-devel)
+* [Gyurco](https://github.com/gyurco)
+* [Somhic](https://github.com/somhi)
+* [Sorgelig](https://github.com/sorgelig)
+
+## MiSTer
+* [MiSTer](https://github.com/mister-devel/)
+
+## NeptUNO+
+* [NeptUNO+](https://github.com/neptunoplus)
 
 ## Others
 * [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
 * [Install Ubuntu 22.04 on Win11 (WSL)](https://github.com/Maverick-Shark/retro/wiki/Install-Ubuntu-22.04-on-Win11-(WSL))
-
-## MiST
-* [Cores](https://github.com/mist-devel/mist-binaries/tree/master/cores)
-* [Firmware](https://github.com/mist-devel/mist-binaries/tree/master/firmware)
 
 ## Links
 * [Links](https://github.com/Maverick-Shark/retro/wiki/Links)
