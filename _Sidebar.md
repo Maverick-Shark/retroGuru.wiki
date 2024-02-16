@@ -17,6 +17,7 @@
 * [HowTo DeMiSTify - A new Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-DeMiSTify-%E2%80%90--A-new-Guide)
 * [DeMiSTify by Robinsonb5](https://github.com/robinsonb5/DeMiSTify)
 * [DeMiSTify by Rampa069](https://github.com/rampa069/DeMiSTify)
+* [DeMistified](https://github.com/DeMistified)
 
 ## MiST
 * [Cores](https://github.com/mist-devel/mist-binaries/tree/master/cores)
@@ -31,6 +32,11 @@
 
 ## NeptUNO+
 * [NeptUNO+](https://github.com/neptunoplus)
+
+## BK0011M
+* [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
+* [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
+* [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
 
 ## Others
 * [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
