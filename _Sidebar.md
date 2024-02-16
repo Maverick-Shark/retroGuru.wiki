@@ -33,14 +33,14 @@
 ## NeptUNO+
 * [NeptUNO+](https://github.com/neptunoplus)
 
-## BK0011M
-* [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
-* [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
-* [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
-
 ## Others
 * [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
 * [Install Ubuntu 22.04 on Win11 (WSL)](https://github.com/Maverick-Shark/retro/wiki/Install-Ubuntu-22.04-on-Win11-(WSL))
 
 ## Links
 * [Links](https://github.com/Maverick-Shark/retro/wiki/Links)
+
+### Core BK0011M
+* [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
+* [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
+* [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
