@@ -10,5 +10,5 @@
         CP/M Plus Amstrad Consumer Electronics plc
 ```
 ```sh
-A>dir
+        A>dir
 ```
