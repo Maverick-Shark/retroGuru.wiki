@@ -323,7 +323,10 @@ $ git add .                                       // Add files
 $ git commit -am "DeMiSTify Poseidon board"
 $ git push --set-upstream origin demistified
 ```
-
+### Update from a remote submodule
+```sh
+$ git submodule update --remote --merge
+```
 
 ### Script
 [DeMiSTify-Vic20.sh](https://github.com/Maverick-Shark/retro/blob/retro/scripts/DeMiSTify-Vic20.sh)
