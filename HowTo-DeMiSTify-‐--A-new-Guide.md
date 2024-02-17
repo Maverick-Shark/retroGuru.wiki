@@ -323,8 +323,37 @@ $ git add .                                       // Add files
 $ git commit -am "DeMiSTify Poseidon board"
 $ git push --set-upstream origin demistified
 ```
-### Update from a remote submodule
+
+### Change submodule branch
 ```sh
+# Get the submodule initially
+$ git submodule add git@github.com:Maverick-Shark/DeMiSTify.git
+$ git submodule init
+```
+```sh
+# Time passes, submodule upstream is updated
+# and you now want to update
+
+# Change to the submodule directory
+$ cd DeMiSTify
+
+# Check current branch
+$ git branch
+
+# Checkout desired branch
+$ git checkout main
+
+# Update
+$ git pull
+
+# Get back to your project root
+$ cd ..
+```
+```sh
+# Now the submodules are in the state you want, so
+$ git commit -am "Pulled down update to submodule_dir"
+
+# Update remote submodule (not needed)
 $ git submodule update --remote --merge
 ```
 
