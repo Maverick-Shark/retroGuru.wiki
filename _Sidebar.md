@@ -31,6 +31,8 @@
 
 ## MiSTer
 * [MiSTer](https://github.com/mister-devel/)
+* [Cores by Alanswx](https://github.com/alanswx/)
+* [Alanswx - Apple-II](https://github.com/alanswx/Apple-II_MiSTer)
 
 ## NeptUNO+
 * [NeptUNO+](https://github.com/neptunoplus)
