@@ -194,3 +194,4 @@ $ cp -r ../../TatungEinstein_MiSTer/rtl/* .
 * [TatungEinstein_DeMiSTify](https://github.com/RW-FPGA-devel-Team/TatungEinstein_DeMiSTify)
 * [TatungEinstein_MiSTer](https://github.com/MiSTer-devel/TatungEinstein_MiSTer)
 * [DeMiSTify (Robinson5)](https://github.com/robinsonb5/DeMiSTify)
+* [DeMiSTify (Rampa069)](https://github.com/rampa069/DeMiSTify)
