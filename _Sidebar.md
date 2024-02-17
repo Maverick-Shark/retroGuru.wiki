@@ -44,7 +44,7 @@
 
 ## Links
 * [Links](https://github.com/Maverick-Shark/retro/wiki/Links)
-* [Open Source Tools (Ext. Link)](https://semiwiki.com/wikis/industry-wikis/eda-open-source-tools-wiki/)
+* [Open Source Tools (External Link)](https://semiwiki.com/wikis/industry-wikis/eda-open-source-tools-wiki/)
 
 ### Core BK0011M
 * [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
