@@ -20,6 +20,7 @@
 * [DeMiSTify by Robinsonb5](https://github.com/robinsonb5/DeMiSTify)
 * [DeMiSTify by Rampa069](https://github.com/rampa069/DeMiSTify)
 * [DeMistified](https://github.com/DeMistified)
+* [DeMiSTify - Tatung-Einstein](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-%E2%80%90-Tatung-Einstein)
 
 ## MiST
 * [Cores](https://github.com/mist-devel/mist-binaries/tree/master/cores)
