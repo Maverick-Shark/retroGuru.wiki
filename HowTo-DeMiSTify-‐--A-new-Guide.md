@@ -314,6 +314,17 @@ And run it.
 
 ### That's all folks!!!
 
+
+### Push to Github
+```sh
+$ git status                                      // Check files to push
+$ git diff
+$ git add .                                       // Add files
+$ git commit -am "DeMiSTify Poseidon board"
+$ git push --set-upstream origin demistified
+```
+
+
 ### Script
 [DeMiSTify-Vic20.sh](https://github.com/Maverick-Shark/retro/blob/retro/scripts/DeMiSTify-Vic20.sh)
 
