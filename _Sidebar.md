@@ -17,8 +17,8 @@
 
 ## DeMiSTify
 * [HowTo DeMiSTify - A new Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-DeMiSTify-%E2%80%90--A-new-Guide)
-* [DeMiSTify by Robinsonb5](https://github.com/robinsonb5/DeMiSTify)
-* [DeMiSTify by Rampa069](https://github.com/rampa069/DeMiSTify)
+* [DeMiSTify (Robinsonb5)](https://github.com/robinsonb5/DeMiSTify)
+* [DeMiSTify (Rampa069)](https://github.com/rampa069/DeMiSTify)
 * [DeMistified](https://github.com/DeMistified)
 * [DeMiSTify Tatung-Einstein (by Rampa069)](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Tatung-Einstein)
 
