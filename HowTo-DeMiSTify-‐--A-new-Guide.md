@@ -318,7 +318,8 @@ $ git remote add upstream /url/of/original/repo
 $ git fetch upstream
 # That last fetch will include the new branch (in the remotes/upstream namespace)
 
-# From there, you can easily create a local branch starting from that upstream/newBranch and push it to your fork (referenced by the remote named 'origin')
+# From there, you can easily create a local branch starting from that upstream/newBranch
+# and push it to your fork (referenced by the remote named 'origin')
 $ git checkout -b newBranch upstream/newBranch
 $ git push -u origin newBranch
 ```
@@ -331,6 +332,8 @@ $ git push -u origin newBranch
 $ git submodule add git@github.com:Maverick-Shark/DeMiSTify.git
 $ git submodule init
 ```
+
+* Steps:
 ```sh
 # Time passes, submodule upstream is updated
 # and you now want to update
