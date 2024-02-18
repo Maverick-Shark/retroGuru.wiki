@@ -322,6 +322,8 @@ $ git fetch upstream
 $ git checkout -b newBranch upstream/newBranch
 $ git push -u origin newBranch
 ```
+* [Fork from a branch in Github](https://stackoverflow.com/questions/9227873/fork-from-a-branch-in-github)
+* [How to fork a new branch](https://stackoverflow.com/questions/36118433/how-to-fork-a-new-branch-from-a-repo-when-you-already-have-the-master)
 
 ## Change submodule branch
 ```sh
