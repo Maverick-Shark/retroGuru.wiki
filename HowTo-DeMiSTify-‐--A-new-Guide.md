@@ -302,7 +302,7 @@ And run it.
 ### That's all folks!!!
 
 
-### Push to Github
+## Push to Github
 ```sh
 $ git status                                      // Check files to push
 $ git diff
@@ -311,7 +311,19 @@ $ git commit -am "DeMiSTify Poseidon board"
 $ git push --set-upstream origin demistified
 ```
 
-### Change submodule branch
+## Fork a branch
+```sh
+$ cd /path/to/local/repo
+$ git remote add upstream /url/of/original/repo
+$ git fetch upstream
+# That last fetch will include the new branch (in the remotes/upstream namespace)
+
+# From there, you can easily create a local branch starting from that upstream/newBranch and push it to your fork (referenced by the remote named 'origin')
+$ git checkout -b newBranch upstream/newBranch
+$ git push -u origin newBranch
+```
+
+## Change submodule branch
 ```sh
 # Get the submodule initially
 $ git submodule add git@github.com:Maverick-Shark/DeMiSTify.git
@@ -344,10 +356,10 @@ $ git commit -am "Pulled down update to submodule_dir"
 $ git submodule update --remote --merge
 ```
 
-### Script
+## Script
 [DeMiSTify-Vic20.sh](https://github.com/Maverick-Shark/retro/blob/retro/scripts/DeMiSTify-Vic20.sh)
 
-### Notes
+## Notes
 
 * Thanks to [Somhic](https://github.com/somhi) and [Rampa](https://github.com/rampa069) for sharing their knowledge!!!
 
