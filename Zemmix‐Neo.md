@@ -15,3 +15,7 @@
         RAM:                 2048kB
         internal MegaSD:         on
 ```
+
+### MSX2PACK
+
+* Arranca el *autoexec.bat* que lanza el menú (m2.bat). Para salir, tecla *M*.
