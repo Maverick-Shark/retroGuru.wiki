@@ -1,0 +1,17 @@
+### Core Zemmix Neo 3.9.2 de KDL
+
+* Funciona con cualquier *OCM-BIOS.DAT* aunque se recomienda el último.
+* PSG, SCC+, MSX-MUSIC (OPLL) y MSX-AUDIO (OPL3 sin ADPCM)
+* Imagen de disco .VHD o SD MSX (deben contener *ocm-bios.dat*).
+
+### Configuración
+
+```sh
+        CPU Clock:         Standard
+        Scandoubler:            VGA
+        VGA Output:             CRT
+        Slot 1:        MegaSCC+ 2MB
+        Slot 2:            External
+        RAM:                 2048kB
+        internal MegaSD:         on
+```
