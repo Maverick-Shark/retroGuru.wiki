@@ -16,7 +16,7 @@ $ git clone git@github.com:Maverick-Shark/VIC20_MiST.git
 $ cd VIC20_MiST/
 ```
 
-* Add DeMiSTify as a submodule and change to a new branch
+* Create a new branch
 
 ```sh
 $ git branch demistified
@@ -53,7 +53,7 @@ $ git submodule init
 $ git submodule update
 ```
 
-### Create or copy (from other existent project) site.mk file
+### Create or copy (from other existent project) *site.mk* file
 
 This file contents all Quartus routes related with the project.
 
@@ -64,7 +64,7 @@ $ cd /Cores/VIC20_MiST/DeMiSTify/
 $ cp /Cores/site.mk .
 ```
 
-### Create files.qip file (like project.qip)
+### Create *files.qip* file (like project.qip) from .qsp file
 
 * Open .qsf file (preferably *_SiDi128.qsf) and select and copy all set_global_assignment entries related with VERILOG, SYSTEMVERILOG and QIP files (MiST project files), then paste to files.qip as a new file.
 
