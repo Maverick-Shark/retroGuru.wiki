@@ -19,3 +19,11 @@
 ### MSX2PACK
 
 * Arranca el *autoexec.bat* que lanza el menú (m2.bat). Para salir, tecla *M*.
+
+### Tools
+
+* [SofaRUN](https://www.louthrax.net/mgr/sofarun.html)
+
+### ROMs
+
+* [MSX2+ DSK](https://download.file-hunter.com/Games/MSX2%2B/DSK/)
