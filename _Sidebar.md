@@ -14,6 +14,7 @@
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
 * [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
 * [TSConf](https://github.com/Maverick-Shark/retro/wiki/TSConf)
+* [Zemmix Neo](https://github.com/Maverick-Shark/retro/wiki/Zemmix%E2%80%90Neo)
 
 ## DeMiSTify
 * [HowTo DeMiSTify - A new Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-DeMiSTify-%E2%80%90--A-new-Guide)
