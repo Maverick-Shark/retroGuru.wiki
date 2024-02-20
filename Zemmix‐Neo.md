@@ -9,16 +9,21 @@
 ```sh
         CPU Clock:         Standard
         Scandoubler:            VGA
-        VGA Output:             CRT
+        VGA Output:             CRT                        // PixelPerfect!! (CRT o LCD)
         Slot 1:        MegaSCC+ 2MB
         Slot 2:            External
         RAM:                 2048kB
-        internal MegaSD:         on
+        internal MegaSD:         on                        // En off, arranca el BASIC directamente
 ```
 
-### MSX2PACK
+### MSX2PACK v3.0
 
+* Versión para MSX2 (según el OCM)
 * Arranca el *autoexec.bat* que lanza el menú (m2.bat). Para salir, tecla *M*.
+
+### MSX1PACK v3.0
+
+* Versión del OCM para MSX1
 
 ### Commands
 
