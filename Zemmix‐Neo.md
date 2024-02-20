@@ -20,9 +20,35 @@
 
 * Arranca el *autoexec.bat* que lanza el menú (m2.bat). Para salir, tecla *M*.
 
-## Tools
 
-### [SofaRUN](https://www.louthrax.net/mgr/sofarun.html)
+###Commands
+
+```sh
+A:\> BASIC                                  // Va a Basic
+25319 Bytes free
+Disk BASIC version 2.01
+Ok
+CALL SYSTEM                                  // Vuelve al MSXDOS
+```
+
+* Some keys and their functions:
+```sh
+    Print Screen: Toggle VGA mode;
+    Scroll Lock: Toggle Scanlines mode;
+    Pause/Break: Toggle 50/60 Hz Vertical frequency
+    F11: Toggle Turbo mode;
+    CTRL+ALT+DEL: Soft Reset;
+    CTRL+ALT+F12: Hard Reset;
+    CTRL+ALT+BACKSPACE: For ZX-Uno based boards only: reload FPGA;
+    Left ALT: MSX GRAPH key;
+    Right ALT: MSX CODE key;
+    Page Up: MSX SELECT key;
+    END: MSX STOP key.
+```
+
+### Tools
+
+#### [SofaRUN](https://www.louthrax.net/mgr/sofarun.html)
 
 * *AUTOEXEC.BAT* Example:
 ```sh
@@ -46,6 +72,6 @@
      SR.COM /S /I
 ```
 
-## ROMs
+### ROMs
 
 * [MSX2+ DSK](https://download.file-hunter.com/Games/MSX2%2B/DSK/)
