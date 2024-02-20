@@ -20,15 +20,15 @@
 
 * Arranca el *autoexec.bat* que lanza el menú (m2.bat). Para salir, tecla *M*.
 
-
-###Commands
+### Commands
 
 ```sh
 A:\> BASIC                                  // Va a Basic
+
 25319 Bytes free
 Disk BASIC version 2.01
 Ok
-CALL SYSTEM                                  // Vuelve al MSXDOS
+CALL SYSTEM                                 // Vuelve al MSXDOS
 ```
 
 * Some keys and their functions:
