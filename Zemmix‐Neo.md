@@ -16,15 +16,6 @@
         internal MegaSD:         on                        // En off, arranca el BASIC directamente
 ```
 
-### MSX2PACK v3.0
-
-* Versión para MSX2 (según el OCM)
-* Arranca el *autoexec.bat* que lanza el menú (m2.bat). Para salir, tecla *M*.
-
-### MSX1PACK v3.0
-
-* Versión del OCM para MSX1
-
 ### Commands
 
 ```sh
@@ -50,6 +41,21 @@ CALL SYSTEM                                 // Vuelve al MSXDOS
     Page Up: MSX SELECT key;
     END: MSX STOP key.
 ```
+
+### MSX2PACK v3.0
+
+* Versión para MSX2 (según el OCM)
+* Arranca el *autoexec.bat* que lanza el menú (m2.bat). Para salir, tecla *M*.
+
+### MSX1PACK v3.0
+
+* Versión del OCM para MSX1
+
+### SCC Music
+
+* Desde el *mm* y dentro de la carpeta MUSICDSK
+* picturedisk 3 o, Fuzzy Logic SCC Music disk ([SCCFUZZY.DSK](https://www.msx.org/downloads/music/disks/scc-musix-disk))
+* Fac Music ([FACMUS1.dsk](https://www.msx.org/downloads/music/disks/fm-pac-library-1))
 
 ### Tools
 
