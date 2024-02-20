@@ -34,9 +34,10 @@
      set path=A:\ A:\COMPRESS A:\MGS A:\PLAYERS A:\SCSAVERS A:\TEXT A:\TOOLS A:\UTILS A:\VIEWERS
      rem SR.BAT
 ```
-· Remove the line FAT16.COM if you only have FAT12 partitions or if you use Nextor.
-· The line with "set path" allows you to indicate the folders that contain your main command files. Thus these commands can be entered without indicating the path. Change the paths of this line according to your configuration.
-· Remove "rem " to the last line if you prefer an auto execution of SofaRun.
+*
+  * Remove the line FAT16.COM if you only have FAT12 partitions or if you use Nextor.
+  * The line with "set path" allows you to indicate the folders that contain your main command files. Thus these commands can be entered without indicating the path. Change the paths of this line according to your configuration.
+  * Remove "rem " to the last line if you prefer an auto execution of SofaRun.
 
   * *SR.BAT* Example:
 ```sh
