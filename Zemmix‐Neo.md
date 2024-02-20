@@ -20,11 +20,11 @@
 
 * Arranca el *autoexec.bat* que lanza el menú (m2.bat). Para salir, tecla *M*.
 
-### Tools
+## Tools
 
-* [SofaRUN](https://www.louthrax.net/mgr/sofarun.html)
+### [SofaRUN](https://www.louthrax.net/mgr/sofarun.html)
 
-  * *AUTOEXEC.BAT* Example:
+* *AUTOEXEC.BAT* Example:
 ```sh
      ver
      FAT16.COM
@@ -34,17 +34,18 @@
      set path=A:\ A:\COMPRESS A:\MGS A:\PLAYERS A:\SCSAVERS A:\TEXT A:\TOOLS A:\UTILS A:\VIEWERS
      rem SR.BAT
 ```
-*
-  * Remove the line FAT16.COM if you only have FAT12 partitions or if you use Nextor.
-  * The line with "set path" allows you to indicate the folders that contain your main command files. Thus these commands can be entered without indicating the path. Change the paths of this line according to your configuration.
-  * Remove "rem " to the last line if you prefer an auto execution of SofaRun.
+ > · Remove the line FAT16.COM if you only have FAT12 partitions or if you use Nextor.
 
-  * *SR.BAT* Example:
+ > · The line with "set path" allows you to indicate the folders that contain your main command files. Thus these commands can be entered without indicating the path. Change the paths of this line according to your configuration.
+
+ > ·  Remove "rem " to the last line if you prefer an auto execution of SofaRun.
+
+* *SR.BAT* Example:
 ```sh
      path + A:\SOFARUN
      SR.COM /S /I
 ```
 
-### ROMs
+## ROMs
 
 * [MSX2+ DSK](https://download.file-hunter.com/Games/MSX2%2B/DSK/)
