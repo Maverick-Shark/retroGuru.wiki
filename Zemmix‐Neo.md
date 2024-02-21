@@ -42,6 +42,36 @@ CALL SYSTEM                                 // Vuelve al MSXDOS
     END: MSX STOP key.
 ```
 
+
+
+### Teclas y sus funciones
+```sh
+     END              - Tecla STOP del MSX.
+     ALT              - Tecla GRAPH del MSX.
+     WIN              - Tecla SPACE del MSX.
+     F6               - Tecla GRAPH del MSX.
+     F7               - Tecla CODE del MSX.
+     F8               - Tecla SELECT del MSX.
+     F9               - Aumenta el volumen del PSG.
+     SHIFT + F9       - Baja el volumen del PSG.
+     F10              - Aumenta el volumen del SCC.
+     SHIFT + F10      - Baja el volumen del SCC.
+     F11              - Aumenta el volumen del OPL.
+     SHIFT + F11      - Baja el volumen del OPL.
+     PAGE UP          - Aumenta el volumen general.
+     PAGE DOWN        - Baja el volumen general.
+     SHIFT + PAGE UP  - Aumenta el volumen general rápido.
+     SHIFT + DOWN     - Baja el volumen general rápido.
+```
+```sh
+F12                    - Modifica el clock de la CPU entre 3 valores:                3,58MHz, 5,37MHz, o Personalizado 8MHz.
+PRINTSCREEN            - Modifica el tipo de salída de vídeo según la sequencia:     CVBS/S-Video, SCART, VGA 31KHz, VGA+ 31KHz.
+SHIFT + PRINTSCREEN    - Modifica el tipo de salída de vídeo según la sequencia:     VGA+ 31KHz , VGA 31KHz, SCART, CVBS/SVideo.
+SCROLL LOCK            - Activa o desactiva el modo Cassette.
+SHIFT + F12            - Modifica la configuración del SLOT 1:                       externo/SCC+.
+SHIFT + SCROLL LOCK    - Modifica la configuración del SLOT 2:                       externo/ASCII8/SCC+/ASCII16.
+```
+
 ### MSX2PACK v3.0
 
 * Versión para MSX2 (según el OCM)
