@@ -1,0 +1,56 @@
+
+### Comandos
+
+* Discos .vhd (son de lectura)
+```sh
+# Ir al menu
+*menu
+
+#Cargar un programa
+*Nombre_del_Programa
+
+# Ver el contenido del disco
+*cat
+# o:
+*.
+
+# Cambiar de disco
+*DIN 2
+```
+
+* ROMs
+```sh
+# Ver el contenido de los 16 slots de roms
+*ROMS
+# En el 2, está la rom que usa la controladora de disquetes
+# Y en el 9, la rom- que arranca el sistema MMFS.
+
+# Cargar la rom del slot 9 (y hacer un reset)
+*CO.FILES 9
+# NOTA: Al cargar al rom 9, y después de hacer un reset, el sistema no ve el vhd y trabaja con disquetes.
+
+# Para volver a la rom inicial:
+*CO.FILES 2
+# Seguido de un reset.
+```
+
+### Fichero *BBC_MASTER_200530.arc*
+```sh
+[ARC]
+RBF=BBC
+MOD=0
+NAME=BBCMASTE
+```
+
+### Games
+
+- http://bbcmicro.co.uk/game.php?id=1964 - Astroblaster
+- http://bbcmicro.co.uk/game.php?id=2719 - Phoenix
+- http://bbcmicro.co.uk/game.php?id=1934 - Frogger
+- http://bbcmicro.co.uk/game.php?id=2571 - Space Invaders
+- http://bbcmicro.co.uk/game.php?id=3027 - Sprint 1
+- http://bbcmicro.co.uk/game.php?id=2904 - Scramble
+- http://bbcmicro.co.uk/game.php?id=2850 - Centipede
+- http://bbcmicro.co.uk/game.php?id=2649 - Rip Cord
+- http://bbcmicro.co.uk/game.php?id=2629 - Circus
+- http://bbcmicro.co.uk/game.php?id=1912 - Carnival
