@@ -51,6 +51,47 @@ MOD=0
 NAME=BBCMASTE
 ```
 
+### *beeb.mmb* file
+```sh
+# Found a BEEB.MMB and renamed to boot.vhd
+# and then copied to games/AcornElectron
+
+# Then CTRL+F10 and then typed:
+>*DBOOT 99
+# and this started ELITE game (in the MMB I found elite was 99)
+```
+
+### Create a Disk Image (MiSTer)
+```sh
+# On Ubuntu 21.10
+
+$ cd /mnt
+$ sudo mkdir vhd
+
+$ sudo virt-list-filesystems /home/user1/Image/boot.vhd
+
+$ sudo guestmount --add /home/user1/Image/boot.vhd --rw /mnt/vhd/ -m /dev/sda1
+
+# Sourced the Electron version of BEEB.MMB
+# Google search : Acorn Electron BEEB.MMB = Ray Harper - Retro PC
+
+$ sudo cp BEEB.MMB /mnt/vhd
+
+# Copied the boot.vhd to the /media/fat/games/AcornElectron folder on the MiSTer
+
+Acorn Electron
+Electron MMFS SWRAM
+Disc number not valid
+
+Crtl-F10
+
+Acorn Electron
+Electron MMFS SWRAM
+PRES Plus 1
+BASIC
+> *DCAT
+```
+
 ### Games
 
 - http://bbcmicro.co.uk/game.php?id=1964 - Astroblaster
