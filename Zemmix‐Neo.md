@@ -90,6 +90,16 @@ CALL SYSTEM                                 // Vuelve al MSXDOS
 * picturedisk 3 o, Fuzzy Logic SCC Music disk ([SCCFUZZY.DSK](https://www.msx.org/downloads/music/disks/scc-musix-disk))
 * Fac Music ([FACMUS1.dsk](https://www.msx.org/downloads/music/disks/fm-pac-library-1))
 
+### Ianna ROM
+```sh
+# You have to launch the game with MGLOCM command:
+mglocm ianna.rom
+
+# Setup:
+SLOT1 MegaSCC+
+SLOT2 MegaRam 2MB
+```
+
 ### Tools
 
 #### [SofaRUN](https://www.louthrax.net/mgr/sofarun.html)
