@@ -61,7 +61,20 @@ NAME=BBCMASTE
 # and this started ELITE game (in the MMB I found elite was 99)
 ```
 
-### Create a Disk Image (MiSTer)
+
+### Create a Disk Image
+```sh
+# This creates a 256MB empty image
+$ dd if=/dev/zero of=bbc.vhd bs=1M count=256
+$ mkfs.vfat bbc.vhd
+
+# This formats the image to FAT
+$ mount -o loop bbc.vhd /mnt/tmp
+$ cp BEEB.MMB /mnt/tmp
+$ umount /mnt/tmp
+```
+
+* MiSTer
 ```sh
 # On Ubuntu 21.10
 
