@@ -17,6 +17,10 @@
 # Cambiar de disco
 *DIN 2
 ```
+```sh
+     Shift + F10 to start on the vhd
+     Ctrl + F10 to quit
+```
 
 * ROMs
 ```sh
