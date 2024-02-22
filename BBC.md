@@ -3,16 +3,21 @@
 
 * Discos .vhd (son de lectura)
 ```sh
+# Ayuda (Info)
+>*HELP
+
 # Ir al menu
-*menu
+>*MENU
+# Info
+>*INFO MENU
 
 #Cargar un programa
-*Nombre_del_Programa
+>*Nombre_del_Programa
 
 # Ver el contenido del disco
-*cat
+>*CAT
 # o:
-*.
+>*.
 
 # Cambiar de disco
 *DIN 2
@@ -25,16 +30,16 @@
 * ROMs
 ```sh
 # Ver el contenido de los 16 slots de roms
-*ROMS
+>*ROMS
 # En el 2, está la rom que usa la controladora de disquetes
 # Y en el 9, la rom- que arranca el sistema MMFS.
 
 # Cargar la rom del slot 9 (y hacer un reset)
-*CO.FILES 9
+>*CO.FILES 9
 # NOTA: Al cargar al rom 9, y después de hacer un reset, el sistema no ve el vhd y trabaja con disquetes.
 
 # Para volver a la rom inicial:
-*CO.FILES 2
+>*CO.FILES 2
 # Seguido de un reset.
 ```
 
