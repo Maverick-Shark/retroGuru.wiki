@@ -11,6 +11,7 @@
 * [Amstrad-PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
 * [BBC](https://github.com/Maverick-Shark/retro/wiki/BBC)
 * [C16](https://github.com/Maverick-Shark/retro/wiki/C16)
+* [EG2000 Colour Genie](https://github.com/Maverick-Shark/retro/wiki/EG2000-Colour-Genie)
 * [C64](https://github.com/Maverick-Shark/retro/wiki/C64)
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
 * [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
