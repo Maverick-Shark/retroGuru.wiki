@@ -10,7 +10,7 @@
 # scrollnutter.nex
 ```
 
-* CP/M (ir More... y CP/M)
+* CP/M (ir a More... y CP/M)
 ```sh
 # Carga el CP/M Loader para el NextZXOS
 CP/M Plus COPYRIGHT 1998
