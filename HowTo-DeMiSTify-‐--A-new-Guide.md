@@ -12,7 +12,7 @@ First, fork a MiST core to your GitHub (bether if it has converted to SiDi128).
 
 ```sh
 $ cd /Cores
-$ git clone git@github.com:Maverick-Shark/VIC20_MiST.git
+$ git clone --recursive git@github.com:Maverick-Shark/VIC20_MiST.git
 $ cd VIC20_MiST/
 ```
 
