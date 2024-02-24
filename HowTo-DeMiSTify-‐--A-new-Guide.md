@@ -399,9 +399,9 @@ $ apt -y install libncurses-dev
 * Change environment (LANG LOCALE)
 ```sh
 $ vi /etc/environment
-# add these lines...
-        LANG=en_US.utf-8
-        LC_ALL=en_US.utf-8
+# add following lines...
+LANG=en_US.utf-8
+LC_ALL=en_US.utf-8
 
 # and Create locale file manually
 $ localedef -i en_US -f UTF-8 en_US.UTF-8
