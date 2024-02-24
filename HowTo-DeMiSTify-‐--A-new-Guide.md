@@ -328,6 +328,10 @@ $ git push -u origin newBranch
 
 ## Change submodule branch
 ```sh
+$ git clone --branch demistified git@github.com:Maverick-Shark/TatungEinstein_DeMiSTify.git
+```
+
+```sh
 $ git clone --recursive git@github.com:Maverick-Shark/TatungEinstein_DeMiSTify.git
 $ git switch -c demistified
 $ git branch
