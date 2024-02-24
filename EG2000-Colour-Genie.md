@@ -1,0 +1,27 @@
+* Commands
+
+```sh
+BASIC: CLOAD
+```
+
+```sh
+MEM SIZE?
+COLOUR BASIC
+READY
+>10 PRINT INP(255)
+>20 GOTO 10
+...
+
+Break in 10
+READY
+>
+```
+
+```sh
+MEM SIZE?
+COLOUR BASIC
+READY
+>SYSTEM
+
+*?
+```
