@@ -9,7 +9,7 @@ RAM:             640k
 * Mount HD image *.WIN
 ```sh
 # Select "Mount HD image *.WIN" from OSD and
-# mount titoQXL_tx_MiST_V1 image.win image
+# mount titoQXL_tx_MiST_V1.win image
 # and select "Reset & unload MDV"
 ```
 
