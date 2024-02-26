@@ -1,4 +1,4 @@
-### QubIDE distro
+### QXL distro (bu Titox)
 
 * OSD config
 ```sh
@@ -40,6 +40,7 @@ lrun win1_boot_PE
 
 ### Links
 
+* [Sinclair QL: Pequeña recopilación/distribución para QubIDE, QL-SD y FPGAs](https://retrowiki.es/viewtopic.php?f=98&t=200040162)
 * [QL_ES pack](https://javguerra.github.io/QL_ES_pack/)
 
 * [Taller de introducción al QL (YouTUBE)](https://youtu.be/TNg55RZQDZo)
