@@ -1,4 +1,4 @@
-## Retro-Pedia
+## Wiki-Retro-Pedia
 
 ## General
 * [PDP-11](https://github.com/Maverick-Shark/retro/wiki/PDP%E2%80%9011)
