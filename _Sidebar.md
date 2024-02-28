@@ -27,6 +27,10 @@
 * [DeMistified](https://github.com/DeMistified)
 * [DeMiSTify Tatung-Einstein (by Rampa069)](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Tatung-Einstein)
 
+## RW-FPGA-devel-Team
+* [RW-FPGA-devel-Team](https://github.com/RW-FPGA-devel-Team)
+* [Neurorulez](https://github.com/neurorulez)
+
 ## MiST
 * [Cores](https://github.com/mist-devel/mist-binaries/tree/master/cores)
 * [Firmware](https://github.com/mist-devel/mist-binaries/tree/master/firmware)
