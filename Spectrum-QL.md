@@ -1,4 +1,10 @@
-### QXL distro (bu Titox)
+```sh
+Memoria:         Por defecto, 128KB, reales 64KB libres
+Alamcenamiento:  Disquetes de 720 (lo normal), también 1.44 y 2.88MB
+                 Microdrives 
+```
+
+### QXL distro (by Titox)
 
 * OSD config
 ```sh
@@ -49,6 +55,8 @@ Primer arranque: F1 -> Monitor
 ```
 
 ### Entorno
+
+![image](https://github.com/Maverick-Shark/retro/assets/10196716/2d1779bf-9960-47f5-871b-b7ba46769ef3)
 
 * Pantalla color Blanco (canal #2): Ejecución de los comandos
 * Pantalla color Rojo (canal #1)
