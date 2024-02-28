@@ -16,6 +16,7 @@
 * [C64](https://github.com/Maverick-Shark/retro/wiki/C64)
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
 * [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
+* [Tatung Einstein](https://github.com/Maverick-Shark/retro/wiki/Tatung-Einstein)
 * [TSConf](https://github.com/Maverick-Shark/retro/wiki/TSConf)
 * [Zemmix Neo](https://github.com/Maverick-Shark/retro/wiki/Zemmix%E2%80%90Neo)
 * [ZXNext](https://github.com/Maverick-Shark/retro/wiki/ZXNext)
