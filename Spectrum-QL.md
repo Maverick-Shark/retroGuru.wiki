@@ -60,7 +60,7 @@ Primer arranque: F1 -> Monitor
 
 * Pantalla color Blanco (canal #2): Ejecución de los comandos
 * Pantalla color Rojo (canal #1)
-* Pantalla color negro (canal #0): Introducción de los commandos (cursor)
+* Pantalla color negro (canal #0): Introducción de los comandos (cursor)
 
 ```sh
 dir
