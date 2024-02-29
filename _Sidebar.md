@@ -28,6 +28,9 @@
 * [DeMistified](https://github.com/DeMistified)
 * [DeMiSTify Tatung-Einstein (by Rampa069)](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Tatung-Einstein)
 
+## DeMiSTify Links
+* [DeMiSTify Links](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Links)
+
 ## RW-FPGA-devel-Team
 * [RW-FPGA-devel-Team](https://github.com/RW-FPGA-devel-Team)
 * [Neurorulez](https://github.com/neurorulez)
@@ -58,8 +61,3 @@
 ## Links
 * [Links](https://github.com/Maverick-Shark/retro/wiki/Links)
 * [Open Source Tools (External Link)](https://semiwiki.com/wikis/industry-wikis/eda-open-source-tools-wiki/)
-
-## Core BK0011M
-* [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
-* [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
-* [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
