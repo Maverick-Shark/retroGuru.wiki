@@ -1,3 +1,6 @@
+## template_top.sv
+* [template_top.sv](https://github.com/gyurco/MiST-SiDi-templates/blob/main/template_top.sv)
+
 ## Vic-20
 * [Gyurco MiST-devel commmits](https://github.com/mist-devel/VIC20_MiST/commit/3deac1ad4e714b2aaa44ed2017ad0d8daec28c17)
 
