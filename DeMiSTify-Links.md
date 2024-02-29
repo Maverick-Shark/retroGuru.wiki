@@ -1,0 +1,16 @@
+## Core BK0011M
+* [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
+* [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
+* [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
+
+## Core QL
+* [Rampa069](https://github.com/rampa069/QL_MiSTer/)
+* [MiST-devel](https://github.com/mist-devel/ql)
+
+## MC-2G-1024 CP/M
+* [RW-FPGA-devel-team](https://github.com/RW-FPGA-devel-Team/Mister_mc-2g-1024)
+* [Twitch Retrocrypta](https://retrowiki.es/viewtopic.php?t=200036039)
+
+## Tatung Einstein
+* [RW-FPGA-devel-team](https://github.com/RW-FPGA-devel-Team/TatungEinstein_DeMiSTify)
+* [GitHub RetroCrypta](https://github.com/retrocrypta/Tatung-Einstein-TC01-poseidon)
