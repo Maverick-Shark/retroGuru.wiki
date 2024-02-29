@@ -1,3 +1,6 @@
+## Vic-20
+* [Gyurco MiST-devel commmits](https://github.com/mist-devel/VIC20_MiST/commit/3deac1ad4e714b2aaa44ed2017ad0d8daec28c17)
+
 ## Core BK0011M
 * [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
 * [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
