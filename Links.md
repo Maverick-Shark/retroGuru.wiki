@@ -106,7 +106,6 @@
 * https://www.emaculation.com/doku.php/ppc-osx-on-qemu-for-windows#networking
 
 ## DeMiSTify
-
 * https://github.com/robinsonb5/DeMiSTify
 * https://github.com/somhi/DeMiSTify
 
@@ -115,7 +114,6 @@
 
 ### DeMiSTify (by Rampa)
 * https://github.com/RW-FPGA-devel-Team/TatungEinstein_DeMiSTify
-
 
 ## Atlas
 * https://gitlab.com/fpga-boards/atlas-pico-multicore-adapter
@@ -161,13 +159,9 @@ Click Start
 ### Juegos
 * [Aleste 3 para Game Gear](https://www.retroplayingbcn.es/2023/07/disponible-aleste-3-para-la-sega-game.html)
 
-
 ## PDP11
-
 * https://skn.noip.me/pdp11/pdp11.html
-
 * http://land-boards.com/blwiki/index.php?title=PDP-11_ON_RETRO-EP4CE15#FPGA_Resources
-
 * http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15
 
 
@@ -189,7 +183,6 @@ Click Start
 
 * https://misterfpga.org/viewtopic.php?t=2740 - DVK MC1201 · PDP-11 compatible Soviet
 
-
 * https://github.com/nebula252/Tetris-in-C-language
 
 * https://github.com/andykras/OT60 (C#)
@@ -204,7 +197,6 @@ Click Start
 * https://forum.maxiol.com/index.php?showtopic=5388
 
 
-
 ### MiSTer PDP11 (Elektronika) instructions (How-To by Me)
 
 * https://telegra.ph/DVK-MC1201---PDP11-EHlektronika-60-07-08
@@ -216,105 +208,68 @@ Click Start
 
 
 ### Core BK0011M by Sorgelig (para MiST)
-
 * https://github.com/sorgelig/BK0011M_MIST
 
-
 ### Scene BK0011-11M
-
 * https://www.pouet.net/prodlist.php?platform%5B%5D=BK-0010%2F11M
 
 ### Prince of Persia 1 - Electronika BK-0011M
-
 * https://popuw.com/bk0011m.html
 
-
 ### BK Game ROMS - club8bit.com
-
 * https://web.archive.org/web/20150814011705if_/http://club8bit.com/files/allGames/BK_all_games.zip
 
-
 ### BK0010 Software
-
 * https://github.com/alemorf/retro_computers/tree/master/BK0010/software
 
-
 ### Tetris-e60 OnLine
-
 * https://tetris.com/tetris-e60/
 
-
 ### Apogee (Apogey) BK-01C
-
 * https://alemorf.github.io/retro_computers/index.html
-
 
 ### Apogee BK0011M and BK0011M on DE10-Standard, DE1-SoC and Arrow SoCKit
 
-
 ### Apogee Games
-
 * https://zak.fi/Category:Apogee_BK-01_games_for_download   ***** tetris.rka
-
 * https://github.com/alemorf/retro_computers/tree/master/Apogey_BK01C/software/games
 
-
-
 ## CP/M-86 PCXT *****
-
 * https://telegra.ph/CPM-86-How-To-09-07
 
-
 ## FPGA Boards
-
 * http://land-boards.com/blwiki/index.php?title=Main_Page
 
 ## GnW
 
-
 ### GnW ROMs (last .255) & ArtWork
-
 * [MAME .223 ROMS](https://archive.org/download/MAME223RomsOnlyMerged) (archive.org)
-
 * [MAME .226 ROMS](https://edgeemu.net/browse-mame.htm)
-
 * [MAME .255 ROMS](https://archive.org/download/mame-merged/mame-merged/) (archive.org)
-
 * [MAME 2000 v0.37b5 ROMS](https://archive.org/details/MAME0.37b5_MAME2000_Reference_Set_Update_2_ROMs_Samples) (archive.org)
-
 * [MAME (chds) Extra Complete ROMS](https://archive.org/download/mame-chds-roms-extras-complete) (archive.org)
-
 * [ARTWork Handhelds](https://www.progettosnaps.net/artworks/artworks_files.php?romname=&description=handheld)
-
 * [ARTWork MAME ROMs](https://drive.google.com/drive/folders/1Pv-LGpdKXlvgDXMEobhVfGbqVGA07v2a) (drive)
-
 * [ARTWork MAME ingame](https://mrdo.mameworld.info/mame_artwork_ingame.php)
 
-
-
 ### EdgeEmu
-
 * [NES ROMS](https://edgeemu.net/browse-nes.htm)
-
 * [GAMEBOY ROMS](https://edgeemu.net/browse-gbc.htm)
 
+### Roms SET - TOSEC
+* [Amstrad CPC](https://archive.org/details/amstrad-cpc_202203)
+* [Coleco by Raven](https://archive.org/download/colecovision-by-retro-raven)
+* [Coleco pack roms](https://archive.org/download/pack-roms-coleco-adam)
 
 ### MAME Forum
-
 * [Tronica - Super Goal Keeper](https://forums.bannister.org/ubbthreads.php?ubb=showflat&Number=97003&page=413) 
-
 * [Game and Watch ArtWork](https://drive.google.com/drive/u/0/folders/1XQrO71kQ8pa97LEfJ9RqiSQwf8h99Odl)
 
-
 ### GnW Homebrew LCD games
-
 * https://forums.atariage.com/topic/282578-two-new-homebrew-lcd-games-game-watch/
 
-
 ### Arcade Database (To Find MAME games)
-
 * http://adb.arcadeitalia.net/default.php
-
 
 ## C64
 ### C64 - Preserved Tap Games
@@ -326,25 +281,19 @@ Click Start
 * [C64 Tapes Collection](https://archive.org/download/Commodore64TapesRomCollectionByGhostware)
 * [Commodore c64 Tap Games (PlanetEmu)](https://www.planetemu.net/roms/commodore-c64-games-tap)
 
-
 * [Commodore Software (crt ROMS)](https://commodore.software/) - Diagnostics
 
 * https://commodore.software/downloads/category/123-disk-checkers
 
 
 ### C64 - Turbo Tape Backups
-
 * [Emma's Tape Collection](https://archive.org/search.php?query=creator%3A%22Emma%27s+tape+collection%22)
 
-
 ### C64 - Game Waves online
-
 * http://www.load64.com/
-
 
 ### C64 - .D64 en Español
 * http://marcos64.orgfree.com/programas.html#juegos
-
 
 ### C64 - Commodore FTP (Filezilla)
 
@@ -357,7 +306,6 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 ```
 
 ### Libros C64 - Lulu
-
 * https://pickledlight.blogspot.com/p/commodore-64-guides.html
 
 
@@ -368,21 +316,15 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 
 
 ### C128 - TOSEC
-
 * https://archive.org/details/tosec-20161111-commodore-c128
-
 * https://archive.org/details/Commodore_C128_TOSEC_2012_04_23
 
 
 ### C128 - CP/M
-
 * http://commodore128.mirkosoft.sk/cpm.html
-
 * https://sites.google.com/site/h2obsession/CBM/C128/cp-m
 
-
 * http://www.zimmers.net/anonftp/pub/cbm/demodisks/c128/index.html *****
-
 * http://www.retroarchive.org/cpm/index.html (Not Commodore inputs)
 
 
@@ -412,14 +354,12 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 * https://www.uber-leet.com/?page=commodorevic20
 
 * [https://www.uber-leet.com/Commodore_VIC_20_Download_Archive/index.php](https://www.uber-leet.com/Commodore_VIC_20_Download_Archive/index.php?show=C)
-
 * [Vic20 - Ported to c64 collection](https://coutgames.itch.io/vic20-to-c64-ported-collection)
 
 
 ### Vic20 - TOSEC
 
 * https://archive.org/details/tosec-20161111-commodore-vic-20_201703
-
 * https://archive.org/details/Commodore_VIC20_TOSEC_2012_04_23
 
 
@@ -453,22 +393,15 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 * [Aminet NoClick](https://aminet.net/package/disk/misc/NoClick)
 
 
-
 ## Apple
-
 * [Macintosh Garden](https://macintoshgarden.org/)
-
 * [Macintosh Repository](https://www.macintoshrepository.org/)
-
 * [FB Apple-1](https://m.facebook.com/groups/2340248572741025)
-
 * [TinkerDifferent - Forum](https://tinkerdifferent.com/)
 
 
 ### Macintosh Repo
-
 * https://sites.google.com/site/malcolmsarchive/vintage-macintosh-software
-
 * http://vintagemacmuseum.com/resources/mac-software/
 
 
@@ -648,7 +581,7 @@ https://www.youtube.com/watch?v=ZByFjaSjByM&t=1955s
 ## Japan Stores
 -Conbi - https://www.conbinijapan.com/products.php?cat=10&catp=129
 
-##Shops
+## Shops
 
 http://retrocables.es/tienda/index.php?
 https://www.cablepelado.es/
