@@ -22,7 +22,7 @@
 * [ZXNext](https://github.com/Maverick-Shark/retro/wiki/ZXNext)
 
 ## DeMiSTify
-* [HowTo DeMiSTify - A new Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-DeMiSTify-%E2%80%90--A-new-Guide)
+* [HowTo - A New DeMiSTify Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-%E2%80%90-A-New-DeMiSTify-Guide)
 * [DeMiSTify (Robinsonb5)](https://github.com/robinsonb5/DeMiSTify)
 * [DeMiSTify (Rampa069)](https://github.com/rampa069/DeMiSTify)
 * [DeMistified](https://github.com/DeMistified)
