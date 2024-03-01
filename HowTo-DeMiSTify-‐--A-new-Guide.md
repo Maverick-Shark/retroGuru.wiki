@@ -2,7 +2,7 @@
 
 [DeMiSTify](https://github.com/robinsonb5/DeMiSTify) is a procedure created by Alastair M. Robinson to port MiST cores to other FPGA systems. This code is copyrighted by the same author.
 
-In this guide, we'll DeMiSTify a Vic-20 core to Poseidon FPGA system.
+In this guide, we'll DeMiSTify a Vic-20 core to Poseidon FPGA system (Thanks to Rampa069).
 
 ### Fork a MiST core
 
@@ -55,7 +55,7 @@ $ git submodule update
 
 ### Create or copy (from other existent project) *site.mk* file
 
-This file contents all Quartus routes related with the project.
+This file contents all Quartus routes related with the project or copy and edit from site.template file.
 
 * Copy site.mk file from other project to DeMiSTify folder
 
