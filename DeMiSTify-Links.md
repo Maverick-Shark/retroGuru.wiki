@@ -4,7 +4,7 @@
 ## Vic-20
 * [Gyurco MiST-devel commmits](https://github.com/mist-devel/VIC20_MiST/commit/3deac1ad4e714b2aaa44ed2017ad0d8daec28c17)
 
-## Core DVK: ДВК-1, ДВК-2, ДВК-3, Электроника-60
+## Core DVK (ДВК-1, ДВК-2, ДВК-3, Электроника-60)
 * [DVK by Forth32](https://github.com/forth32/dvk-fpga)
 * [DVK by Xolod79 - MiST](https://github.com/xolod79/dvk-fpga)
 
