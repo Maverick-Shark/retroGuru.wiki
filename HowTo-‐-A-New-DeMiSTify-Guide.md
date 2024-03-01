@@ -6,7 +6,7 @@ In this guide, we'll DeMiSTify a Vic-20 core to Poseidon FPGA system (Thanks to 
 
 ### Fork a MiST core
 
-First, fork a MiST core to your GitHub (bether if it has converted to SiDi128).
+Fork a MiST core to your GitHub (better if it has converted to SiDi128 first).
 
 * Clone forked project choosing SSH link
 
