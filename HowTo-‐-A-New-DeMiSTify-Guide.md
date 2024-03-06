@@ -87,7 +87,7 @@ $ vi /Cores/VIC20_MiST/files.qip
 
 * And paste selected entries
 ```sh
-set_global_assignment -name VERILOG_FILE ../build_id.v
+# set_global_assignment -name VERILOG_FILE ../build_id.v
 set_global_assignment -name QIP_FILE ../T65/T65.qip
 set_global_assignment -name QIP_FILE ../mist-modules/mist.qip
 set_global_assignment -name SYSTEMVERILOG_FILE ../vic20.sv
