@@ -47,12 +47,25 @@
 * [MiSTer](https://github.com/mister-devel/)
 * [Cores by Alanswx](https://github.com/alanswx/)
 * [Alanswx - Apple-II](https://github.com/alanswx/Apple-II_MiSTer)
+* [MiSTer FPGA Reference documentation](https://mister-devel.github.io/MkDocs_MiSTer/)
 
-## NeptUNO+
-* [NeptUNO+](https://github.com/neptunoplus)
+## Poseidon
+* [Menu-MiST](https://github.com/Poseidon-board/Menu_MIST)
+
+## ZXTres
+* [Official Repository](https://github.com/zxtres)
+* [ZXTres Wiki](https://github.com/zxtres/wiki/wiki)
+* [Cores ported to ZXTres](https://github.com/zxtres/cores)
+* Mist Cores ported to ZXTRES: (soon)
 
 ## SiDi
 * [SiDi](https://github.com/eubrunosilva/SiDi)
+
+## NeptUNO
+* [NeptUNO Binaries](https://github.com/neptuno-fpga/Binaries)
+
+## NeptUNO+
+* [NeptUNO+](https://github.com/neptunoplus)
 
 ## Others
 * [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
