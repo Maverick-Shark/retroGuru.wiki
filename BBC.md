@@ -131,12 +131,17 @@ BASIC
 ## UEF Games (Cassette)
 
 * [BBC Tapes](https://www.stairwaytohell.com/bbc/tapeimages.html)
-- FUN Games
-- Arcadians
+
+- Games:
+````sh
+· FUN Games
+· Arcadians
+```
 
 ```sh
 CHAIN "ARCADIANS"
 ```
+
 ```sh
 *TAPE
 PAGE=&0E00
