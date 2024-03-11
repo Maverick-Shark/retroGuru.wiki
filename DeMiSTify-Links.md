@@ -8,6 +8,10 @@
 * [DVK by Forth32](https://github.com/forth32/dvk-fpga)
 * [DVK by Xolod79 - MiST](https://github.com/xolod79/dvk-fpga)
 
+## Core MC1201-02
+* [MC1201 by Forth32](https://github.com/forth32/mc1201-02)
+* [MC1201 by Xolod79](https://github.com/xolod79/MC1201)
+
 ## Core BK0011M
 * [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
 * [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
