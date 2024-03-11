@@ -73,6 +73,10 @@
 
 ## 15 KHz
 * [15 KHz](https://github.com/Maverick-Shark/retro/wiki/15KHZ)
+* [15KHz Wikidot](http://15khz.wikidot.com/)
+* [15Khz.net](https://15khz.net/)
+* [15Khz List](https://github.com/planeturban/15khz)
+* [15KHz Monitors - Google Drive](https://www.amiga.net.au/15KHz%20Monitors.html)
 
 ## Links
 * [Links](https://github.com/Maverick-Shark/retro/wiki/Links)
