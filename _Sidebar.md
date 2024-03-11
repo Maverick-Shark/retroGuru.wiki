@@ -51,6 +51,9 @@
 ## NeptUNO+
 * [NeptUNO+](https://github.com/neptunoplus)
 
+## SiDi
+* [SiDi](https://github.com/eubrunosilva/SiDi)
+
 ## Others
 * [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
 * [Install Ubuntu 22.04 on Win11 (WSL)](https://github.com/Maverick-Shark/retro/wiki/Install-Ubuntu-22.04-on-Win11-(WSL))
