@@ -1,2 +1,2 @@
-Retro-WiKi-Pedia Page - Open Source GPL 3.0
+WiKi-Retro-Pedia Page - Open Source GPL 3.0
 
