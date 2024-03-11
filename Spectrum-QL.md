@@ -114,6 +114,8 @@ ql01.img
 
 ### Links
 
+* [QL Software Collection](https://archive.org/details/ql-software)
+
 * [Sinclair QL: Pequeña recopilación/distribución para QubIDE, QL-SD y FPGAs](https://retrowiki.es/viewtopic.php?f=98&t=200040162)
 * [QL_ES pack](https://javguerra.github.io/QL_ES_pack/)
 
