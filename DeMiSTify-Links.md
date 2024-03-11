@@ -8,9 +8,12 @@
 * [DVK by Forth32](https://github.com/forth32/dvk-fpga)
 * [DVK by Xolod79 - MiST](https://github.com/xolod79/dvk-fpga)
 
-## Core MC1201-02
+## Core MC1201
 * [MC1201 by Forth32](https://github.com/forth32/mc1201-02)
 * [MC1201 by Xolod79](https://github.com/xolod79/MC1201)
+
+## Core PDP-11
+* [PDP-11 на FPGA](https://www.phantom.sannata.org/viewtopic.php?t=40285&start=11#p627286)
 
 ## Core BK0011M
 * [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
