@@ -1,2 +1,2 @@
-Retro FPGA WiKi Page - Open Source GPL 3.0
+Retro-WiKi-Pedia Page - Open Source GPL 3.0
 
