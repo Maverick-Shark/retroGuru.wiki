@@ -105,7 +105,7 @@ BASIC
 > *DCAT
 ```
 
-### Games
+### SSD Games
 
 - https://bbcmicro.co.uk/game.php?id=20  - Arcadians
 - http://bbcmicro.co.uk/game.php?id=1964 - Astroblaster
@@ -118,3 +118,27 @@ BASIC
 - http://bbcmicro.co.uk/game.php?id=2649 - Rip Cord
 - http://bbcmicro.co.uk/game.php?id=2629 - Circus
 - http://bbcmicro.co.uk/game.php?id=1912 - Carnival
+
+**Arcadians**
+* Disc002-Arcadians.ssd
+* Disc Title: ARC
+* Disc Size: 200K (80 track)
+* Boot Option: 
+```sh
+3: *Exec $.!BOOT
+```
+
+## UEF Games (Cassette)
+
+* [BBC Tapes](https://www.stairwaytohell.com/bbc/tapeimages.html)
+- FUN Games
+- Arcadians
+
+```sh
+CHAIN "ARCADIANS"
+```
+```sh
+*TAPE
+PAGE=&0E00
+CHAIN""
+```
