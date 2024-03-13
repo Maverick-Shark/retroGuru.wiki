@@ -55,6 +55,7 @@
 * [Menu-MiST](https://github.com/Poseidon-board/Menu_MIST)
 
 ## ZXTres
+* [Guía Esencial](https://github.com/Maverick-Shark/retro/wiki/ZXTres%E2%80%90Guia-Esencial)
 * [Official Repository](https://github.com/zxtres)
 * [ZXTres Wiki](https://github.com/zxtres/wiki/wiki)
 * [Cores ported to ZXTres](https://github.com/zxtres/cores)
