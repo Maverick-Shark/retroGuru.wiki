@@ -31,10 +31,11 @@
 * [DeMistified](https://github.com/DeMistified)
 * [DeMiSTify Tatung-Einstein (by Rampa069)](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Tatung-Einstein)
 
-* [Understanding PLLs](https://github.com/Maverick-Shark/retro/wiki/Understanding-PLLs)
-
 ## DeMiSTify Links
 * [DeMiSTify Links](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Links)
+
+## PLLs
+* [Understanding PLLs](https://github.com/Maverick-Shark/retro/wiki/Understanding-PLLs)
 
 ## RW-FPGA-devel-Team
 * [RW-FPGA-devel-Team](https://github.com/RW-FPGA-devel-Team)
