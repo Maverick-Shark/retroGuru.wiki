@@ -23,6 +23,9 @@
 * 50 MHz
 
 ##  zx48
+
+* ZX Spectrum main processor runs at 3.54690 MHz, as opposed to 3.50000 MHz.
+
 ```sh
 * MiST (27 MHz)
 clk0 - 27,50,56
@@ -62,3 +65,26 @@ clk0 - 25,50,28 (-4464, -90º)
 * [Kyp069 ZX48](https://github.com/Kyp069/zx48)
 * [Kyp069 ZX](https://github.com/Kyp069/zx)
 * [Kyp069 ZX128](https://github.com/Kyp069/zx128)
+
+
+
+## Elan Enterprise (Zilog Z80A 4Mhz)
+```sh
+* MiSTer (50 MHz)
+pll32 clk0 - 32
+      clk1 - 64
+      clk2 - 64
+pll56 clk0 - 56,944444
+
+* NeptUNO
+pll32 clk0 - 25,50,16
+      clk1 - 25,50,32
+pll56 clk0 - 25000000,50,28475073
+
+* Poseidon
+pll32 clk0 - 25,50,16
+pll56 clk0 - 25000000,50,28475073
+```
+
+## From:
+* [Kyp069 EP](https://github.com/Kyp069/ep)
