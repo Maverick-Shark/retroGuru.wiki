@@ -60,13 +60,10 @@ clk0 - 25,50,28 (-4464, -90º)
 ------ x 28 = 2 x 28 = 56
   25
 ```
-
-## From:
+### From:
 * [Kyp069 ZX48](https://github.com/Kyp069/zx48)
 * [Kyp069 ZX](https://github.com/Kyp069/zx)
 * [Kyp069 ZX128](https://github.com/Kyp069/zx128)
-
-
 
 ## Elan Enterprise (Zilog Z80A 4Mhz)
 ```sh
@@ -86,5 +83,5 @@ pll32 clk0 - 25,50,16
 pll56 clk0 - 25000000,50,28475073
 ```
 
-## From:
+### From:
 * [Kyp069 EP](https://github.com/Kyp069/ep)
