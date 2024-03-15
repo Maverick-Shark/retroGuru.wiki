@@ -89,7 +89,7 @@
 * [15KHz Monitors - Google Drive](https://www.amiga.net.au/15KHz%20Monitors.html)
 
 ## Amiga
-* [PiStorm](https://github.com/Maverick-Shark/retro/wiki/Amiga-%E2%80%90-PiStorm32)
+* [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
 
 ## Links
 * [Links](https://github.com/Maverick-Shark/retro/wiki/Links)
