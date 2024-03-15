@@ -38,13 +38,11 @@ DISKPART> exit
 * Change MaxTransfer to 0x1fe00 (and press enter)
 * Click OK
 
-## Preparación de Emu68
-
-Este es el paso más sencillo.
+## Emu68
 
 * Descargamos la última versión de Emu68 desde aquí: [PiStorm32-Lite Emu68](https://github.com/michalsc/Emu68/releases/tag/nightly)
 * Descargamos las Emu68 Tools desde aquí: [Emu68-Tools](https://github.com/michalsc/Emu68-tools/releases/tag/nightly)
-* Descomprimimos el archivo en una carpeta y copiamos todo el contenido de esa carpeta en el directorio raíz de la mSD.
+* Descomprimimos el archivo en una carpeta y copiamos todo el contenido de esa carpeta en el directorio raíz de la microSD (partición EMU68).
 * Para que funcione el Amiga, necesitamos un Kickstart, en mi caso he usado la última versión del AmigaOS 3.2.2; copiamos ese Kickstart al directorio raíz de la mSD y lo renombramoc como kick.rom.
 * Editamos el archivo config.txt y lo ajustamos a nuestras preferencias y hardware.
 * En mi caso uso una RPi 3A+ que tiene 512MB de RAM y planeo usar una resolución de 1024x768 en mi viejo monitor LCD 4:3
