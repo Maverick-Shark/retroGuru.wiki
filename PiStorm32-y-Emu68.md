@@ -29,7 +29,7 @@ DISKPART> exit
 ### Use the pfs3 file system
 * Check Advanced options and then click “Add/Update”
 * Click Add New File System
-* Enter filename f:pfs3aio (NOT pfs3_aio-handler as is claimed in the video, that is no longer correct) and click OK
+* Enter filename f:pfs3aio and click OK
 * Change DosType to 0x50465303 and remember to press Enter in the field
 * Click OK and OK to get back to your partitions
 * Select DH0, and click “Change” to change to the new file system
@@ -114,3 +114,4 @@ NOTA: [Ajuestes HDMI](https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119415
 * https://www.winuaespanol.com/phpbb3/viewtopic.php?p=16963#p16963
 * https://www.retrowiki.es/viewtopic.php?style=14&f=3&t=200039204&sid=f02440ecbfaac55293cacba0ece1240f&start=16
 * https://johan.driessen.se/posts/Setting-up-a-Compact-Flash-card-with-Classic-Workbench-and-WHDLoad-for-Amiga-600-1200/
+* https://youtu.be/1k1328geyI8
