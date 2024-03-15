@@ -26,6 +26,17 @@ DISKPART> exit
 ## Instalación de AmigaOS 3.2.2.1
 
 
+### Use the pfs3 file system
+* Check Advanced options and then click “Add/Update”
+* Click Add New File System
+* Enter filename f:pfs3aio (NOT pfs3_aio-handler as is claimed in the video, that is no longer correct) and click OK
+* Change DosType to 0x50465303 and remember to press Enter in the field
+* Click OK and OK to get back to your partitions
+* Select DH0, and click “Change” to change to the new file system
+* Select Custom File System or PFS/03 (depending on your Workbench version, I think)
+* Make sure Identifier says 0x50465303 (otherwise change it)
+* Change MaxTransfer to 0x1fe00 (and press enter)
+* Click OK
 
 ## Preparación de Emu68
 
