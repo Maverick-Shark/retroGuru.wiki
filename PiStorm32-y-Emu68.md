@@ -90,6 +90,8 @@ initramfs kick.rom
 ```
 Cambios realizados:
 ```sh
+kernel=Emu68-pistorm32lite
+
 total_mem=512    // El máximo de RAM de la RPi 3A+
 hdmi_mode=18     // Ajustar la salida HDMI a 1024x768
 gpu_mem=64       // Asignar 64MB a la memoria gráfica.
