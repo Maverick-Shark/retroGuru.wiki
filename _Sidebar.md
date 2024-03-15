@@ -2,6 +2,9 @@
 
 ## General
 
+* General 1
+* * General 2
+
 ## Computers
 * [PDP-11](https://github.com/Maverick-Shark/retro/wiki/PDP%E2%80%9011)
 * [DVK MC1201/MC1260](https://github.com/Maverick-Shark/retro/wiki/DVK-MC1201-MC1260)
@@ -86,7 +89,7 @@
 * [15KHz Monitors - Google Drive](https://www.amiga.net.au/15KHz%20Monitors.html)
 
 ## Amiga
-** [PiStorm](https://github.com/Maverick-Shark/retro/wiki/Amiga-%E2%80%90-PiStorm32)
+* [PiStorm](https://github.com/Maverick-Shark/retro/wiki/Amiga-%E2%80%90-PiStorm32)
 
 ## Links
 * [Links](https://github.com/Maverick-Shark/retro/wiki/Links)
