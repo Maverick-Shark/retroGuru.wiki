@@ -166,3 +166,4 @@ NOTA: [Ajuestes HDMI](https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119415
 * https://youtu.be/1k1328geyI8
 * https://guide.abime.net/wb3.1/chap4.htm
 * https://www.youtube.com/watch?v=IsqCRwNq4J4
+* https://guide.abime.net/wb3.1/chap6.htm
