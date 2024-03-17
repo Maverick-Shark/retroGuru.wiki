@@ -74,8 +74,20 @@ DISKPART> exit
 
 * Copiamos el contenido de las tools del Emu68 (Emu68Tools.adf) y las MMULibs (es un disco que viene en el AmigaOS 3.2) en System:
 ```sh
-1.System:> copy DH0 to DF0: all noreq clone
+1.System:> copy DH0: to DF0: all noreq clone
 ```
+
+* También installamos las MUI en **DH0: System:**
+```sh
+> lha x Programs:mui38usr.lha Programs: 
+```
+```sh
+Install MUI:
+1. Double Click Programs.
+2. Double Click on MUI directory.
+3. Double Click Install-MUI.
+```
+[mui38usr.lha](http://ftp.wustl.edu/pub/aminet/util/libs/mui38usr.lha)
 
 ## Emu68
 
