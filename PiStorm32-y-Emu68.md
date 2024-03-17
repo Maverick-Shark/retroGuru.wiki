@@ -43,7 +43,7 @@ DISKPART> exit
 ```sh
 > DF1:
 > cd c
-> pfsformat device DH0:name System quick noicons fnsize=106
+> pfsformat device DH0: name System quick noicons fnsize=106
 ```
 
 ## Emu68
