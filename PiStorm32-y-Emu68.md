@@ -46,10 +46,18 @@ DISKPART> exit
 > pfsformat device DH0: name System quick noicons fnsize=106
 ```
 
-## INstalación AMigaOS 3.2
+## Istalación AMigaOS 3.2
 
 * Arrancamos desde el disco Install3.2.adf e instalamos en System:
-* Irá pidiendo los discos necesarios: Workbench3.2.adf, DiskDoctor.adf, Locale.adf, Locale-EN.edf, ..
+* Irá pidiendo los discos necesarios: Workbench3.2.adf, DiskDoctor.adf, Locale.adf, Locale-EN.edf, Extras3.2.adf, Classes3.2.adf, Fonts.adf, Storage3.2.adf, Backdrops3.2.adf, ...
+
+## Instalación de los updates y hotfix
+
+* Primero de todo copiamos lha en System:
+```sh
+> Programs:lha.run Ram:
+> copy Ram:lha_68020 C:lha 
+```
 
 ## Emu68
 
