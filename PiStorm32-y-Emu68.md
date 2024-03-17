@@ -144,3 +144,4 @@ NOTA: [Ajuestes HDMI](https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119415
 * https://www.retrowiki.es/viewtopic.php?style=14&f=3&t=200039204&sid=f02440ecbfaac55293cacba0ece1240f&start=16
 * https://johan.driessen.se/posts/Setting-up-a-Compact-Flash-card-with-Classic-Workbench-and-WHDLoad-for-Amiga-600-1200/
 * https://youtu.be/1k1328geyI8
+* https://guide.abime.net/wb3.1/chap4.htm
