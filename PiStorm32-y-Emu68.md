@@ -54,7 +54,7 @@ DISKPART> exit
 
 ## Instalación de los updates y hotfix
 
-* Primero de todo copiamos lha en System:
+* Primero de todo copiamos lha en C:
 ```sh
 1.System:> Programs:lha.run Ram:
 1.System:> copy Ram:lha_68020 C:lha 
