@@ -95,7 +95,7 @@ Y actualizamos el EmuControl descargado de la rep de las EMu68Tools
 ```
 Download: [mui38usr.lha](http://ftp.wustl.edu/pub/aminet/util/libs/mui38usr.lha)
 
-## Install Picasso96 drivers (with support to Raspberry Pi GPU):
+## Install Picasso96 drivers (Raspberry Pi GPU support):
 
 * https://michalsc.github.io/Emu68/tutorials/P96_Setup.html
 * https://guide.abime.net/wb3.1/chap6.htm
