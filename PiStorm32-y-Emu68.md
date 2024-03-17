@@ -39,14 +39,14 @@ DISKPART> exit
 
 ### Formatear la partición DH0
 
-* Utilizaremos la utilidad ***pfsgormat**:
+* Utilizaremos la utilidad ***pfsformat**:
 ```sh
 > DF1:
 > cd c
 > pfsformat device DH0: name System quick noicons fnsize=106
 ```
 
-## Istalación AMigaOS 3.2
+## Istalación AmigaOS 3.2
 
 * Arrancamos desde el disco Install3.2.adf e instalamos en System:
 * Irá pidiendo los discos necesarios: Workbench3.2.adf, DiskDoctor.adf, Locale.adf, Locale-EN.edf, Extras3.2.adf, Classes3.2.adf, Fonts.adf, Storage3.2.adf, Backdrops3.2.adf and GlowIcons3.2.adf.
@@ -56,8 +56,16 @@ DISKPART> exit
 
 * Primero de todo copiamos lha en System:
 ```sh
-> Programs:lha.run Ram:
-> copy Ram:lha_68020 C:lha 
+1.System:> Programs:lha.run Ram:
+1.System:> copy Ram:lha_68020 C:lha 
+```
+
+* También el Installer:
+**NOTA**: La mejor opción es descomprimir el .lha con el 7zip y copair el **Installer** en C: 
+```sh
+1.System:> lha x Programs:Installer-43_3.lha Programs: 
+1.System:> Copy Programs:Installer43_3/Installer C: 
+1.System:> endcli
 ```
 
 ## Emu68
