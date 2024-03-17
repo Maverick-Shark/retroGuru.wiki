@@ -40,7 +40,7 @@ DISKPART> exit
 ### Formatear la partición DH0
 
 * Utilizaremos la utilidad ***pfsgormat**:
-````sh
+```sh
 > DF1:
 > cd c
 > pfsformat device DH0:name System quick noicons fnsize=106
