@@ -69,6 +69,9 @@ DISKPART> exit
 1.System:> endcli
 ```
 
+* Descomprimmos el Update3.2.1.lha (con el 7Zip) y montamos en DH0: el disco Update.3.2.1.adf y lanzamos el Install
+
+
 ## Emu68
 
 * Descargamos la última versión de Emu68 desde aquí: [PiStorm32-Lite Emu68](https://github.com/michalsc/Emu68/releases/tag/nightly)
