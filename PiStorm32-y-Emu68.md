@@ -39,7 +39,7 @@ DISKPART> exit
 
 ### Formatear la partición DH0
 
-* Utilizaremos la utilidad ***pfsformat**:
+* Utilizaremos la utilidad **pfsformat**:
 ```sh
 > DF1:
 > cd c
@@ -61,6 +61,7 @@ DISKPART> exit
 ```
 
 * También el Installer:
+
 **NOTA**: La mejor opción es descomprimir el .lha con el 7zip y copair el **Installer** en C: 
 ```sh
 1.System:> lha x Programs:Installer-43_3.lha Programs: 
