@@ -87,13 +87,29 @@ Y actualizamos el EmuControl descargado de la rep de las EMu68Tools
 > lha x Programs:mui38usr.lha Programs: 
 ```
 
+* Install MUI steps:
 ```sh
-Install MUI:
 1. Double Click Programs.
 2. Double Click on MUI directory.
 3. Double Click Install-MUI.
 ```
-[mui38usr.lha](http://ftp.wustl.edu/pub/aminet/util/libs/mui38usr.lha)
+Download: [mui38usr.lha](http://ftp.wustl.edu/pub/aminet/util/libs/mui38usr.lha)
+
+## Install Picasso96 drivers (with support to Raspberry Pi GPU):
+
+* https://michalsc.github.io/Emu68/tutorials/P96_Setup.html
+* https://guide.abime.net/wb3.1/chap6.htm
+
+1. Copy last Picasso96 drivers and emu68-vc4.card (from Emu68-Tools) to Programs:
+```sh
+1.System> lha x Programs:Picasso96.lha Ram:
+```
+2. Install Picasso96 drivers selecting PicassoIV board
+
+3. Copy emu68-vc4.card to Picasso96 Libs dir
+```sh
+1.System> copy RAM:emu68-vc4.card LIBS:Picasso96/
+```
 
 ## Emu68
 
@@ -172,4 +188,4 @@ NOTA: [Ajuestes HDMI](https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119415
 * https://youtu.be/1k1328geyI8
 * https://guide.abime.net/wb3.1/chap4.htm
 * https://www.youtube.com/watch?v=IsqCRwNq4J4
-* https://guide.abime.net/wb3.1/chap6.htm
+
