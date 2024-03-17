@@ -46,6 +46,11 @@ DISKPART> exit
 > pfsformat device DH0: name System quick noicons fnsize=106
 ```
 
+## INstalación AMigaOS 3.2
+
+* Arrancamos desde el disco Install3.2.adf e instalamos en System:
+* Irá pidiendo los discos necesarios: Workbench3.2.adf, DiskDoctor.adf, Locale.adf, Locale-EN.edf, ..
+
 ## Emu68
 
 * Descargamos la última versión de Emu68 desde aquí: [PiStorm32-Lite Emu68](https://github.com/michalsc/Emu68/releases/tag/nightly)
