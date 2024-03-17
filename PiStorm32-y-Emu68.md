@@ -69,8 +69,13 @@ DISKPART> exit
 1.System:> endcli
 ```
 
-* Descomprimmos el Update3.2.1.lha (con el 7Zip) y montamos en DH0: el disco Update.3.2.1.adf y lanzamos el Install
+* Descomprimmos el Update3.2.1.lha (con el 7Zip) y montamos en DH0: el disco Update.3.2.1.adf y lanzamos el Install.
+* Repetimos para el Update3.2.2.lha y para el Hotfix3.2.2.1.lha
 
+* Copiamos el contenido de las tools del Emu68 (Emu68Tools.adf) y las MMULibs (es un disco que viene en el AmigaOS 3.2) en System:
+```sh
+1.System:> copy DH0 to DF0: all noreq clone
+```
 
 ## Emu68
 
