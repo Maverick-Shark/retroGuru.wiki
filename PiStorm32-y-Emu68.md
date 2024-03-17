@@ -49,7 +49,8 @@ DISKPART> exit
 ## Istalación AMigaOS 3.2
 
 * Arrancamos desde el disco Install3.2.adf e instalamos en System:
-* Irá pidiendo los discos necesarios: Workbench3.2.adf, DiskDoctor.adf, Locale.adf, Locale-EN.edf, Extras3.2.adf, Classes3.2.adf, Fonts.adf, Storage3.2.adf, Backdrops3.2.adf, ...
+* Irá pidiendo los discos necesarios: Workbench3.2.adf, DiskDoctor.adf, Locale.adf, Locale-EN.edf, Extras3.2.adf, Classes3.2.adf, Fonts.adf, Storage3.2.adf, Backdrops3.2.adf and GlowIcons3.2.adf.
+* Una vez terminada la instlación, pide reiniciar.
 
 ## Instalación de los updates y hotfix
 
