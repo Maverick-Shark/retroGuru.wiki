@@ -37,6 +37,7 @@
 
 ## PLLs
 * [Understanding PLLs](https://github.com/Maverick-Shark/retro/wiki/Understanding-PLLs)
+* [PLL in HDL](https://github.com/Maverick-Shark/retro/wiki/PLL-in-HDL)
 
 ## RW-FPGA-devel-Team
 * [RW-FPGA-devel-Team](https://github.com/RW-FPGA-devel-Team)
