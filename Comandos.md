@@ -98,3 +98,6 @@ say Hola
 ```sh
 1.> c:Blizkick Speedrom localfirst estressbuf=131072
 ```
+
+## Links
+* https://github.com/ingloriond/Retro-Biblia/wiki/Amiga---Comandos-B%C3%A1sicos
