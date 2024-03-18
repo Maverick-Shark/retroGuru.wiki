@@ -65,6 +65,8 @@
 * [ZXTres Wiki](https://github.com/zxtres/wiki/wiki)
 * [Cores ported to ZXTres](https://github.com/zxtres/cores)
 * Mist Cores ported to ZXTRES: (soon)
+* [GitHub MicroJack](https://github.com/ZXMicroJack)
+* [GitHub Ingloriond](https://github.com/ingloriond)
 
 ## SiDi
 * [SiDi](https://github.com/eubrunosilva/SiDi)
