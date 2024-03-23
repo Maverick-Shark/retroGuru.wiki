@@ -23,7 +23,7 @@
 * Wiki: [https://github.com/zxtres/Wiki_ZXTres](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11)
 * [Cores](http://github.com/zxtres/cores)
 * [OpenOCD](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11)
-
+ > 
 * [Pinout](https://github.com/zxdos/sources/blob/master/Pinouts_FPGAs.xls)
 * [Docu](https://telegra.ph/ZXTres-07-27)
 * [Manual](https://github.com/zxdos/zxuno/blob/zxtres_manual/doc/src/Manual%20de%20ZXTRES.adoc)
@@ -276,9 +276,7 @@ Click Start
 ### C64 - Preserved Tap Games
 
 * [Commodore TAP Archive](http://privat.bahnhof.se/wb108985/c64/)
-* [c64 - The Ultimate Tape Archive](https://archive.org/details/ultimatetapearchive)
-* [c64 - The Ultimate Tape Archive v3.0](https://archive.org/details/Ultimate_Tape_Archive_V3.0)
-* [c64 - The Ultimate Tape Archive v4.0](https://archive.org/details/Ultimate_Tape_Archive_V4.0)
+* [c64 - The Ultimate Tape Archive](https://archive.org/details/ultimatetapearchive) [v3.0](https://archive.org/details/Ultimate_Tape_Archive_V3.0) [v4.0](https://archive.org/details/Ultimate_Tape_Archive_V4.0)
 * [Ric64s - c64 Tape Archive](https://archive.org/download/ric64s-c64tapearchive) 
 * [C64 Tapes Collection](https://archive.org/download/Commodore64TapesRomCollectionByGhostware)
 * [Commodore c64 Tap Games (PlanetEmu)](https://www.planetemu.net/roms/commodore-c64-games-tap)
@@ -593,3 +591,8 @@ https://www.pccomponentes.com/
 
 ## DAC ES9023 I2S 24Bit 192Khz
 https://es.aliexpress.com/item/1005003644916319.html
+***
+
+***
+
+***
