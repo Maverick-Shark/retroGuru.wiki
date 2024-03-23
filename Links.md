@@ -276,8 +276,9 @@ Click Start
 ### C64 - Preserved Tap Games
 
 * [Commodore TAP Archive](http://privat.bahnhof.se/wb108985/c64/)
-
-* [The Ultimate Tape Archive (C64)](https://archive.org/details/ultimatetapearchive) [v3.0](https://archive.org/details/Ultimate_Tape_Archive_V3.0) [v4.0](https://archive.org/details/Ultimate_Tape_Archive_V4.0)
+* [c64 - The Ultimate Tape Archive](https://archive.org/details/ultimatetapearchive)
+* [c64 - The Ultimate Tape Archive v3.0](https://archive.org/details/Ultimate_Tape_Archive_V3.0)
+* [c64 - The Ultimate Tape Archive v4.0](https://archive.org/details/Ultimate_Tape_Archive_V4.0)
 * [Ric64s - c64 Tape Archive](https://archive.org/download/ric64s-c64tapearchive) 
 * [C64 Tapes Collection](https://archive.org/download/Commodore64TapesRomCollectionByGhostware)
 * [Commodore c64 Tap Games (PlanetEmu)](https://www.planetemu.net/roms/commodore-c64-games-tap)
