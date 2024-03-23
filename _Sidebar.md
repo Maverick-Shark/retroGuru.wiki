@@ -78,6 +78,7 @@
 
 ## NeptUNO
 * [NeptUNO Binaries](https://github.com/neptuno-fpga/Binaries)
+* [LED Test](https://github.com/turri21/LED_Test-neptuno)
 
 ## NeptUNO+
 * [NeptUNO+](https://github.com/neptunoplus)
