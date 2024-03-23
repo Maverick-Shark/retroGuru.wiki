@@ -23,11 +23,11 @@
 * Wiki: [https://github.com/zxtres/Wiki_ZXTres](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11)
 * [Cores](http://github.com/zxtres/cores)
 * [OpenOCD](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11)
- > 
-* [Pinout](https://github.com/zxdos/sources/blob/master/Pinouts_FPGAs.xls)
-* [Docu](https://telegra.ph/ZXTres-07-27)
-* [Manual](https://github.com/zxdos/zxuno/blob/zxtres_manual/doc/src/Manual%20de%20ZXTRES.adoc)
-* [Partición +3DOS](http://retrowiki.es/viewtopic.php?style=1&t=200036182)
+
+- [Pinout](https://github.com/zxdos/sources/blob/master/Pinouts_FPGAs.xls)
+- [Docu](https://telegra.ph/ZXTres-07-27)
+- [Manual](https://github.com/zxdos/zxuno/blob/zxtres_manual/doc/src/Manual%20de%20ZXTRES.adoc)
+- [Partición +3DOS](http://retrowiki.es/viewtopic.php?style=1&t=200036182)
 
 ## MiSTer
 * [GitHub - Mister devel](https://github.com/MiSTer-devel) 
@@ -164,7 +164,6 @@ Click Start
 * http://land-boards.com/blwiki/index.php?title=PDP-11_ON_RETRO-EP4CE15#FPGA_Resources
 * http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15
 
-
 ### PDP2011 - by Rampa
 
 * https://github.com/MiSTer-Enhanced/PDP2011_MiSTer
@@ -172,40 +171,24 @@ Click Start
 ### PDP-11 - HowTo
 * https://telegra.ph/PDP2011-09-28
 
-
 ### PDP11 Soviet clone - Tetris
-
 * https://github.com/1801BM1/cpu11
-
 * https://github.com/corkscrewey/soviet-tetris
-
 * https://web.archive.org/web/20140502041617/https://pdp-11.org.ru/~form/rtgames/
-
 * https://misterfpga.org/viewtopic.php?t=2740 - DVK MC1201 · PDP-11 compatible Soviet
-
 * https://github.com/nebula252/Tetris-in-C-language
-
 * https://github.com/andykras/OT60 (C#)
-
 * https://github.com/gdoronzo76/Textris (.PAS)
 
-
 ### RT-11 images (games)
-
 * http://hobot.pdp-11.ru/BKGAMES/IMG/
-
 * https://forum.maxiol.com/index.php?showtopic=5388
 
-
 ### MiSTer PDP11 (Elektronika) instructions (How-To by Me)
-
 * https://telegra.ph/DVK-MC1201---PDP11-EHlektronika-60-07-08
 
-
 ### Электроника 15ИЭ-00-013
-
 * https://forum.maxiol.com/index.php?showtopic=5118&st=0&p=51847&#entry51847
-
 
 ### Core BK0011M by Sorgelig (para MiST)
 * https://github.com/sorgelig/BK0011M_MIST
@@ -241,7 +224,6 @@ Click Start
 * http://land-boards.com/blwiki/index.php?title=Main_Page
 
 ## GnW
-
 ### GnW ROMs (last .255) & ArtWork
 * [MAME .223 ROMS](https://archive.org/download/MAME223RomsOnlyMerged) (archive.org)
 * [MAME .226 ROMS](https://edgeemu.net/browse-mame.htm)
@@ -281,14 +263,14 @@ Click Start
 * [C64 Tapes Collection](https://archive.org/download/Commodore64TapesRomCollectionByGhostware)
 * [Commodore c64 Tap Games (PlanetEmu)](https://www.planetemu.net/roms/commodore-c64-games-tap)
 
+### C64 - Turbo Tape Backups
+* [Emma's Tape Collection](https://archive.org/search.php?query=creator%3A%22Emma%27s+tape+collection%22)
+
 ### C64 - CRT ROMs 
 * [Commodore Software (crt ROMS)](https://commodore.software/) - Diagnostics
 
 ### C64 - Software (Disk Checkers)
 * https://commodore.software/downloads/category/123-disk-checkers
-
-### C64 - Turbo Tape Backups
-* [Emma's Tape Collection](https://archive.org/search.php?query=creator%3A%22Emma%27s+tape+collection%22)
 
 ### C64 - Game Waves online
 * http://www.load64.com/
@@ -315,22 +297,18 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 
 * https://commodore.software/home/commodore-128-software
 
-
 ### C128 - TOSEC
 * https://archive.org/details/tosec-20161111-commodore-c128
 * https://archive.org/details/Commodore_C128_TOSEC_2012_04_23
-
 
 ### C128 - CP/M
 * http://commodore128.mirkosoft.sk/cpm.html
 * https://sites.google.com/site/h2obsession/CBM/C128/cp-m
 
-* http://www.zimmers.net/anonftp/pub/cbm/demodisks/c128/index.html *****
-* http://www.retroarchive.org/cpm/index.html (Not Commodore inputs)
-
+- http://www.zimmers.net/anonftp/pub/cbm/demodisks/c128/index.html *****
+- http://www.retroarchive.org/cpm/index.html (Not Commodore inputs)
 
 ### C128 - VDC, VGA & Scart
-
 * https://frank-buss.de/c128/vdc/index.html
 
 ```sh
@@ -351,48 +329,32 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 
 ## Vic20
 ### Vic20 - Downloads
-
 * https://www.uber-leet.com/?page=commodorevic20
 
-* [https://www.uber-leet.com/Commodore_VIC_20_Download_Archive/index.php](https://www.uber-leet.com/Commodore_VIC_20_Download_Archive/index.php?show=C)
-* [Vic20 - Ported to c64 collection](https://coutgames.itch.io/vic20-to-c64-ported-collection)
-
+- [https://www.uber-leet.com/Commodore_VIC_20_Download_Archive/index.php](https://www.uber-leet.com/Commodore_VIC_20_Download_Archive/index.php?show=C)
+- [Vic20 - Ported to c64 collection](https://coutgames.itch.io/vic20-to-c64-ported-collection)
 
 ### Vic20 - TOSEC
-
 * https://archive.org/details/tosec-20161111-commodore-vic-20_201703
 * https://archive.org/details/Commodore_VIC20_TOSEC_2012_04_23
 
-
 ## C16
 ### C16 & Plus/4 Games
-
 * http://plus4world.powweb.com/games
-
 * http://plus4world.powweb.com/halloffame
-
 * Pet Rescue: http://plus4world.powweb.com/software/Pets_Rescue
 
 ## Amiga
-
 ### Amiga - [4GB CompactFlash card-image for Amiga](https://web.archive.org/web/20190125144343/http://www.dig-id.de/?p=277)
 
-
 ### Amiga - [PiStorm32](https://www.retro32.com/product/amiga-1200-pistorm-pistorm32-raspberry-pi-accelerator-board) Lite
-
 * [Emu68 releases](https://github.com/michalsc/Emu68/releases)
 
-
 ### Amiga FDD Mods
-
 * [Amiga FDD Mods](https://honi.hucki.net/)
-
 * https://www.winuaespanol.com/phpbb3/viewtopic.php?t=498
-
 * http://jope.fi/drives/mpf920-e/  >> Sony MPF920 E/131
-
 * [Aminet NoClick](https://aminet.net/package/disk/misc/NoClick)
-
 
 ## Apple
 * [Macintosh Garden](https://macintoshgarden.org/)
@@ -400,92 +362,56 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 * [FB Apple-1](https://m.facebook.com/groups/2340248572741025)
 * [TinkerDifferent - Forum](https://tinkerdifferent.com/)
 
-
 ### Macintosh Repo
 * https://sites.google.com/site/malcolmsarchive/vintage-macintosh-software
 * http://vintagemacmuseum.com/resources/mac-software/
 
-
-
 ### RetroWiki para Macintosh
-
 * http://hotline.retrobyt.es:8080/
 
-
 ### Quadra 605 / LC475 Upgrades
-
 * http://quadra605.mcdonnelltech.com/upgrades/
-
 * https://lowendmac.com/1993/quadra-605/
 
-
 ### Macintosh Network Cards - Drivers
-
 * https://vintageapple.org/macdrivers/network.shtml
-
 * https://www.savagetaylor.com/downloads/downloads-macintosh/
 
-
 ### RaSCSI images
-
 * https://macintoshgarden.org/apps/rascsi-reloaded
 
-
 ## Operating Systems
-
 * [WinWorldPC - Operating Systems](https://winworldpc.com/library/operating-systems)
-
-
 * [MsDOS/Windows drivers](http://www.vogonsdrivers.com/index.php?catid=1&menustate=0,0)
-
 * [DOS drivers](https://archive.org/details/dosdrivers)
 
-
 ### Windows 98 on modern hardware
-
 * https://www.win-raid.com/t6017f53-Windows-SE-on-Modern-Hardware-6.html
-
 * https://www.win-raid.com/t6017f53-Windows-SE-on-Modern-Hardware-7.html
 
-
 ### HP Think Client - T5710
-
 * https://www.philscomputerlab.com/hp-t5710.html
-
 * https://www.vogons.org/viewtopic.php?t=67038
-
 * https://www.parkytowers.me.uk/thin/hp/t5710/
-
 * PC DOS mini (Think Client): https://vieju.net/pcdosmini/
 
+- [Soft MsDOS](http://reimagery.com/fsfd/bin/)
 
-* [Soft MsDOS
-](http://reimagery.com/fsfd/bin/)
-
-
-* [Juegos Clasicos Basicos MsDOS]
-(https://t.me/joinchat/WEUr4etRgq1cyXol)
+- [Juegos Clasicos Basicos MsDOS] (https://t.me/joinchat/WEUr4etRgq1cyXol)
 
 ## Raspberry Pi
 ### Raspberry Pi - Pi1541
-
 * [Project](https://cbm-pi1541.firebaseapp.com/)
-
 * GitHub - [GitHub - pi1541/Pi1541: Commodore 1541 emulator for the Raspberry Pi](https://github.com/pi1541/Pi1541)
-
 * Setup - [Setup and first use of Pi1541 (8bithardware.wixsite.com)](https://8bithardware.wixsite.com/website/post/setup-and-first-use-of-pi1541)
 
 ### Raspberry Pi - BMC64
-
 * [BMC64 (accentual.com)](https://accentual.com/bmc64/)
 
 ### Raspberry Pi - mt32 
-
 * [mt32-pi](https://github.com/dwhinham/mt32-pi)
 
-
 ### Raspberry Pi - Stock
-
 * https://rpilocator.com/
 
 ### Raspberry Pi - Gadgets
@@ -494,27 +420,20 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 ## HP 48G
 * [HP Museum - General Forum](https://www.hpmuseum.org/forum/forum-4-page-35.html)
 
-* [HPCalc.org](https://www.hpcalc.org/)
+- [HPCalc.org](https://www.hpcalc.org/)
 
-* [Hoppi ](https://cloudycat.bitbucket.io/)
-* [Kermit tool for Macs](https://bitbucket.org/cloudycat/hoppi/src/master/)
-
+- [Hoppi ](https://cloudycat.bitbucket.io/)
+- [Kermit tool for Macs](https://bitbucket.org/cloudycat/hoppi/src/master/)
 
 ## Macintosh
 ### Mac Mini G4 - Upgrades
-
 * https://everymac.com/systems/apple/mac_mini/faq/mac-mini-g4-upgrade-processor-memory-hard-drive.html
 
-
 ### Mac Mini G4 - Add M2 SATA SSD
-
 * https://telegra.ph/M2-SATA-SSDs-on-Mac-Mini-G4s-08-01
 
-
 ### Macintosh Ram and VRam Info
-
 * 512kb 68-pin 100ns VRAM SIMM 820-0605 Apple Macintosh - Quadra & LC 475
-
 * [4MB 30pin SIMM project](https://github.com/UpLateGeek/Let-s-Make-Some-Memories)
 
 ```sh
@@ -529,26 +448,17 @@ Amount    Part Type                                   Properties
 ```
 
 ### M5M417400CJ SOJ
-
 * https://es.aliexpress.com/item/1005001677263283.html
-
 * https://es.aliexpress.com/item/1005003616663486.html
 
+- [PurpleRAM SIMM 512k 80ns VRAM for Apple Macintosh](https://www.ebay.es/itm/114909005632)
+- [PurpleRAM 16MB Kit (4x4MB) 60ns 30pin SIMM DRAM](https://www.ebay.es/itm/115420643997)
+- https://www.ebay.com/itm/173371876150
 
-* [PurpleRAM SIMM 512k 80ns VRAM for Apple Macintosh
-](https://www.ebay.es/itm/114909005632)
-
-* [PurpleRAM 16MB Kit (4x4MB) 60ns 30pin SIMM DRAM](https://www.ebay.es/itm/115420643997)
-
-* https://www.ebay.com/itm/173371876150
-
-* https://www.ebay.es/itm/165064320675
-
+- https://www.ebay.es/itm/165064320675
 
 ### Memory Upgrade LC475 & Quadra 605
-
 * http://goo.gl/u3tCnE
-
 
 ### Macintosh LC475 ReCap
 https://console5.com/store/macintosh-quadra-605-performa-475-476-lc-475-smd-tantalum-main-pcb-cap-kit.html
@@ -560,39 +470,27 @@ https://www.philscomputerlab.com/hp-t5710.html
 ### GAMES - Prince of Persia
 https://popuw.com/download.html
 
-
 ### Prince of Persia 1 - Electronika BK-0011M
-
 https://popuw.com/bk0011m.html
-
 
 ## DC2N4-LC
 https://telegra.ph/DC2N4-LC-08-19
-
 
 ## ZX Spectrum - Gomas
 https://telegra.ph/ZX-Spectrum-08-19
 
 ## Vynil
-
-[QUEEN - THE WORKS IN CONCERT: DELUXE EDITION (TRIPLE PICTURE DISC SET)](https://codarecords.co.uk/collections/picture-discs/products/queen-the-works-in-concert-deluxe-edition-triple-picture-disc-set)
-
-https://www.youtube.com/watch?v=ZByFjaSjByM&t=1955s
+- [QUEEN - THE WORKS IN CONCERT: DELUXE EDITION (TRIPLE PICTURE DISC SET)](https://codarecords.co.uk/collections/picture-discs/products/queen-the-works-in-concert-deluxe-edition-triple-picture-disc-set)
+- https://www.youtube.com/watch?v=ZByFjaSjByM&t=1955s
 
 ## Japan Stores
--Conbi - https://www.conbinijapan.com/products.php?cat=10&catp=129
+- [Conbi](https://www.conbinijapan.com/products.php?cat=10&catp=129)
 
 ## Shops
-
 http://retrocables.es/tienda/index.php?
 https://www.cablepelado.es/
 https://www.pccomponentes.com/
 
-
 ## DAC ES9023 I2S 24Bit 192Khz
 https://es.aliexpress.com/item/1005003644916319.html
-***
-
-***
-
 ***
