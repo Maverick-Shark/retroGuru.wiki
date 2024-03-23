@@ -282,10 +282,11 @@ Click Start
 * [C64 Tapes Collection](https://archive.org/download/Commodore64TapesRomCollectionByGhostware)
 * [Commodore c64 Tap Games (PlanetEmu)](https://www.planetemu.net/roms/commodore-c64-games-tap)
 
+### C64 - CRT ROMs 
 * [Commodore Software (crt ROMS)](https://commodore.software/) - Diagnostics
 
+### C64 - Software (Disk Checkers)
 * https://commodore.software/downloads/category/123-disk-checkers
-
 
 ### C64 - Turbo Tape Backups
 * [Emma's Tape Collection](https://archive.org/search.php?query=creator%3A%22Emma%27s+tape+collection%22)
