@@ -30,6 +30,7 @@ Firmware updates can be prepared on Windows, Mac and Linux computers by using th
 * [OSSC Profiles](https://www.firebrandx.com/osscprofiles.html)
 * [OSSC Profiles for PAL Users](https://videogameperfection.com/forums/topic/ossc-profiles-for-pal-users/)
 * [OSSC PAL Profiles](https://drive.google.com/file/d/1SMU-POcakjKsw5ZuaC0XElxHiOq1gJyC/view)
+* [OSSC Profiles Editor](http://pbnl.byethost7.com/ossc/profiles/?i=1)
 
 ### ManuFerHi 
 * [OSSC](https://github.com/ManuFerHi/OSSC)
