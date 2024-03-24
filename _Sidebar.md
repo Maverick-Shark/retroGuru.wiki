@@ -2,7 +2,6 @@
 
 ## General
 
-
 ## Computers
 * [PDP-11](https://github.com/Maverick-Shark/retro/wiki/PDP%E2%80%9011)
 * [DVK MC1201/MC1260](https://github.com/Maverick-Shark/retro/wiki/DVK-MC1201-MC1260)
@@ -83,9 +82,9 @@
 ## NeptUNO+
 * [NeptUNO+](https://github.com/neptunoplus)
 
-## Others
-* [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
-* [Install Ubuntu 22.04 on Win11 (WSL)](https://github.com/Maverick-Shark/retro/wiki/Install-Ubuntu-22.04-on-Win11-(WSL))
+## Amiga
+* [Comandos CLI](https://github.com/Maverick-Shark/retro/wiki/Comandos)
+* [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
 
 ## 15 KHz
 * [15 KHz](https://github.com/Maverick-Shark/retro/wiki/15KHZ)
@@ -94,9 +93,12 @@
 * [15Khz List](https://github.com/planeturban/15khz)
 * [15KHz Monitors - Google Drive](https://www.amiga.net.au/15KHz%20Monitors.html)
 
-## Amiga
-* [Comandos CLI](https://github.com/Maverick-Shark/retro/wiki/Comandos)
-* [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
+## OSSC
+* [OSSC](https://github.com/Maverick-Shark/retro/wiki/OSSC)
+
+## Others
+* [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
+* [Install Ubuntu 22.04 on Win11 (WSL)](https://github.com/Maverick-Shark/retro/wiki/Install-Ubuntu-22.04-on-Win11-(WSL))
 
 ## Links
 * [Links](https://github.com/Maverick-Shark/retro/wiki/Links)
