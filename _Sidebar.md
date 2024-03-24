@@ -57,6 +57,8 @@
 * [Alanswx - Apple-II](https://github.com/alanswx/Apple-II_MiSTer)
 * [MiSTer FPGA Reference documentation](https://mister-devel.github.io/MkDocs_MiSTer/)
 
+- [Video Modes (MiSTer_alt_1.ini)](https://github.com/atrac17/Integer_Video_Modes/blob/main/releases/LCD/LCD_1280x1024/MiSTer_alt_1.ini)
+
 ## Poseidon
 * [Cores ManuFerHi](https://github.com/ManuFerHi/Poseidon)
 * [Cores RetroCrypta](https://github.com/retrocrypta/Poseidon)
