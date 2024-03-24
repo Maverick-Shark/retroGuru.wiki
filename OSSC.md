@@ -26,6 +26,11 @@ See also - [Video tutorial on updating the firmware using Windows](http://www.vi
 
 Firmware updates can be prepared on Windows, Mac and Linux computers by using the [Etcher software](https://etcher.io/). You may need to rename the firmware file, changing the file extension from ".bin" to ".img".
 
+### Profiles
+* [OSSC Profiles](https://www.firebrandx.com/osscprofiles.html)
+* [OSSC Profiles for PAL Users](https://videogameperfection.com/forums/topic/ossc-profiles-for-pal-users/)
+* [OSSC PAL Profiles](https://drive.google.com/file/d/1SMU-POcakjKsw5ZuaC0XElxHiOq1gJyC/view)
+
 ### ManuFerHi 
 * [OSSC](https://github.com/ManuFerHi/OSSC)
 * [Manual](https://github.com/ManuFerHi/OSSC/blob/master/Manual_spanish.pdf)
