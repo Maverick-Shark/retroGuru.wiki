@@ -33,8 +33,12 @@ Firmware updates can be prepared on Windows, Mac and Linux computers by using th
 
 - [OSSC Profiles Editor](http://pbnl.byethost7.com/ossc/profiles/?i=1)
 
-- [OSSC json Profiles](https://drive.google.com/drive/folders/13SIAVidxOF10hxdeEATB75Xdu8fI-tKv)
-- [json Profiles by CMCGinty](https://github.com/cmcginty/ossc)
+* [OSSC json Profiles](https://drive.google.com/drive/folders/13SIAVidxOF10hxdeEATB75Xdu8fI-tKv)
+* [json Profiles by CMCGinty](https://github.com/cmcginty/ossc)
+
+- [RetroWiki MONO Atari ST profile](https://www.retrowiki.es/viewtopic.php?f=38&t=200040084)
+
+- [PS2 Profile - YouTube](https://www.youtube.com/watch?v=893SVPGahtY)
 
 ### ManuFerHi 
 * [OSSC](https://github.com/ManuFerHi/OSSC)
