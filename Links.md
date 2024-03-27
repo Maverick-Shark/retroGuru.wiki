@@ -145,6 +145,7 @@ Click Start
 ```
 
 ## Analogue Pocket
+* [Cores Inventory](https://openfpga-cores-inventory.github.io/analogue-pocket/)
 * [Cores](https://github.com/spiritualized1997)
 * [Other cores](https://github.com/nullobject/openfpga-tecmo/releases/)
 * Supervisión: https://github.com/opengateware/console-supervision
