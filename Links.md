@@ -1,4 +1,4 @@
-### Game and Watch
+## Game and Watch (Mario & Zelda)
 * [EOL - Hilo Game and Watch Super Mario](https://www.elotrolado.net/hilo_game-watch-super-mario_2391666_s1550#p1751675504)
 * [Guia Retro-Go en la GnW](https://telegra.ph/Retro-Go-on-GnW-08-16)
 * [GitHub - Game and Watch Retro-Go (kbeckmann)](https://github.com/kbeckmann/game-and-watch-retro-go)
