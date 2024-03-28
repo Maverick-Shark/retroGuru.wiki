@@ -247,7 +247,8 @@ Click Start
 
 ### MAME Forum
 * [Tronica - Super Goal Keeper](https://forums.bannister.org/ubbthreads.php?ubb=showflat&Number=97003&page=413) 
-* [Game and Watch ArtWork](https://drive.google.com/drive/u/0/folders/1XQrO71kQ8pa97LEfJ9RqiSQwf8h99Odl)
+* [Game and Watch ArtWork - All systems](https://drive.google.com/drive/folders/1vl9O-0jIGCHHY_lrWpOwBtqTXEKsVGOY)
+* [Game and Watch ArtWork - NON Nintendo](https://drive.google.com/drive/u/0/folders/1XQrO71kQ8pa97LEfJ9RqiSQwf8h99Odl)
 
 ### GnW Homebrew LCD games
 * https://forums.atariage.com/topic/282578-two-new-homebrew-lcd-games-game-watch/
