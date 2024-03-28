@@ -11,6 +11,13 @@
 * https://telegra.ph/Retro-Go-on-GnW-08-16
 * https://telegra.ph/instalandp-retro-go-en-GnW-06-17 (Old)
 
+### GnW Mods and Tools
+* [Game and Watch Mods](https://www.reddit.com/r/GameAndWatchMods/wiki/repo/?rdt=47699) (Reddit)
+* [BGA24 to SOP8 Adapter](https://github.com/DNA64/bga24-to-sop8-adapter)
+
+- [GnW Backup tool](https://github.com/ghidraninja/game-and-watch-backup)
+- [GnW Backup tool for Windows](https://github.com/sds1979v/game-and-watch-backup-4-windows)
+
 ## FPGAs - Cores
 * https://github.com/RW-FPGA-devel-Team
 * [https://github.com/MiSTer-Enhanced/](https://github.com/MiSTer-Enhanced/PDP2011_MiSTer)
