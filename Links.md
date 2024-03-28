@@ -123,7 +123,6 @@
 * https://www.sudomod.com/wiki/index.php/GBZ_Screen
 * https://pukepals.com/2014/11/02/sega-nomad-tft-display-mod/
 
-
 ## De10-Lite
 
 ### De10-Lite - pinouts
@@ -234,6 +233,11 @@ Click Start
 * [ARTWork Handhelds](https://www.progettosnaps.net/artworks/artworks_files.php?romname=&description=handheld)
 * [ARTWork MAME ROMs](https://drive.google.com/drive/folders/1Pv-LGpdKXlvgDXMEobhVfGbqVGA07v2a) (drive)
 * [ARTWork MAME ingame](https://mrdo.mameworld.info/mame_artwork_ingame.php)
+
+- [MAME 0.264 ROM Set (Merged)](https://archive.org/download/mame-merged/mame-merged/) **(archive.org)**
+- [Mame 0.264 Full ROM Set](https://bda.retroroms.info:82/downloads/mame/mame-0264-full/) **5-STARS**
+- [Mame 0.258 ROMs "sooner"](https://www.retroroms.info/forum/topic/MAME-0-258-ROMs-sooner-arcade-mess-.htm)
+- [Mame 0.258 ROMs "sooner-request"](https://www.retroroms.info/forum/topic/MAME-0-259-SL-CHD-sooner-requests.htm)
 
 ### EdgeEmu
 * [NES ROMS](https://edgeemu.net/browse-nes.htm)
