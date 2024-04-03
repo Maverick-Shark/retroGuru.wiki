@@ -381,8 +381,12 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 * https://sites.google.com/site/malcolmsarchive/vintage-macintosh-software
 * http://vintagemacmuseum.com/resources/mac-software/
 
-### RetroWiki para Macintosh
+### RetroWiki para Macintosh (Hotline de RW!!!)
 * http://hotline.retrobyt.es:8080/
+* http://hotline.retrobyt.es/
+
+### Beyond Juslibol (Juego del CPS de Zaragoza para Mac Plus)
+* https://web.archive.org/web/20160702174440/http://www.nklife.es/BeyondJuslibol.zip
 
 ### Quadra 605 / LC475 Upgrades
 * http://quadra605.mcdonnelltech.com/upgrades/
