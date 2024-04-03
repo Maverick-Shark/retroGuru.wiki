@@ -4,7 +4,9 @@
 * [GitHub - Game and Watch Retro-Go (kbeckmann)](https://github.com/kbeckmann/game-and-watch-retro-go)
 * [GitHub - LCD Game Shrinker (bzhxx)](https://github.com/bzhxx/LCD-Game-Shrinker)
 * [GitHub - Game and Watch Patch (Brian Pugh)](https://github.com/BrianPugh/game-and-watch-patch)
-* [Game and Watch - Soft](https://www.schuerewegen.tk/gnw/) 
+* [Game and Watch - Soft](https://www.schuerewegen.tk/gnw/)
+
+- [Game and Watch Hacking Guide](https://facelesstech.wordpress.com/2022/01/08/game-and-watch-hacking-with-rpi/)
 
 ### GnW - HowTo
 * https://telegra.ph/GnW-Retro-Go-07-25
