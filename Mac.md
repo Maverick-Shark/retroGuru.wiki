@@ -29,7 +29,7 @@ XBIN23.ZIP    B   34636  910121  Decode a Macintosh BinHex file
 ```
 
 ### Images
-* [Image Files for booting you Macintosh](https://www.savagetaylor.com/downloads/downloads-macintosh/)
+* [Image Files for booting your Macintosh](https://www.savagetaylor.com/downloads/downloads-macintosh/)
 * [MiSTer MacPack by meauxdal](https://archive.org/details/macpack)
 
 ### MiSTer MacPlus cores
