@@ -35,3 +35,6 @@ XBIN23.ZIP    B   34636  910121  Decode a Macintosh BinHex file
 ### MiSTer MacPlus cores
 * [meauxdal](https://github.com/meauxdal/MacPlus_MiSTer)
 * [MiSTer-devel](https://github.com/MiSTer-devel/MacPlus_MiSTer)
+
+### Links
+* [MacPlus MiSTer core](https://misterfpga.org/viewtopic.php?t=288&start=120)
