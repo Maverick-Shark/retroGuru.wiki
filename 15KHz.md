@@ -26,6 +26,12 @@ x
  320 * 3  =  960
 ```
 
+### Aspect Ratios
+
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/786d5821-8416-4516-8b07-4e63a2c20ef4" width="450" title="Aspect Ratios">
+</p>
+
 ### Links
 
 * [Retro-Scanlines](https://retroscanlines.wordpress.com/divagaciones-del-video-misticismo-240p-pc-atx-hacia-tv-scart-y-algunas-ideas-ideas-de-pc-atx-hacia-monitor-arcade/)
