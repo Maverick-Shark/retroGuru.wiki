@@ -92,7 +92,7 @@
 * [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
 
 ## 15 KHz
-* [15 KHz](https://github.com/Maverick-Shark/retro/wiki/15KHZ)
+* [15 KHz](https://github.com/Maverick-Shark/retro/wiki/15KHz)
 * [15KHz Wikidot](http://15khz.wikidot.com/)
 * [15Khz.net](https://15khz.net/)
 * [15Khz List](https://github.com/planeturban/15khz)
