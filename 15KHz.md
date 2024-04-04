@@ -1,4 +1,4 @@
-* Sistemas
+### Sistemas
 
 ```sh
 NTSC: 525 (480) a 69HZ
@@ -9,6 +9,14 @@ PAL:  625 (576) a 50Hz
 Entrelazado NSTC : 525 * 29.97 FPS = 15734,25 Líneas_Hz ≈ 15.7 kHz
 Entrelazado PAL  : 625 *    30 FPS = 15625    Lineas_Hz ≈ 15.6 kHz
                             60 FPS                      ≈ 31.2 KHz
+```
+
+### Sony SDM-HX73
+* 1280x1024 (5:4)
+```sh
+1280 ...640....320...160....80....40...20...10...5
+x
+1024 ...512....256...128....64....32...16...08...4
 ```
 
 ### Links
