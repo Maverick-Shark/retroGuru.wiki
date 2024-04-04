@@ -1,7 +1,7 @@
 
 ### Software
 
-* [mac - Utilities for using Macintosh files on PC's](https://archive.org/details/Simtel20_Sept92)
+* [mac - Utilities for using Macintosh files on PC's](https://archive.org/details/Simtel20_Sept92) (archive.org)
 ```sh
 
 Directory MSDOS/MAC/
@@ -30,7 +30,7 @@ XBIN23.ZIP    B   34636  910121  Decode a Macintosh BinHex file
 
 ### Images
 * [Image Files for booting your Macintosh](https://www.savagetaylor.com/downloads/downloads-macintosh/)
-* [MiSTer MacPack by meauxdal](https://archive.org/details/macpack)
+* [MiSTer MacPack by meauxdal](https://archive.org/details/macpack)  (archive.org)
 
 ### MiSTer MacPlus cores
 * [meauxdal](https://github.com/meauxdal/MacPlus_MiSTer)
