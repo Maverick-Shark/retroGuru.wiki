@@ -9,6 +9,7 @@
 * [CP/M 2.2 (MSXDOS)](https://github.com/Maverick-Shark/retro/wiki/M$-y-MSX%E2%80%90DOS-=-CP-M-2.2)
 * [RC2014](https://github.com/Maverick-Shark/retro/wiki/RC2014)
 * [RC2014 & MSX](https://github.com/Maverick-Shark/retro/wiki/RC2014-&-MSX)
+* [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
 * [Aquarius](https://github.com/Maverick-Shark/retro/wiki/Aquarius)
 * [Atari 800XL](https://github.com/Maverick-Shark/retro/wiki/Atari-800XL)
 * [Amstrad-PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
