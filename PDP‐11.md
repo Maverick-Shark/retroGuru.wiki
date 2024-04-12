@@ -1,158 +1,133 @@
 ### Core (by Rampa)
-
 * https://github.com/MiSTer-Enhanced/PDP2011_MiSTer
 
-
 ### PDP2011 (CYC1000)
-
 * https://pdp2011.sytse.net/wordpress/download/
 
-
 ### Disk image
-
 For convenience, I’m putting up my base image of 2.11BSD here. It’s installed according to the page under the HOWTO section, and patches have been applied up to #469.
 
 * [211bsd-rp06.dsk.gz](https://pdp2011.sytse.net/wordpress/wp-content/uploads/2020/11/211bsd-rp06.dsk_.gz)
 
-
-
 ### PDP2011 (core by Rampa)- HowTo
-
-
 * rldisk.dsk - Prueba de una imagen RAW multidisco con 4 discos SCSI.
-
 * Instrucciones: Grabar esta imagen en una tarjeta microSD e insertarla en la ranura secundaria de la MiSTer!!
 
 NOTA: Con balena etcher se graba bien!!
 
 ### Controladora RL11 y PDP-11 Model 70 (o Model 20)
-
 * Arrancad con DB0, DB1, DB2
-
 * Después de cambiar cualquier cosa en el OSD, hacer un RESET !!! (desde el OSD de la MiSTer).
 
 NOTAS:
-
 * Antes de arrancar con el comando boot, en el monitor, prueba el comando "ZZ"
  que hace un test de CPU y de RAM. Así probamos si la SDRAM (que tiene la MiSTer) es compatible con el Core.
-
 * El core arranca con el hello world en vt100 y deveulve el prompt.
-
 * Ahí se lanza el comando ZZ.
-
 * Si la pantalla muestra la secuencia del End Pass es que detecta la SDRAM.
-
 * Se sale haciendo un RESET (desde el SD de la MiSTer), nunca acaba.
-
 
 ### Controladora en RL11 y PDP11 Model 70 (desde el OSD) o model 20.
 
 1. Poned DL0 en el prompt.
-
 2. Muestra el :boot, y hacer un ENTER.
-
 3. Probad también con DL1
 
-
 ### NOTA sobre las MiSTer y las microSD no SDHC:
-
 * Estas microSD (pequeñas de 1GB o 2GB) deberían dejar un led encendido diciendo que no son SDHC.
-
 * Los 3 leds son bifuncion.
-
 * El primero te dice si es SDHC y lecturas de disco,
-
-* El segundo si hay SD inserrtada y escrituras,
-* y el
- tercero una suma de la transmision y recepcion de los dos terminales...
-
-
+* El segundo si hay SD insertada y escrituras,
+* y el tercero una suma de la transmision y recepcion de los dos terminales...
 
 ### Imagen Basik
-
-
 * minic_basik_rk.dsk (Basik con gráficos)
 * Para controladora rk11, Model 70 y vt105 en el OSD.
 
 1. Tostar en una microSD
-
 2. Arrancar con DK0 (o DK)
-
 3. Y ejecutar rwiki
-
-4. También ejecucar: run menu (ahí salen cositas, un menu!!!)
-.
-
+4. También ejecucar: run menu (ahí salen cositas, un menu!!!).
 
 ### Imagen 211bsp
-
 * 211bsd_rp06.dsk (Unix)
 * Para Controladora RH11
 
-* Cuando te deje en RL primer prompt, Ctrl-D para arrancar el multiusuario.
+- Cuando te deje en RL primer prompt, Ctrl-D para arrancar el multiusuario.
 
+* Arranca con DB0 y devuelve el prompt
+* Al darle al un INTRO, hace el boot.
 
-* Arranca con DB0
- y devuelve el prompt
-
-
-* Al darle al un INTRO, hace el boot
-.
-
-* Muestra alertas de no autoconfig routines.
-
+- Muestra alertas de no autoconfig routines.
 
 * Al terminar, devuelve el prompt #
-
 * Cuando saque el #, -> Ctrl+D
-
 * Y hace un fast boot hasta mostrar el login:
-
 * Que es: root (sin password)
 
-
 ### Imagen rsx11m6.dsk
-
 * Controladra rh11, disco db0
-
 * Cuando pide fecha, es en el formato "00:00 01-jan-1980"
 
-
-* Haz hello y entra como system y pwd system
-
-* Así serás administrador
-
+- Haz hello y entra como system y pwd system
+- Así serás administrador
 
 * Luego:
-
 
 ```sh
 > set term cli=dcl
 $ set def sys$login
-
 ```
 
 ### Imagen games_rl.dsk
-
 * Es un disco RL
 
+### Crear un disco de arranque
+**How to Make a Bootable Volume**
+* The preceding command file shows you one way of making a bootable VM device.
+* You can modify that command file to make any volume bootable.
+* To make a bootable volume, copy the files listed in Table 1–1 to that volume and then copy the boot code to the boot blocks on the volume.
+
+### Files Needed to Make a Bootable Volume
+* RT11xx.SYS One monitor—Can be any RT–11 monitor except the RT11AI (Automatic Installation) or RT11MT (Magnetic Tape for use with
+MDUP) monitors
+* SWAP.SYS External monitor swap blocks
+* ddx.SYS Device handler for your working system volume
+* ddx.SYS Device handler for your auxiliary volume (the volume you want to boot), if your auxiliary volume is not of the same type as your working system
+volume.
+* SLx.SYS Command line editor (optional)
+* LDx.SYS Logical disk handler, if you intend to use logical disks (optional)
+* PIP.SAV File maintenance utility
+* DUP.SAV Disk maintenance utility
+* DIR.SAV Directory utility
+* RESORC.SAV System resource display utility, handles mostly SHOW commands (optional)
+
+- The following example procedure creates a bootable RX50 diskette:
+
+1. Initialize a diskette that has no file you want to save.
+```sh
+  INIT DU1:
+```
+2. Copy needed SYS files onto the diskette.
+```sh
+  COPY SY:(RT11FB,SWAP,DU,SL,LD).SYS DU1:
+```
+3. Copy needed SAV files onto the diskette.
+```sh
+  COPY SY:(PIP,DUP,DIR,RESORC).SAV DU1:
+```
+4. Copy the boot procedure to the boot blocks of the diskette.
+```sh
+  COPY/BOOT DU1:RT11FB.SYS DU1:
+```
 
 ### Links
-
 * https://t.me/pdp11_az
-
 * [Maxiol Forum](https://forum.maxiol.com/index.php?showtopic=5118&st=0&p=51847&#entry51847)
-
 * [Web BKGAMES](http://hobot.pdp-11.ru/BKGAMES/IMG/)
-
 * PDP11-GUI - https://github.com/j-hoppe/PDP11GUI/releases
 
-
-
 ### Tools
-
 * FSX (FSX-master)
-
 * File System Exchange, a utility to access data stored in disk images
-
 * simh (emulador) - http://decuser.blogspot.com/2015/12/tutorial-setting-up-rt-11-v53-on-simh.html
