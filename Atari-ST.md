@@ -9,19 +9,29 @@
 
 * Place the image named as hd0.img  (that is a zero) in a folder called acsi2stm.
 
-* Run the spectre.prg program.
+* Run the spectre.prg program (Spectre 2.6.5). Make sure there are no ACC's loaded and you have at least 2MB RAM:
 
-* In the HD... Devices menu, select SCSI 0 or 1 whichever has the mac image on it (on the ultra Satan the first SD is SCSI 0 and the second is SCSI 1).
+![memory_image](https://github.com/Maverick-Shark/retro/assets/10196716/632de679-b806-442b-86f4-9770e57950c5)
+
+![cache_image](https://github.com/Maverick-Shark/retro/assets/10196716/6442c52b-f203-49b8-8dfb-089d3ce0aa5c)
+
+* In the HD... Devices menu, select SCSI 0 or 1 whichever has the mac image on it (on the ultra Satan the first SD is SCSI 0 and the second is SCSI 1):
+
+![hd_image](https://github.com/Maverick-Shark/retro/assets/10196716/10e91991-0631-4bca-a4b5-ab15a42ec104)
 
 * Spectre should see the partition and image named.
 
-* Select Boot from HD and Auto Mount.
+* Select Boot from HD and Auto Mount:
 
-![atariST_mac](https://github.com/Maverick-Shark/retro/assets/10196716/719fc252-f1d6-46e1-b771-baf598dfb43a)
+![scsi_image](https://github.com/Maverick-Shark/retro/assets/10196716/4fc4f85c-1ff6-4412-a3c4-b8ccab4421bb)
+
 
 **Note:**  This version of spectre will work on the ST running on the MiSTer, an ST, and an STE with TOS 1.0.4, 1.6.2 or 2.0.6.
 
 * It will NOT run under hatari due to the Mac performing a page zero write (which is 100% normal for the mac) but it kills hatari.
+
+
+
 
 ## Links
 
