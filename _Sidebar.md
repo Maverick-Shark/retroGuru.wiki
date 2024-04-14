@@ -12,7 +12,7 @@
 * [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
 * [Aquarius](https://github.com/Maverick-Shark/retro/wiki/Aquarius)
 * [Atari 800XL](https://github.com/Maverick-Shark/retro/wiki/Atari-800XL)
-* [AtariST](https://github.com/Maverick-Shark/retro/wiki/AtariST)
+* [Atari ST](https://github.com/Maverick-Shark/retro/wiki/Atari-ST)
 * [Amstrad-PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
 * [BBC](https://github.com/Maverick-Shark/retro/wiki/BBC)
 * [BK0011M](https://github.com/Maverick-Shark/retro/wiki/BK0011M)
