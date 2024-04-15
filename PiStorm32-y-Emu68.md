@@ -180,6 +180,15 @@ gpu_mem=64       // Asignar 64MB a la memoria gráfica.
 ```
 NOTA: [Ajuestes HDMI](https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119415572.app3) donde podéis ver (o descargar) todos los modos de pantalla seleccionables.
 
+## Gotek
+* [Flashfloppy firmware](https://github.com/keirf/flashfloppy)
+* [WiKi mod](https://github.com/keirf/flashfloppy/wiki)
+
+- [Gotek Floppy Emulator: NEW 2021 FlashFloppy and Mods Procedure!](https://www.youtube.com/watch?v=mvjgHGA9Gc8)
+- [External Gotek - Trickery a DF0 Solution](https://www.youtube.com/watch?v=WCUa6x2JX6w)
+
+* [External FalshFloppy](https://github.com/OlegMishin/GotekFlashFloppy)
+
 ## Links
 
 * https://www.winuaespanol.com/phpbb3/viewtopic.php?p=16963#p16963
