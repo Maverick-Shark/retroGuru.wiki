@@ -185,7 +185,8 @@ NOTA: [Ajuestes HDMI](https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119415
 * https://www.winuaespanol.com/phpbb3/viewtopic.php?p=16963#p16963
 * https://www.retrowiki.es/viewtopic.php?style=14&f=3&t=200039204&sid=f02440ecbfaac55293cacba0ece1240f&start=16
 * https://johan.driessen.se/posts/Setting-up-a-Compact-Flash-card-with-Classic-Workbench-and-WHDLoad-for-Amiga-600-1200/
-* https://youtu.be/1k1328geyI8
 * https://guide.abime.net/wb3.1/chap4.htm
-* https://www.youtube.com/watch?v=IsqCRwNq4J4
 
+- [Amiga Hard Drive Setup using WinUAE (Updated 2020)](https://www.youtube.com/watch?v=OY7fDArT9kg) ******
+- [Amiga 1200 CF Install with WHDLoad & Classic Workbench Tutorial - HOW2 | Nostalgia Nerd](https://youtu.be/1k1328geyI8)
+- [Upgrade to Amiga OS 3.2.2 on my A1200](https://www.youtube.com/watch?v=IsqCRwNq4J4)
