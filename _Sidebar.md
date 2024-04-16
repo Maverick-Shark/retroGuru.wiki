@@ -72,6 +72,10 @@
 * [Menu-MiST](https://github.com/Poseidon-board/Menu_MIST)
 * [Wiki](https://github.com/rhoderik/Poseidon/wiki)
 
+- [Core QL Rampa069](https://github.com/rampa069/QL_MiSTer) **MiSTer DeMiSTify**
+- [Core Mega65 Rampa069](https://github.com/rampa069/Mega65_Poseidon_EP4CGX150)
+- [Core Mega65 Benitoss](https://github.com/benitoss/Mega65_Poseidon_EP4CGX150)
+
 ## ZXTres
 * [Guía Esencial](https://github.com/Maverick-Shark/retro/wiki/ZXTres%E2%80%90Guia-Esencial)
 * [Official Repository](https://github.com/zxtres)
