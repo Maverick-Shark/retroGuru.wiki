@@ -98,6 +98,7 @@
 
 ## Amiga
 * [Comandos CLI](https://github.com/Maverick-Shark/retro/wiki/Comandos)
+* [CompactFlash image](https://github.com/Maverick-Shark/retro/wiki/4GB-CF)
 * [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
 
 ## 15 KHz
