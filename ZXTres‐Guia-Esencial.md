@@ -1,7 +1,6 @@
 
-
-## Cómo actualizar la Middle Board
-
+### Cómo actualizar la Middle Board (0202)
+* Para la Middle Board dual (mb2):
 ```sh
 1. Descomprimir el .rar en la raiz de la microSD copiando los directorios MBUPD, MBINFO y BIN además del .TAP
 2. Copiar también el contenido de la carpeta MiST en la raiz de la microSD
@@ -11,5 +10,17 @@
 ```
 
 * **NOTA:** Para volver a la ZXTres, ejecutar el core ZXTRES
+
+### MB2 Version 0203
+```sh
+1. Copiar RP2MAPP.BIN y Rp2UAPP.BIN en la raiz de la SD
+2. Arrancar el core ZXTRES
+3. Saltamos al modo BASICpulsando la tecla **ESC**
+4. Ejecutar: **.mbupd rp2mapp.bin**
+```
+
+## Links
+https://github.com/ZXMicroJack/mist-firmware-rp2040/releases/tag/v2
+https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Upgrading-Firmware
 
 
