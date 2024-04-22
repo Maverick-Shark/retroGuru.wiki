@@ -1,4 +1,9 @@
 
+## Firmware
+
+* [r12](https://github.com/zxtres/cores/blob/main/_MiddleBoardFirmware/rp2mb-r12upg.zip)
+* [0203](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases/tag/v2)
+
 ### Cómo actualizar la Middle Board (0202)
 * Para la Middle Board dual (mb2):
 ```sh
@@ -18,6 +23,12 @@
 2. Arrancar el core ZXTRES
 3. Saltamos al modo BASIC pulsando la tecla **ESC**
 4. Ejecutar: **.mbupd rp2mapp.bin**
+```
+
+## ZXTres Downloader
+* [ZX3_Downloader.py](https://github.com/kounch/ZX3_Downloader/blob/develop/ZX3_Downloader.py)
+```sh
+> python ZX3_Downloader.py -k a200t -m mist
 ```
 
 ## Links
