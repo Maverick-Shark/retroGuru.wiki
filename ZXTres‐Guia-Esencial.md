@@ -1,6 +1,6 @@
 
 ## Firmware
-
+* [r11](https://github.com/zxtres/cores/blob/main/_MiddleBoardFirmware/rp2mb-r11upg.zip)
 * [r12](https://github.com/zxtres/cores/blob/main/_MiddleBoardFirmware/rp2mb-r12upg.zip)
 * [0203](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases/tag/v2)
 
@@ -10,7 +10,7 @@
 1. Descomprimir el .rar en la raiz de la microSD copiando el directorio BIN (que contiene los ficheros MBUPD, MBINFO y el dir BPLUGINS) además del UPG2MIST.TAP
 2. Copiar también el contenido de la carpeta MiST (OJO!!! no la carpeta, el contenido) en la raiz de la microSD
 3. Ejecutar el ficehro UPG2MIST.TAP desde el menú (tecla F5) del EsxDOS
-4. LA MB se actualizará en 4 pasos
+4. La MB se actualizará en 4 pasos
 5. Una vez finalizado, se reiniciará arrancando el menu típico de la MiST
 ```
 
