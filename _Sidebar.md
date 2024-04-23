@@ -16,6 +16,7 @@
 * [Amstrad-PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
 * [BBC](https://github.com/Maverick-Shark/retro/wiki/BBC)
 * [BK0011M](https://github.com/Maverick-Shark/retro/wiki/BK0011M)
+* [Vic20](https://github.com/Maverick-Shark/retro/wiki/Vic20)
 * [C16](https://github.com/Maverick-Shark/retro/wiki/C16)
 * [C64](https://github.com/Maverick-Shark/retro/wiki/C64)
 * [EG2000 Colour Genie](https://github.com/Maverick-Shark/retro/wiki/EG2000-Colour-Genie)
