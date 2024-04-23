@@ -105,8 +105,13 @@ BASIC
 > *DCAT
 ```
 
-### SSD Games
+### Boot vhd files
+* Mount .vhd file and Autostart to Yes.
 
+- NOTE: bbc.vhd contains Prince of Persia game for BBC Master and Bad Apple for BBC Micro too.
+
+
+### SSD Games
 - https://bbcmicro.co.uk/game.php?id=20  - Arcadians
 - http://bbcmicro.co.uk/game.php?id=1964 - Astroblaster
 - http://bbcmicro.co.uk/game.php?id=2719 - Phoenix
@@ -118,6 +123,7 @@ BASIC
 - http://bbcmicro.co.uk/game.php?id=2649 - Rip Cord
 - http://bbcmicro.co.uk/game.php?id=2629 - Circus
 - http://bbcmicro.co.uk/game.php?id=1912 - Carnival
+
 
 **Arcadians**
 * Disc002-Arcadians.ssd
