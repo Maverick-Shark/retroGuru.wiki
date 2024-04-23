@@ -15,3 +15,6 @@
 'Q' / 'A' - Up / Down
 'SPACE BAR' - 'Special' movement
 ```
+
+![image](https://github.com/Maverick-Shark/retro/assets/10196716/7f31345e-b0fc-4ec8-91cb-a8dce93e4501)
+
