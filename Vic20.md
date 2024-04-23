@@ -17,17 +17,19 @@
 * [Vic20 ROMs](https://www.zimmers.net/anonftp/pub/cbm/firmware/computers/vic20/index.html)
 * [c1541 ROMs](https://www.zimmers.net/anonftp/pub/cbm/firmware/drives/new/1541/)
 
-* 1541-II.251968-03.bin (16KB)
-* kernal.901486-07.bin (PAL) (8KB)
-* kernal.901486-04.bin (NTSC) (8KB)
-* basic.901486-01.bin (8KB)
-* characters.901460-03.bin (4KB)
+- Files:
+  - 1541-II.251968-03.bin (16KB)
+  - kernal.901486-07.bin (PAL) (8KB)
+  - kernal.901486-04.bin (NTSC) (8KB)
+  - basic.901486-01.bin (8KB)
+  - characters.901460-03.bin (4KB)
+
 
 ## Prince of Persia
 
-![image](https://github.com/Maverick-Shark/retro/assets/10196716/7f31345e-b0fc-4ec8-91cb-a8dce93e4501)
-
 * [PoP v1.3](https://sleepingelephant.com/ipw-web/bulletin/bb/viewtopic.php?p=120870#p120870)
+
+![image](https://github.com/Maverick-Shark/retro/assets/10196716/7f31345e-b0fc-4ec8-91cb-a8dce93e4501)
 
 - Select all ExtRAM, +32k (28k free)
 - Mount .d64 file to disk unit #8
