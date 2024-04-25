@@ -31,6 +31,14 @@
 > python ZX3_Downloader.py -k a200t -m mist
 ```
 
+## Test cores
+
+### Display Port Carta de Ajuste
+* [DP Test](https://github.com/zxtres/cores/tree/main/test_carta_ajuste)
+
+### Board Test
+* [Board Test](https://github.com/zxtres/cores/tree/main/testplaca)
+
 ## Links
 https://github.com/ZXMicroJack/mist-firmware-rp2040/releases/tag/v2
 https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Upgrading-Firmware
