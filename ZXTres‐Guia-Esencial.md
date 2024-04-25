@@ -1,3 +1,7 @@
+## ZXTress++
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/d9697362-44ba-44ff-8009-ea7d111254d4" width="450" title="ZXTres++">
+</p>
 
 ## Firmware
 * [r11](https://github.com/zxtres/cores/blob/main/_MiddleBoardFirmware/rp2mb-r11upg.zip)
@@ -5,7 +9,13 @@
 * [0203](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases/tag/v2)
 
 ### Cómo actualizar la Middle Board (0202)
+
 * Para la Middle Board dual (mb2):
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/f0abee25-e21c-475b-9bf1-0a9602bd0322" width="350" alt="MB2" title="MiddleBoard dual">
+</p>
+
+
 ```sh
 1. Descomprimir el .rar en la raiz de la microSD copiando el directorio BIN (que contiene los ficheros MBUPD, MBINFO y el dir BPLUGINS) además del UPG2MIST.TAP
 2. Copiar también el contenido de la carpeta MiST (OJO!!! no la carpeta, el contenido) en la raiz de la microSD
@@ -24,6 +34,11 @@
 3. Saltamos al modo BASIC pulsando la tecla **ESC**
 4. Ejecutar: **.mbupd rp2mapp.bin**
 ```
+
+### MiDi
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/5ccba0ed-719d-4377-8541-0a09521dcb00" width="450" alt="MB2" title="MiDi">
+</p>
 
 ## ZXTres Downloader
 * [ZX3_Downloader.py](https://github.com/kounch/ZX3_Downloader/blob/develop/ZX3_Downloader.py)
