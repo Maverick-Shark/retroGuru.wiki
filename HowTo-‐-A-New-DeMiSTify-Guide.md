@@ -347,7 +347,7 @@ $ git submodule add git@github.com:Maverick-Shark/DeMiSTify.git
 $ git submodule init
 ```
 
-* Steps:
+* Steps
 ```sh
 # Time passes, submodule upstream is updated
 # and you now want to update
@@ -373,6 +373,22 @@ $ git commit -am "Pulled down update to submodule_dir"
 
 # Update remote submodule (not needed)
 $ git submodule update --remote --merge
+```
+
+## Remove a submodule
+
+1. Delete the relevant section from the `.gitmodules` file.
+2. Stage the .gitmodules changes `git add .gitmodules`.
+3. Delete the relevant section from `.git/config` file.
+4. Run `git rm -r --cached path_to_submodule` (no trailing slash).
+5. Run `rm -rf .git/modules/path_to_submodule` (no trailing slash).
+6. Commit `git commit -m "Removed submodule"`.
+
+Where _path_to_submodule_ is the module to remove (i.e. mist-module).
+
+* Deinit a submodule:
+```sh
+git submodule deinit -f mist-module
 ```
 
 ## Script
