@@ -383,6 +383,7 @@ $ git submodule update --remote --merge
 4. Run `git rm -r --cached path_to_submodule` (no trailing slash).
 5. Run `rm -rf .git/modules/path_to_submodule` (no trailing slash).
 6. Commit `git commit -m "Removed submodule"`.
+7. Delete the now untracked submodule files `rm -rf path_to_submodule`.
 
 Where _path_to_submodule_ is the module to remove (i.e. mist-module).
 
