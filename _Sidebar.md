@@ -58,6 +58,7 @@
 
 ## MiSTer
 * [MiSTer](https://github.com/mister-devel/)
+* [MiSTer-unstable-nightlies](https://github.com/MiSTer-unstable-nightlies)
 * [Cores by Alanswx](https://github.com/alanswx/)
 * [Alanswx - Apple-II](https://github.com/alanswx/Apple-II_MiSTer)
 * [MiSTer FPGA Reference documentation](https://mister-devel.github.io/MkDocs_MiSTer/)
@@ -67,7 +68,9 @@
 * [MC1201](https://misterfpga.org/viewtopic.php?t=2740)
 * [MacPlus](https://misterfpga.org/viewtopic.php?t=288&start=120)
 
-- [Video Modes (MiSTer_alt_1.ini)](https://github.com/atrac17/Integer_Video_Modes/blob/main/releases/LCD/LCD_1280x1024/MiSTer_alt_1.ini)
+- [MiSTer Devel cores](https://github.com/Maverick-Shark/retro/wiki/MiSTer-cores)
+
+* [Video Modes (MiSTer_alt_1.ini)](https://github.com/atrac17/Integer_Video_Modes/blob/main/releases/LCD/LCD_1280x1024/MiSTer_alt_1.ini)
 
 ## Poseidon
 * [Cores ManuFerHi](https://github.com/ManuFerHi/Poseidon)
