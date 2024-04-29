@@ -36,3 +36,12 @@
 
 ## BBC Beeb
 * [MiST-devel](https://github.com/mist-devel/beeb)
+
+## ZX Spectrum 128K
+* [Neptuno-fpga](https://github.com/neptuno-fpga/ZX_Spectrum-128K_Neptuno)
+* [MiST-Rampa069](https://github.com/rampa069/ZX_Spectrum-128K_MIST)
+* [MiST-Gyurco](https://github.com/gyurco/ZX_Spectrum-128K_MIST)
+
+## Sam-Coupe
+* [MiST-Gyurco](https://github.com/gyurco/SAMCoupe_MIST)
+* [DeMiSTity-Rampa069](https://github.com/rampa069/SAM-Coupe_DeMiSTify)
