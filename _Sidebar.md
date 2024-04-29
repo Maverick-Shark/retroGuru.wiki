@@ -69,6 +69,7 @@
 * [MacPlus](https://misterfpga.org/viewtopic.php?t=288&start=120)
 
 - [MiSTer Devel cores](https://github.com/Maverick-Shark/retro/wiki/MiSTer-cores)
+- [ao486 OPL3](https://github.com/gtaylormb/ao486_MiSTer)
 
 * [Video Modes (MiSTer_alt_1.ini)](https://github.com/atrac17/Integer_Video_Modes/blob/main/releases/LCD/LCD_1280x1024/MiSTer_alt_1.ini)
 
