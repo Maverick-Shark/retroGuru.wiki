@@ -36,7 +36,8 @@
 * [DeMistified](https://github.com/DeMistified)
 * [DeMiSTify Tatung-Einstein (by Rampa069)](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Tatung-Einstein)
 
-## DeMiSTify Links
+## DeMiSTify ports
+* [Core ports](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-ports)
 * [DeMiSTify Links](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Links)
 
 ## PLLs
