@@ -73,6 +73,11 @@
 
 * [Video Modes (MiSTer_alt_1.ini)](https://github.com/atrac17/Integer_Video_Modes/blob/main/releases/LCD/LCD_1280x1024/MiSTer_alt_1.ini)
 
+- [MiSTer FPGA Bible](https://boogermann.github.io/Bible_MiSTer/)
+- [Core Configuration String (CONF_STR)]()https://mister-devel.github.io/MkDocs_MiSTer/developer/conf_str/#status-bit-map)
+- [agg23 - MiSTer Config](https://github.com/agg23/mister-config)
+- [MiSTer Config Tool online](https://agg23.github.io/mister-config/)
+
 ## Poseidon
 * [Cores ManuFerHi](https://github.com/ManuFerHi/Poseidon)
 * [Cores RetroCrypta](https://github.com/retrocrypta/Poseidon)
