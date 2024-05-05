@@ -15,7 +15,6 @@
   <img src="https://github.com/Maverick-Shark/retro/assets/10196716/f0abee25-e21c-475b-9bf1-0a9602bd0322" width="350" alt="MB2" title="MiddleBoard dual">
 </p>
 
-
 ```sh
 1. Descomprimir el .rar en la raiz de la microSD copiando el directorio BIN (que contiene los ficheros MBUPD, MBINFO y el dir BPLUGINS) además del UPG2MIST.TAP
 2. Copiar también el contenido de la carpeta MiST (OJO!!! no la carpeta, el contenido) en la raiz de la microSD
@@ -34,6 +33,12 @@
 3. Saltamos al modo BASIC pulsando la tecla ESC
 4. Ejecutar: .mbupd rp2mapp.bin
 ```
+
+### Legacy mode (no OSD menu)
+* It will start in ZX mode
+
+1. Rename MOST folder
+2. Rename BOOT.BIT file
 
 ### MiDi
 <p align="left">
