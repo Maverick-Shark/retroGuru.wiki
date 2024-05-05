@@ -27,12 +27,12 @@
 * **NOTA:** Para volver a la ZXTres, ejecutar el core ZXTRES
 
 
-### MB2 Version 0203
+### MB2 Version 0203 (v2.3) y siguientes
 ```sh
 1. Copiar RP2MAPP.BIN y RP2UAPP.BIN (mist-zx3-fw-only-mb2-0203.zip) en la raiz de la SD
 2. Arrancar el core ZXTRES
-3. Saltamos al modo BASIC pulsando la tecla **ESC**
-4. Ejecutar: **.mbupd rp2mapp.bin**
+3. Saltamos al modo BASIC pulsando la tecla ESC
+4. Ejecutar: .mbupd rp2mapp.bin
 ```
 
 ### MiDi
