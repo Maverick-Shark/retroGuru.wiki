@@ -40,7 +40,8 @@
 1. Rename MOST folder
 2. Rename BOOT.BIT file
 
-* **NOTE:** ZXTRES++ without microSD boots in legacy mode after 8-10 seconds.
+* **NOTE 1:** ZXTRES++ without microSD boots in legacy mode after 8-10 seconds.
+* **NOTE 2:** Rename ZXTRES.BIT file to BOOT.BIT, it'll start ZX core.
 
 ### MiDi
 <p align="left">
