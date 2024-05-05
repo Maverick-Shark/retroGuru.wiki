@@ -40,6 +40,8 @@
 1. Rename MOST folder
 2. Rename BOOT.BIT file
 
+* **NOTE:** ZXTRES++ without microSD boots in legacy mode after 8-10 seconds.
+
 ### MiDi
 <p align="left">
   <img src="https://github.com/Maverick-Shark/retro/assets/10196716/5ccba0ed-719d-4377-8541-0a09521dcb00" width="450" alt="MB2" title="MiDi">
