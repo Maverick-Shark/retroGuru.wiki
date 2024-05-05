@@ -43,6 +43,21 @@
 * **NOTE 1:** ZXTRES++ without microSD boots in legacy mode after 8-10 seconds.
 * **NOTE 2:** Rename ZXTRES.BIT file to BOOT.BIT, it'll start ZX core.
 
+### ZXTRES mode - FLASH
+* Para cargar un fichero ZXTRES_32.ZX3 en la FLASH
+1. Arrancar el core ZXTRES y acto y seguido, mantener la tecla **/** (division) del teclado numérico. 
+2. El core arrancara en modo **root** (se pondra durante la carga del core un instante el fondo rojo).
+3. Apretar la tecla **ESC** para saltar al modo esxdos de ejecución de comandos.
+4. Lanzar el comando **.upgrzx3** (desde el esxdos).
+```sh
+   .upgrzx3
+```
+
+* **NOTA:** El fichero ZXTRES_32.ZX3 contiene una lista de cores (previamente creada) para ser flasheado en la SPIFLASH
+
+### ZXTRES mode - BIOS
+* Para entrar en la bios, durante la carga del core ZXTRES, mantener la tecla de función **F2** apretada.
+
 ### MiDi
 <p align="left">
   <img src="https://github.com/Maverick-Shark/retro/assets/10196716/5ccba0ed-719d-4377-8541-0a09521dcb00" width="450" alt="MB2" title="MiDi">
