@@ -15,6 +15,7 @@
 
 ### Demos
 * 256 colores: TUTTER, en disco 1, letra F
+* BadApple: En disco 3, demo 1, opción 3, MEGapple.
 
 - [MEGApple](https://files.mega65.org?id=2b32fbaf-f78b-47db-b919-564eba9ddab1)
 
