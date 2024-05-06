@@ -34,12 +34,12 @@
 
 ### Keys (Key mapping)
 
-|-------------|--------|----------|-------------|
+| PC Key      | SP Key | MEGA65   | Function    |
+| ----------- | ------ | -------- | ----------- |
 | PC PageDown | RePág  | Restore  | Freeze Menu |
 |             | -      | \        |             |
 |             | ESC    | Run/Stop |             |
-|             | Alt GR |          | Config Menu |
-|-------------|--------|----------|-------------|
+| ALT R       | Alt GR |          | Config Menu |
 
 * [Key Mapping](https://github.com/lgblgblgb/xemu/blob/dev/xemu/c64_kbd_mapping.c)
 
