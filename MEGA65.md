@@ -75,6 +75,7 @@ Note: International keyboard support for the future.
 * [Mega65 Welcome Guide (PDF)](https://files.mega65.org/files/m/mega65welcomeguide_nTGQcU.pdf)
 * [Welcome Guide (PDF)](https://files.mega65.org/files/m/mega65welcomeguide_RKhnNO.pdf)
 
+- [Using Disk](https://dansanderson.com/mega65/welcome/using-disks.html)
 - [Disk Images](https://dansanderson.com/mega65/welcome/try-this-first.html#disk-images)
 - [c65 disk (lha)](https://www.commodore.ca/manuals/funet/cbm/c65/index.html)
 - [c65 Zimmers (demos)](https://www.zimmers.net/anonftp/pub/cbm/c65/index.html)
