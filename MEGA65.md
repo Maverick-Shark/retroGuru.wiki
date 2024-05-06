@@ -13,4 +13,29 @@
 
 * **NOTA:** Seleccionad el disco 1 y la demo A y flipareis !!!
 
-### 
+### Demos
+* 256 colores: TUTTER, en disco 1, letra F
+
+- [MEGApple](https://files.mega65.org?id=2b32fbaf-f78b-47db-b919-564eba9ddab1)
+
+### Modo c64
+* Demos de 256 colores en modo c64 y con sonido: PANORAMA1.D81 y IMAGETST.D81 (la 3)
+
+1. Desde el MEGA65, MOUNT "PANORAMA1.D81"
+2. GO64
+3. Are you sure? Le decimos que Y. Salta al modo c64
+4. LOAD "*"
+5. RUN
+
+* [Getting 256 colour images](https://groups.google.com/g/c65gs-development/c/3oCNm27ulrg)
+* [256 colour images](https://c65gs.blogspot.com/2018/01/displaying-256-colour-images-and-16.html)
+
+### Links
+* [Files Mega65](https://files.mega65.org/)
+* [Mega65 Welcome Guide (PDF)](https://files.mega65.org/files/m/mega65welcomeguide_nTGQcU.pdf)
+
+- [c65 disk (lha)](https://www.commodore.ca/manuals/funet/cbm/c65/index.html)
+- [c65 Zimmers (demos)](https://www.zimmers.net/anonftp/pub/cbm/c65/index.html)
+
+* [cbmconvert](https://dansanderson.com/mega65/welcome/using-disks.html)
+* [Commodore Software - Disk Tools](https://commodore.software/index.php/downloads/category/80-disk-file-transfer-tools)
