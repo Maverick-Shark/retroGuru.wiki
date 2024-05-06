@@ -30,11 +30,50 @@
 * [Getting 256 colour images](https://groups.google.com/g/c65gs-development/c/3oCNm27ulrg)
 * [256 colour images](https://c65gs.blogspot.com/2018/01/displaying-256-colour-images-and-16.html)
 
+
+### Keys (Key mapping)
+
+|-------------|--------|----------|-------------|
+| PC PageDown | RePág  | Restore  | Freeze Menu |
+|             | -      | \        |             |
+|             | ESC    | Run/Stop |             |
+|             | Alt GR |          | Config Menu |
+|-------------|--------|----------|-------------|
+
+* [Key Mapping](https://github.com/lgblgblgb/xemu/blob/dev/xemu/c64_kbd_mapping.c)
+
+- Notes:
+```sh
+Help is F15/16 acts like a function key so on M65 it puts help to screen potentially as a command.
+
+NO SCROLL
+Freezes on list - all but C64
+
+Run/Stop RESTORE
+As standard
+
+LONG RESTORE (only in which modes)
+M65 only (1 second)
+
+Keys in a mode to get all 512 chars on screen at once?
+M65 can. 16 bit text mode, 13 bits for char number. Not implemented.
+
+ALT Key
+Software only - no functions.
+
+Mega Tab / Control * - matrix mode debugger, machine mode monitor that runs independent of the CPU.
+
+Mega Key + <, > , /, : , ; = gives other chars in M65 only.
+
+Note: International keyboard support for the future.
+```
+
 ### Links
 - [Mega65 Public ROM](https://github.com/MEGA65/mega65-rom-public/blob/main/CHANGELOG.md)
 
 * [Files Mega65](https://files.mega65.org/)
 * [Mega65 Welcome Guide (PDF)](https://files.mega65.org/files/m/mega65welcomeguide_nTGQcU.pdf)
+* [Welcome Guide (PDF)](https://files.mega65.org/files/m/mega65welcomeguide_RKhnNO.pdf)
 
 - [c65 disk (lha)](https://www.commodore.ca/manuals/funet/cbm/c65/index.html)
 - [c65 Zimmers (demos)](https://www.zimmers.net/anonftp/pub/cbm/c65/index.html)
