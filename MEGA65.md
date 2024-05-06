@@ -68,6 +68,19 @@ Mega Key + <, > , /, : , ; = gives other chars in M65 only.
 Note: International keyboard support for the future.
 ```
 
+
+### Steps to Copy an SD Card Disk Image to a 3.5” Floppy Disk
+
+* Below are the succinct steps:
+
+1. Insert a 3.5” floppy disk into the MEGA65 floppy drive bay. The disk does not need to be formatted.
+2. Use the MOUNT command to mount the 3.5” floppy disk to unit/drive 8 (the default)
+3. Insert an SD Card into the MEGA65 that contains the disk image you want to copy to the 3.5” floppy disk.
+4. Use the DIR U12 command to list the contents of the SD Card on the MEGA65.
+5. Use the MOUNT <FILENAME>,U9 command to mount a disk image from the SD Card to unit/drive 9.
+6. Use the BACKUP U9 TO U8 command to copy the SD card disk image contents to the 3.5” floppy disk. This process will take a long time and there’s no visual sign. Be patient.
+7. Verify the contents on the 3.5” floppy disk using the DIR command.
+
 ### Links
 * [Mega65 Public ROM](https://github.com/MEGA65/mega65-rom-public/blob/main/CHANGELOG.md)
 
