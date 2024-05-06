@@ -81,6 +81,11 @@ Note: International keyboard support for the future.
 6. Use the BACKUP U9 TO U8 command to copy the SD card disk image contents to the 3.5” floppy disk. This process will take a long time and there’s no visual sign. Be patient.
 7. Verify the contents on the 3.5” floppy disk using the DIR command.
 
+### Games
+
+* [Hibernated 1](https://8bitgames.itch.io/hibernated1)
+* [Hibernated 1 Director Cut](https://www.polyplay.xyz/Hibernated-1-Directors-Cut-MEGA65_1)
+
 ### Links
 * [Mega65 Public ROM](https://github.com/MEGA65/mega65-rom-public/blob/main/CHANGELOG.md)
 
