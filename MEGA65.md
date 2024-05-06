@@ -31,6 +31,8 @@
 * [256 colour images](https://c65gs.blogspot.com/2018/01/displaying-256-colour-images-and-16.html)
 
 ### Links
+- [Mega65 Public ROM](https://github.com/MEGA65/mega65-rom-public/blob/main/CHANGELOG.md)
+
 * [Files Mega65](https://files.mega65.org/)
 * [Mega65 Welcome Guide (PDF)](https://files.mega65.org/files/m/mega65welcomeguide_nTGQcU.pdf)
 
