@@ -32,7 +32,7 @@
 * [256 colour images](https://c65gs.blogspot.com/2018/01/displaying-256-colour-images-and-16.html)
 
 * Demos INTRO Disk #03:
-   MEGAJuggler
+   MEGAJuggler (es el Juggler de Amiga)
    Megapoly
    Megatornado
    LARVAE - Screen save PET (se mueve con los cursores)
