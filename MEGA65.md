@@ -31,13 +31,17 @@
 * [Getting 256 colour images](https://groups.google.com/g/c65gs-development/c/3oCNm27ulrg)
 * [256 colour images](https://c65gs.blogspot.com/2018/01/displaying-256-colour-images-and-16.html)
 
-* Demos INTRO Disk #03:
+- Demos INTRO Disk #03:
    MEGAJuggler (es el Juggler de Amiga)
    Megapoly
    Megatornado
    LARVAE - Screen save PET (se mueve con los cursores)
    Matrix Demo (es Matrix!!!)
    
+* Volver al modo c65
+```sh
+  SYS58552
+```
 
 ### Keys (Key mapping)
 
