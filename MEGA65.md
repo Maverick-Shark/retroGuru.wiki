@@ -45,14 +45,42 @@
 
 ### Keys (Key mapping)
 
-| PC Key      | SP Key | MEGA65    | Function    |
-| ----------- | ------ | --------- | ----------- |
-| PC PageDown | RePág  | Restore   | Freeze Menu |
-|             | -      | \         |             |
-|             | ESC    | Run/Stop  |             |
-| WIN         | WIN    | C= / MEGA |             |
-| ALT R       | Alt GR |           | Config Menu |
+| PC Key      | SP Key  | MEGA65    | Function    |
+| ----------- | ------- | --------- | ----------- |
+| PAGE UP     | RePág   | RESTORE   | Freeze Menu |
+|             | -       | \         |             |
+|             | ESC     | RUN/STOP  |             |
+| WINDOWS     | WINDOWS | C= / MEGA |             |
+| ALT R       | Alt GR  |           | Config Menu |
+| F1          | | | 40/80 Column Mode
+| F3          | | | Directory
+| Shift-F3    | | | DIR “*=PRG”
+| F5          | | | Forward a Word
+| F7          | | | Back a Word
+| Shift-F7    | | | Monitor
+| F12         | | | Delete
+| NUM Lock    | | | Activate WASD Joystick Mode
+| @ | ”
+| ^ | &
+| & | ’
+| * | (
+| ( | )
+| = | -
+| [ | @
+| ] | *
+| \ | =
+| ; | :
+| ’ | ;
+| DEL | ↑
+| INS | £
 
+<!--EndFragment-->
+</body>
+</html>
+
+<!--EndFragment-->
+</body>
+</html>
 * [Key Mapping](https://github.com/lgblgblgb/xemu/blob/dev/xemu/c64_kbd_mapping.c)
 
 - RESET (MiST): CTRL + ALT + ALT GR 
