@@ -8,7 +8,7 @@
  6. Una vez terminado el formateo, sacad la tarjeta microSD y copiad el contenido del MEGA65 (rom, d81, etc...) en la raiz de la tarjeta.
  7. Copiad también el core.bit y cread la carpeta mist con el core del MEGA65 y el fichero mist.ini cómo antes.
  8. Arrancad la ZXTres con la microSD puesta.
- 9. Arrancará automáticamente con el menú de configuración, aceptad la configuración por defecto con la tecla **RETRUN**.
+ 9. Arrancará automáticamente con el menú de configuración, aceptad la configuración por defecto con la tecla **RETURN**.
 10. Finalmente, bootea con el menu de selección de los discos.
 
 * **NOTA:** Seleccionad el disco 1 y la demo A y flipareis !!!
