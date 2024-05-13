@@ -91,6 +91,7 @@ Note: International keyboard support for the future.
 6. Use the BACKUP U9 TO U8 command to copy the SD card disk image contents to the 3.5” floppy disk. This process will take a long time and there’s no visual sign. Be patient.
 7. Verify the contents on the 3.5” floppy disk using the DIR command.
 
+* Extended COPY command:
 ```sh
   COPY U8 TO U11         :REM COPY ALL FILES
   COPY “T*”,U9 TO U8     :REM COPY FILES STARTING WITH ‘T’
