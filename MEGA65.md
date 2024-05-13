@@ -31,19 +31,29 @@
 * [Getting 256 colour images](https://groups.google.com/g/c65gs-development/c/3oCNm27ulrg)
 * [256 colour images](https://c65gs.blogspot.com/2018/01/displaying-256-colour-images-and-16.html)
 
+* Demos INTRO Disk #03:
+   MEGAJuggler
+   Megapoly
+   Megatornado
+   LARVAE - Screen save PET (se mueve con los cursores)
+   Matrix Demo (es Matrix!!!)
+   
 
 ### Keys (Key mapping)
 
-| PC Key      | SP Key | MEGA65   | Function    |
-| ----------- | ------ | -------- | ----------- |
-| PC PageDown | RePág  | Restore  | Freeze Menu |
-|             | -      | \        |             |
-|             | ESC    | Run/Stop |             |
-| ALT R       | Alt GR |          | Config Menu |
+| PC Key      | SP Key | MEGA65    | Function    |
+| ----------- | ------ | --------- | ----------- |
+| PC PageDown | RePág  | Restore   | Freeze Menu |
+|             | -      | \         |             |
+|             | ESC    | Run/Stop  |             |
+| WIN         | WIN    | C= / MEGA |             |
+| ALT R       | Alt GR |           | Config Menu |
 
 * [Key Mapping](https://github.com/lgblgblgb/xemu/blob/dev/xemu/c64_kbd_mapping.c)
 
-- Notes:
+- RESET (MiST): CTRL + ALT + ALT GR 
+
+* Notes:
 ```sh
 Help is F15/16 acts like a function key so on M65 it puts help to screen potentially as a command.
 
@@ -67,8 +77,7 @@ Mega Tab / Control * - matrix mode debugger, machine mode monitor that runs inde
 Mega Key + <, > , /, : , ; = gives other chars in M65 only.
 
 Note: International keyboard support for the future.
-```
-
+``` 
 
 ### Steps to Copy an SD Card Disk Image to a 3.5” Floppy Disk
 
