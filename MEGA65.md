@@ -104,6 +104,23 @@ Note: International keyboard support for the future.
   DIR W
   $ W
 ```
+* Mode 40/80 columns
+```sh
+  MODE 40           :switches to 40 column mode
+  MODE 80           :switches to 80 column mode
+```
+
+```sh
+  TEXT x,y,value[,flag]
+```
+Set character at x,y to value (if flag == 1 or flag is missing)
+Set color attribute at x,y, to value (if flag == 2)
+
+```sh
+  RTEXT(x,y,flag)
+```
+Returns char value at position x,y (if flag == 1)
+Returns color attribute at position x,y (if flag == 2)
 
 ### Games
 * [Hibernated 1](https://8bitgames.itch.io/hibernated1)
