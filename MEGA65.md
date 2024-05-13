@@ -143,4 +143,7 @@ Returns color attribute at position x,y (if flag == 2)
 * [cbmconvert](https://dansanderson.com/mega65/welcome/using-disks.html)
 * [Commodore Software - Disk Tools](https://commodore.software/index.php/downloads/category/80-disk-file-transfer-tools)
 
-- [archive.org](https://archive.org/download/mega65)
+- [MEGA65 ROM History (versions)](https://www.m-e-g-a.org/mega65-rom-history/)
+
+* [archive.org](https://archive.org/download/mega65)
+* [mega65r6](https://web.archive.org/web/*/https://files.mega65.org/*)
