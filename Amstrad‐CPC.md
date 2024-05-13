@@ -8,7 +8,16 @@
 
 ### CP/M
 
-* MicroPro WordStar v3.00 [boo
+* MicroPro WordStar v3.00 [boot]
 ```sh
   |cpm
+```
+
+* Samurax (Multiplan, es un excel)
+1. Arrancar Samurax
+2. Montar en la A el software (disco) del Multiplan
+3. Ejecutar:
+```sh
+ $ exit
+ A> mp
 ```
