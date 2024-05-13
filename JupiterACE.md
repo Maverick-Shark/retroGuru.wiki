@@ -24,4 +24,4 @@
 * F6 - LOAD
 * F7 - FF
 
-- RESET - Tecla F9
+- F9 - RESET
