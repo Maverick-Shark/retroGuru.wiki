@@ -19,6 +19,13 @@
 
 - [MEGApple](https://files.mega65.org?id=2b32fbaf-f78b-47db-b919-564eba9ddab1)
 
+- Demos INTRO Disk #03:
+  - MEGAJuggler (es el Juggler de Amiga)
+  - Megapoly
+  - Megatornado
+  - LARVAE - Screen save PET (se mueve con los cursores)
+  - Matrix Demo (es Matrix!!!)
+
 ### Modo c64
 * Demos de 256 colores en modo c64 y con sonido: PANORAMA1.D81 y IMAGETST.D81 (la 3)
 
@@ -30,15 +37,8 @@
 
 * [Getting 256 colour images](https://groups.google.com/g/c65gs-development/c/3oCNm27ulrg)
 * [256 colour images](https://c65gs.blogspot.com/2018/01/displaying-256-colour-images-and-16.html)
-
-- Demos INTRO Disk #03:
-   MEGAJuggler (es el Juggler de Amiga)
-   Megapoly
-   Megatornado
-   LARVAE - Screen save PET (se mueve con los cursores)
-   Matrix Demo (es Matrix!!!)
    
-* Volver al modo c65
+- Volver al modo c65
 ```sh
   SYS58552
 ```
@@ -74,13 +74,6 @@
 | DEL | ↑
 | INS | £
 
-<!--EndFragment-->
-</body>
-</html>
-
-<!--EndFragment-->
-</body>
-</html>
 * [Key Mapping](https://github.com/lgblgblgb/xemu/blob/dev/xemu/c64_kbd_mapping.c)
 
 - RESET (MiST): CTRL + ALT + ALT GR 
