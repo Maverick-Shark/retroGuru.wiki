@@ -100,6 +100,29 @@
 ### Board Test
 * [Board Test](https://github.com/zxtres/cores/tree/main/testplaca)
 
+### Brick Recovery (FLASH)
+
+* **FT232 programmer**
+
+  * ADBUS0 --> TCLK
+  * ADBUS1 --> TDI
+  * ADBUS2 --> TDO
+  * ADBUS3 --> TMS
+  * GND -----> GND
+
+**Note:** Do not forget to connect the GND to the board
+
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/42a1b251-3eca-4a9a-8b4b-1a72748346de" width="350" title="ZXTres++">
+</p>
+
+```sh
+  openFPGALoader -c ft232 --detect
+  openFPGALoader -c ft232 recovery.bit
+```
+
+* [recovery_a200.zip](https://github.com/zxtres/cores/tree/main/recovery)
+
 ## Links
 * [Firmware releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
 * [How To - Upgrading Firmware](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Upgrading-Firmware)
