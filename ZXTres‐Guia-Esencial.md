@@ -127,8 +127,10 @@
 * [Firmware releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
 * [How To - Upgrading Firmware](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Upgrading-Firmware)
 
-- [Manual](https://zxtres.github.io/wiki/manual_es.html)
-- [ZXUNO](https://github.com/zxdos/zxuno/tree/master/doc)
-- [Manual desUBIKado](http://desubikado.sytes.net/zx-uno-faq-version-desubikado/)
+- [ZXTRES Wiki benitoss](https://github.com/zxtres/wiki/wiki)
 
-* [How To Unbrick ZXTRES](https://github.com/zxtres/wiki/wiki/How-to-Unbrick-ZXTRES-or-Programming-the-Artix7-Xilinx#use-openfpgaloader-program)
+* [Manual](https://zxtres.github.io/wiki/manual_es.html)
+* [ZXUNO](https://github.com/zxdos/zxuno/tree/master/doc)
+* [Manual desUBIKado](http://desubikado.sytes.net/zx-uno-faq-version-desubikado/)
+
+- [How To Unbrick ZXTRES](https://github.com/zxtres/wiki/wiki/How-to-Unbrick-ZXTRES-or-Programming-the-Artix7-Xilinx#use-openfpgaloader-program)
