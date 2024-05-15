@@ -3,10 +3,33 @@
   <img src="https://github.com/Maverick-Shark/retro/assets/10196716/d9697362-44ba-44ff-8009-ea7d111254d4" width="450" title="ZXTres++">
 </p>
 
+## Modo ZXTres
+* BIOS - Desde el modo MiST, seleccionar el core ZXTRES y seguidamente mantener apretado la tecla F2
+* Menu ESXDOS - Desde el modo MiST, seleccionar el core ZXTRES y seguidamente mantener apretado la tecla F5
+
+| PC Key | ZX |
+| --- | --- |
+| F2 | BIOS |
+| F5 | Menu ESXDOS |
+| F10 | GRAPH |
+| ESC | BREAK |
+| Bloq Despl | 15 KHz |
+
+* SOFT RESET: CTRL + ALT + SUPR
+* HARD RESET: CTRL + ALT + Back SPACE
+* NMI CALL:   CTRL + ALT + F5
+ 
+### Keyboard (Key mapping)
+
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/bee05a8d-e48e-4644-93fa-a04e6b2ed881" width="750" title="Keyboard">
+</p>
+
 ## Firmware
-* [r11](https://github.com/zxtres/cores/blob/main/_MiddleBoardFirmware/rp2mb-r11upg.zip)
-* [r12](https://github.com/zxtres/cores/blob/main/_MiddleBoardFirmware/rp2mb-r12upg.zip)
-* [0203](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases/tag/v2)
+* [MiddleBoard r11](https://github.com/zxtres/cores/blob/main/_MiddleBoardFirmware/rp2mb-r11upg.zip)
+* [MiddleBoard r12](https://github.com/zxtres/cores/blob/main/_MiddleBoardFirmware/rp2mb-r12upg.zip)
+
+- [Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
 
 ### Cómo actualizar la Middle Board (0202)
 
