@@ -106,3 +106,4 @@
 
 - [Manual](https://zxtres.github.io/wiki/manual_es.html)
 - [ZXUNO](https://github.com/zxdos/zxuno/tree/master/doc)
+- [Manual DesUBI](http://desubikado.sytes.net/zx-uno-faq-version-desubikado/)
