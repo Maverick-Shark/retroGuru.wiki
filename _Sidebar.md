@@ -101,7 +101,8 @@
 * [GitHub Ingloriond](https://github.com/ingloriond)
 
 ## SiDi
-* [SiDi](https://github.com/eubrunosilva/SiDi)
+* [SiDi-PFGA ManuFerHi](https://github.com/ManuFerHi/SiDi-FPGA)
+* [SiDi eubrunosilva](https://github.com/eubrunosilva/SiDi)
 
 ## NeptUNO
 * [NeptUNO Binaries](https://github.com/neptuno-fpga/Binaries)
