@@ -60,7 +60,7 @@
 ### Legacy mode (no OSD menu)
 * It will start in ZX mode
 
-1. Rename MOST folder
+1. Rename MiST folder
 2. Rename BOOT.BIT file
 
 * **NOTE 1:** ZXTRES++ without microSD boots in legacy mode after 8-10 seconds.
@@ -101,5 +101,8 @@
 * [Board Test](https://github.com/zxtres/cores/tree/main/testplaca)
 
 ## Links
-https://github.com/ZXMicroJack/mist-firmware-rp2040/releases/tag/v2
-https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Upgrading-Firmware
+* [Firmware releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
+* [How To - Upgrading Firmware](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Upgrading-Firmware)
+
+- [Manual](https://zxtres.github.io/wiki/manual_es.html)
+- [ZXUNO](https://github.com/zxdos/zxuno/tree/master/doc)
