@@ -132,6 +132,11 @@
 ## HP48
 * [HP48](https://github.com/Maverick-Shark/retro/wiki/HP48)
 
+## GnW
+* [GnW Forum](https://forums.bannister.org/ubbthreads.php?ubb=showflat&Number=97003&page=413) **Tronica Super Goal Keeper (SK-10)**
+* [GnW Art](https://drive.google.com/drive/folders/1vl9O-0jIGCHHY_lrWpOwBtqTXEKsVGOY) **See NON-NINTENDO dir**
+* [MAME](https://bda.retroroms.info:82/downloads/mame/)
+
 ## Others
 * [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
 * [Install Ubuntu 22.04 on Win11 (WSL)](https://github.com/Maverick-Shark/retro/wiki/Install-Ubuntu-22.04-on-Win11-(WSL))
