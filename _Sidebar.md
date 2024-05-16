@@ -95,10 +95,13 @@
 * [Guía Esencial](https://github.com/Maverick-Shark/retro/wiki/ZXTres%E2%80%90Guia-Esencial)
 * [Official Repository](https://github.com/zxtres)
 * [ZXTres Wiki](https://github.com/zxtres/wiki/wiki)
-* [Cores ported to ZXTres](https://github.com/zxtres/cores)
-* Mist Cores ported to ZXTRES: (soon)
-* [GitHub MicroJack](https://github.com/ZXMicroJack)
-* [GitHub Ingloriond](https://github.com/ingloriond)
+
+- [Cores ported to ZXTres](https://github.com/zxtres/cores)
+- Mist Cores ported to ZXTRES: (soon)
+- [GitHub MicroJack](https://github.com/ZXMicroJack)
+- [GitHub Ingloriond](https://github.com/ingloriond)
+
+* [ZX3 Downloader](https://github.com/kounch/ZX3_Downloader/blob/main/ZX3_Downloader.py)
 
 ## SiDi
 * [SiDi-PFGA ManuFerHi](https://github.com/ManuFerHi/SiDi-FPGA)
