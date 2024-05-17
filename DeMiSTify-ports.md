@@ -12,9 +12,9 @@
 * [MC1201 by Forth32](https://github.com/forth32/mc1201-02)
 * [MC1201 by Xolod79](https://github.com/xolod79/MC1201)
 
-* [FPGA-реплика ЭВМ ДВК-3 и платы МС1201](https://zx-pk.ru/threads/32650-fpga-replika-evm-dvk-3-i-platy-ms1201.html)
-* [FPGA-реплика ЭВМ ДВК-3 и платы МС1201 - Page 31](https://zx-pk.ru/threads/32650-fpga-replika-evm-dvk-3-i-platy-ms1201/page31.html)
-* [PDP-11 на FPGA](https://www.phantom.sannata.org/viewtopic.php?t=40285&start=11#p627286)
+- [FPGA-реплика ЭВМ ДВК-3 и платы МС1201](https://zx-pk.ru/threads/32650-fpga-replika-evm-dvk-3-i-platy-ms1201.html)
+- [FPGA-реплика ЭВМ ДВК-3 и платы МС1201 - Page 31](https://zx-pk.ru/threads/32650-fpga-replika-evm-dvk-3-i-platy-ms1201/page31.html)
+- [PDP-11 на FPGA](https://www.phantom.sannata.org/viewtopic.php?t=40285&start=11#p627286)
 
 ## Core BK0011M
 * [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
