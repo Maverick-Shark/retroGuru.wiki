@@ -22,7 +22,7 @@
 ### Keyboard (Key mapping)
 
 <p align="left">
-  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/bee05a8d-e48e-4644-93fa-a04e6b2ed881" width="750" title="Keyboard">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/bee05a8d-e48e-4644-93fa-a04e6b2ed881" width="700" title="Keyboard">
 </p>
 
 ## Firmware
