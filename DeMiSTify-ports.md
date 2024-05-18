@@ -18,8 +18,8 @@
 
 ## Core BK0011M
 * [SiDi128 - gyurco](https://github.com/gyurco/BK0011M_MIST)
+* [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
 
-- [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
 - [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
 - [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
 - [MiSTer](https://github.com/MiSTer-devel/BK0011M_MiSTer)
