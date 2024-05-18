@@ -17,14 +17,16 @@
 - [PDP-11 на FPGA](https://www.phantom.sannata.org/viewtopic.php?t=40285&start=11#p627286)
 
 ## Core BK0011M
-* [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
-* [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
-* [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
-* [MiSTer](https://github.com/MiSTer-devel/BK0011M_MiSTer)
+* [SiDi128 - gyurco](https://github.com/gyurco/BK0011M_MIST)
 
-- [BK-0011M core: added Covox support](https://misterfpga.org/viewtopic.php?t=715)
-- [BK-0011M core: added Covox support](https://misterfpga.org/viewtopic.php?p=86646#p86646)
-- [MiSTer - smaslovski (covox)](https://github.com/smaslovski/BK0011M_MiSTer)
+- [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
+- [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
+- [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
+- [MiSTer](https://github.com/MiSTer-devel/BK0011M_MiSTer)
+
+* [BK-0011M core: added Covox support](https://misterfpga.org/viewtopic.php?t=715)
+* [BK-0011M core: added Covox support](https://misterfpga.org/viewtopic.php?p=86646#p86646)
+* [MiSTer - smaslovski (covox)](https://github.com/smaslovski/BK0011M_MiSTer)
 
 ## Core QL
 * [Rampa069](https://github.com/rampa069/QL_MiSTer/)
