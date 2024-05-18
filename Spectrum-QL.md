@@ -56,7 +56,9 @@ Primer arranque: F1 -> Monitor
 
 ### Entorno
 
-![image](https://github.com/Maverick-Shark/retro/assets/10196716/2d1779bf-9960-47f5-871b-b7ba46769ef3)
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/2d1779bf-9960-47f5-871b-b7ba46769ef3" width="500" title="Framework">
+</p>
 
 * Pantalla color Blanco (canal #2): Ejecución de los comandos
 * Pantalla color Rojo (canal #1)
