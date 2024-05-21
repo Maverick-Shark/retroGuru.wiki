@@ -23,6 +23,7 @@
 * [MEGA65](https://github.com/Maverick-Shark/retro/wiki/MEGA65)
 * [EG2000 Colour Genie](https://github.com/Maverick-Shark/retro/wiki/EG2000-Colour-Genie)
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
+* [Fujitsu FM7](https://github.com/Maverick-Shark/retro/wiki/Fujitsu-FM7)
 * [Jupiter ACE](https://github.com/Maverick-Shark/retro/wiki/JupiterACE)
 * [Memotech MTX512](https://github.com/Maverick-Shark/retro/wiki/Memotech-MTX)
 * [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
