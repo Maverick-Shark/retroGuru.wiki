@@ -11,6 +11,9 @@
 * [CoCo2_MiSTer MiSTer-devel](https://github.com/MiSTer-devel/CoCo3_MiSTer)
 * [CoCo3_MiSTer MiSTer-devel](https://github.com/MiSTer-devel/CoCo3_MiSTer)
 
-### Links
+### Links - Patreon Roger Taylor
 * [TRS-80/Tandy Color Computer and Dragon FPGA Cores](https://www.patreon.com/posts/trs-80-tandy-and-37455837)
 * [A "Real" Glimpse at the "Deluxe" Color Computer](https://www.patreon.com/posts/real-glimpse-at-101654782)
+
+### TOSEC
+* [TOSEC: Tandy TRS-80 Color Computer (2012-04-23)](https://archive.org/details/Tandy_TRS80_Color_Computer_TOSEC_2012_04_23)
