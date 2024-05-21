@@ -21,6 +21,7 @@
 * [C16](https://github.com/Maverick-Shark/retro/wiki/C16)
 * [C64](https://github.com/Maverick-Shark/retro/wiki/C64)
 * [MEGA65](https://github.com/Maverick-Shark/retro/wiki/MEGA65)
+* [CoCo](https://github.com/Maverick-Shark/retro/wiki/CoCo)
 * [EG2000 Colour Genie](https://github.com/Maverick-Shark/retro/wiki/EG2000-Colour-Genie)
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
 * [Fujitsu FM7](https://github.com/Maverick-Shark/retro/wiki/Fujitsu-FM7)
