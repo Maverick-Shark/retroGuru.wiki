@@ -27,6 +27,7 @@
 * [Fujitsu FM7](https://github.com/Maverick-Shark/retro/wiki/Fujitsu-FM7)
 * [Jupiter ACE](https://github.com/Maverick-Shark/retro/wiki/JupiterACE)
 * [Memotech MTX512](https://github.com/Maverick-Shark/retro/wiki/Memotech-MTX)
+* [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
 * [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
 * [Tatung Einstein](https://github.com/Maverick-Shark/retro/wiki/Tatung-Einstein)
 * [TSConf](https://github.com/Maverick-Shark/retro/wiki/TSConf)
