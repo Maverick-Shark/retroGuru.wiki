@@ -306,6 +306,8 @@ Remote Site:   /cbm8bits/c64/applications/[TAP]
 ### Libros C64 - Lulu
 * https://pickledlight.blogspot.com/p/commodore-64-guides.html
 
+### Revistas (de juegos) y libros publicados en Italia
+* [Edicola 8Bit](https://www.edicola8bit.com/default.php)
 
 ## C128
 ### C128 - Software
