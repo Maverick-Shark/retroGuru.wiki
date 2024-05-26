@@ -7,10 +7,10 @@
 * [Core puu - 1st version](http://fpga8801.seesaa.net/article/493007356.html)
 * [Core puu](http://fpga8801.seesaa.net/article/502956059.html)
 
-* [FMTOWNS CD Collection](https://archive.org/details/fmtownscdcollection)
-* [FMTOWNS TOSEC](https://archive.org/details/Fujitsu_FM_Towns_TOSEC_2012_04_23)
-* [FMTOWNS Neo Kobe](https://archive.org/details/Neo_Kobe_Fujitsu_FM_Towns_2016-02-25)
-* [FMTOWNS Neo Kobe Repack](https://archive.org/details/neo_kobe_fujitsu_fm_towns_2016-02-25-repack_20200803)
+- [FMTOWNS CD Collection](https://archive.org/details/fmtownscdcollection)
+- [FMTOWNS TOSEC](https://archive.org/details/Fujitsu_FM_Towns_TOSEC_2012_04_23)
+- [FMTOWNS Neo Kobe](https://archive.org/details/Neo_Kobe_Fujitsu_FM_Towns_2016-02-25)
+- [FMTOWNS Neo Kobe Repack](https://archive.org/details/neo_kobe_fujitsu_fm_towns_2016-02-25-repack_20200803)
 
 ### ROM (Bios)
 
