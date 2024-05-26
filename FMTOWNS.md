@@ -1,3 +1,4 @@
+## Fujitsu FMTOWNS
 
 ### MiSTer Forum
 * [MiSTer Forum](https://misterfpga.org/viewtopic.php?p=62676#p62676)
@@ -8,6 +9,8 @@
 
 *[FMTOWNS CD Collection](https://archive.org/details/fmtownscdcollection)
 *[FMTOWNS TOSEC](https://archive.org/details/Fujitsu_FM_Towns_TOSEC_2012_04_23)
+*[FMTOWNS Neo Kobe](https://archive.org/details/Neo_Kobe_Fujitsu_FM_Towns_2016-02-25)
+*[FMTOWNS Neo Kobe Repack](https://archive.org/details/neo_kobe_fujitsu_fm_towns_2016-02-25-repack_20200803)
 
 ### ROM (Bios)
 
