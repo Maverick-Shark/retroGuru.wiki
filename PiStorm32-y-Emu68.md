@@ -1,6 +1,8 @@
 ## Imagen RW PiStorm EMu68k
 * [Imagen para PiStorm con EMU68K de RW](https://retrowiki.es/viewtopic.php?f=23&t=200037554)
 
+- [PiStorm-Emu68 Setup Guide Tutorial](https://www.retro32.com/amiga-resources/080220223836-amiga-pistorm-emu68-setup-guide-tutorial)
+- [Emu68 en PiStorm](https://www.winuaespanol.com/phpbb3/viewtopic.php?p=13317#p13317) **WinUAE en Español**
 
 ## Preparar la microSD (64GB)
 
