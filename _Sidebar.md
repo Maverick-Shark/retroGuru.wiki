@@ -123,6 +123,23 @@
 ## NeptUNO+
 * [NeptUNO+](https://github.com/neptunoplus)
 
+## Analogue Pocket
+
+* [Pocket Updater](https://github.com/RetroDriven/Pocket_Updater)
+* [Pocket Updater Utility](https://github.com/mattpannella/pocket-updater-utility)
+* [Pocket Sync](https://github.com/neil-morrison44/pocket-sync)
+
+- [Cores Inventory](https://openfpga-cores-inventory.github.io/analogue-pocket/)
+- [Cores](https://github.com/spiritualized1997)
+- [Other cores](https://github.com/nullobject/openfpga-tecmo/releases/)
+
+* [Supervisión](https://github.com/opengateware/console-supervision)
+* [GnW](https://github.com/agg23/fpga-gameandwatch/)
+* [HowTo](https://youtu.be/s7Wcoos7n4s)
+* [Pocket Cores – Strt-Slct](https://strt-slct.com/openfpga/)
+
+- [GamePacks](https://archive.org/download/htgdb-gamepacks
+
 ## Amiga
 * [Comandos CLI](https://github.com/Maverick-Shark/retro/wiki/Comandos)
 * [CompactFlash image](https://github.com/Maverick-Shark/retro/wiki/4GB-CF)
