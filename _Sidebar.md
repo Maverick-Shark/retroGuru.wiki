@@ -15,6 +15,7 @@
 * [Atari ST](https://github.com/Maverick-Shark/retro/wiki/Atari-ST)
 * [Amstrad CPC](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90CPC)
 * [Amstrad PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
+* [Apple //e](https://github.com/Maverick-Shark/retro/wiki/Apple%E2%80%90IIe)
 * [BBC](https://github.com/Maverick-Shark/retro/wiki/BBC)
 * [BK0011M](https://github.com/Maverick-Shark/retro/wiki/BK0011M)
 * [Vic20](https://github.com/Maverick-Shark/retro/wiki/Vic20)
