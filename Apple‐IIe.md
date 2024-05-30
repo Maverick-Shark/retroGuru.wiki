@@ -1,0 +1,77 @@
+
+###
+https://misterfpga.org/viewtopic.php?t=141&start=270
+
+
+### Two-Line Beagle Bros
+https://www.reddit.com/r/apple2/comments/g4vtgj/twoline_beagle_bros/?rdt=36300
+
+![image](https://github.com/Maverick-Shark/retro/assets/10196716/2d1f1a55-fbe8-4c07-bb30-e1edbe57a809)
+
+https://www.facebook.com/groups/418327412201896/permalink/420023238698980/
+
+###
+https://www.scullinsteel.com/apple//e#
+https://a2ciderpress.com/
+
+### Books
+https://mirrors.apple2.org.za/Apple%20II%20Documentation%20Project/Books/
+
+### Games collections - Woz-a-day
+https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/games/collections/woz-a-day/
+
+### Sources
+https://apple2online.com/
+
+### Importing Applesoft BASIC programs on the Apple IIe
+https://scruss.com/blog/2017/09/18/importing-applesoft-basic-programs-on-the-apple-iie/
+
+### Storing BASIC programs in a virtual floppy with Apple II emulators
+https://www.youtube.com/watch?v=mjZDe5nqi7k
+
+### Transferring BASIC code between laptop and Apple IIe
+https://www.reddit.com/r/apple2/comments/11efppy/transferring_basic_code_between_laptop_and_apple/
+
+### AppleCommander
+https://applecommander.github.io/install/
+https://github.com/AppleCommander/AppleCommander/releases
+https://applecommander.sourceforge.net/index.html#download
+
+GNU bash script for Linux or Mac OS X (ac.sh):
+```sh
+#!/bin/sh
+java -jar ~/bin/ac.jar "${@}"
+```
+
+MS DOS batch file (ac.bat):
+````sh
+@echo off
+java -jar AppleCommander-ac-1.9.0.jar %*
+```
+
+### Maze gen
+```sh
+1 S = 10:L = 9: GOSUB 20:S = 9
+2 GOSUB 20:S = 8: GOSUB 20:S = 7: GOSUB 20
+3 S = 6:L = 7:GOSUB 20:S = 5:L = 5: GOSUB 20
+10 PRINT : PRINT "MAX LEVEL REACHED": END
+20 HOME : HGR : HCOLOR= 7
+30 FOR Y = 0 TO 150 STEP S:FOR X = 0 TO 270 STEP S
+40 A = 0:B = L:IF RND (1) > .5 THEN A = L:B= 0
+50 HPLOT X,Y + A TO X + L,Y + B
+60 NEXT : NEXT : VTAB 24
+70 PRINT "NEXT MAZE ";:GET A$: RETURN
+```
+
+Horizontal/vertical lines
+```sh
+50 HPLOT X,Y TO X + A,Y + B
+```
+
+### Beagle
+```sh
+0 REM BEAGLE -- BY ROBY SHERMAN
+1 GR :P = 1:A$ = "DF!CBEBJF!BBHAHAFA!AAKAFAAFAA!AADGAADAADAAGBA!EIAABAAHCA!EACACAAAAABHCA!EBBABBAAAAABBABBCA!AABFACAAAAABABCA!AAAGACAAAAAHAB!ABBCCCAAAAABBF!BAEAAACACAEDBA!CAEACAKCAA!DAFBGDBABA!EAEAFBADBB!FEIADB!UD!A!":S = LEN (A$): FOR U = = 10 to 26:X = 4
+2 C = 1: FOR R = 5 TO 50:Q = ASC ( MID$ (A$,P,1)):P = P + 1:C = C <  > 1: COLOR = C * 15:K = 1:C = C - (Q = 33) * C:J = J + (Q = 33) * 99 - (Q = 33) * J:R = R + (Q = 33) * 51 - (Q = 33) * R:C = C - (P = S) * C:K = K + (P = S) * 99 - (P = S) * K:R = R + (P = S) * 51 - (P = S) * R:U = U + (P = S) *23 - (P - S) * U: FOR J = K TO Q -64: PLOT X,U : X = X + 1: NEXT : NEXT : NEXT
+```
+
