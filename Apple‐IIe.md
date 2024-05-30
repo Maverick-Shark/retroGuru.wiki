@@ -10,8 +10,9 @@ https://www.reddit.com/r/apple2/comments/g4vtgj/twoline_beagle_bros/?rdt=36300
 
 https://www.facebook.com/groups/418327412201896/permalink/420023238698980/
 
-###
-https://www.scullinsteel.com/apple//e#
+### Emuladores
+https://www.scullinsteel.com/
+https://www.scullinsteel.com/apple//e# **Online**
 https://a2ciderpress.com/
 
 ### Books
@@ -42,7 +43,6 @@ GNU bash script for Linux or Mac OS X (ac.sh):
 #!/bin/sh
 java -jar ~/bin/ac.jar "${@}"
 ```
-
 
 MS DOS batch file (ac.bat):
 ```sh
