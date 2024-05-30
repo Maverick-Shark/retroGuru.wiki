@@ -43,8 +43,9 @@ GNU bash script for Linux or Mac OS X (ac.sh):
 java -jar ~/bin/ac.jar "${@}"
 ```
 
+
 MS DOS batch file (ac.bat):
-````sh
+```sh
 @echo off
 java -jar AppleCommander-ac-1.9.0.jar %*
 ```
