@@ -1,42 +1,38 @@
 
-###
-https://misterfpga.org/viewtopic.php?t=141&start=270
-
+### Forums
+* [MiSTer Forum](https://misterfpga.org/viewtopic.php?t=141&start=270)
+* [MiST Forum](https://www.atari-forum.com/viewtopic.php?t=26839)
 
 ### Two-Line Beagle Bros
-https://www.reddit.com/r/apple2/comments/g4vtgj/twoline_beagle_bros/?rdt=36300
+* [Two-Line Beagle Bros code](https://www.reddit.com/r/apple2/comments/g4vtgj/twoline_beagle_bros/?rdt=36300)
 
 ![image](https://github.com/Maverick-Shark/retro/assets/10196716/2d1f1a55-fbe8-4c07-bb30-e1edbe57a809)
 
-https://www.facebook.com/groups/418327412201896/permalink/420023238698980/
+* [FaceBook](https://www.facebook.com/groups/418327412201896/permalink/420023238698980/)
 
 ### Emuladores
-https://www.scullinsteel.com/
-https://www.scullinsteel.com/apple//e# **Online**
-https://a2ciderpress.com/
+* [URL - scullinsteel.com](https://www.scullinsteel.com/)
+* [Apple //e Online](https://www.scullinsteel.com/apple//e#)
+* [CiderPress](https://a2ciderpress.com/)
 
 ### Books
-https://mirrors.apple2.org.za/Apple%20II%20Documentation%20Project/Books/
+* [Books repo](https://mirrors.apple2.org.za/Apple%20II%20Documentation%20Project/Books/)
 
 ### Games collections - Woz-a-day
-https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/games/collections/woz-a-day/
+* [Woz-a-day selection games](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/games/collections/woz-a-day/)
 
 ### Sources
-https://apple2online.com/
+* [Apple // sources](https://apple2online.com/)
 
-### Importing Applesoft BASIC programs on the Apple IIe
-https://scruss.com/blog/2017/09/18/importing-applesoft-basic-programs-on-the-apple-iie/
-
-### Storing BASIC programs in a virtual floppy with Apple II emulators
-https://www.youtube.com/watch?v=mjZDe5nqi7k
-
-### Transferring BASIC code between laptop and Apple IIe
-https://www.reddit.com/r/apple2/comments/11efppy/transferring_basic_code_between_laptop_and_apple/
+### BASIC programs
+* [Importing Applesoft BASIC programs on the Apple IIe](https://scruss.com/blog/2017/09/18/importing-applesoft-basic-programs-on-the-apple-iie/)
+* [Storing BASIC programs in a virtual floppy with Apple II emulators](https://www.youtube.com/watch?v=mjZDe5nqi7k)
+* [Transferring BASIC code between laptop and Apple IIe](https://www.reddit.com/r/apple2/comments/11efppy/transferring_basic_code_between_laptop_and_apple/)
 
 ### AppleCommander
-https://applecommander.github.io/install/
-https://github.com/AppleCommander/AppleCommander/releases
-https://applecommander.sourceforge.net/index.html#download
+* [Installation](https://applecommander.github.io/install/)
+* [Releases](https://github.com/AppleCommander/AppleCommander/releases)
+* [Download](https://applecommander.sourceforge.net/index.html#download)
 
 GNU bash script for Linux or Mac OS X (ac.sh):
 ```sh
@@ -76,3 +72,20 @@ Horizontal/vertical lines
 2 C = 1: FOR R = 5 TO 50:Q = ASC ( MID$ (A$,P,1)):P = P + 1:C = C <  > 1: COLOR = C * 15:K = 1:C = C - (Q = 33) * C:J = J + (Q = 33) * 99 - (Q = 33) * J:R = R + (Q = 33) * 51 - (Q = 33) * R:C = C - (P = S) * C:K = K + (P = S) * 99 - (P = S) * K:R = R + (P = S) * 51 - (P = S) * R:U = U + (P = S) *23 - (P - S) * U: FOR J = K TO Q -64: PLOT X,U : X = X + 1: NEXT : NEXT : NEXT
 ```
 
+### Commands
+* Operations on Whole Programs
+
+| Command | Function |
+| --- | --- |
+| NEW | Erases the current program and clears all variables. |
+| CLEAR | Resets all variables. |
+| LIST | Displays the entire current program. |
+| LIST 11-12 | Displays the lines from 11 to 12. |
+| RUN | Executes the current program. |
+| RUN n | Executes the current program from line n. |
+| LOAD | Loads a program from the cassette I/O port. |
+| SAVE | Saves a program to the cassette I/O port. |
+| CATALOG | Shows .dsk contents from to the cassette I/O port. |
+| EXEC | Checks and loads a program from to the cassette I/O port. |
+
+* [Apple // reference](https://www.landsnail.com/a2ref.htm)
