@@ -100,3 +100,7 @@ Horizontal/vertical lines
 
 - [Mockingboard test](https://www.sunbug.net/6)
 
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/0a831565-9bb8-4225-bf74-95804d4ece26" " width="450" title="Mockingboard">
+</p>
+
