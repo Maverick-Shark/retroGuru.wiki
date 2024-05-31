@@ -10,7 +10,9 @@
 ### Two-Line Beagle Bros
 * [Two-Line Beagle Bros code](https://www.reddit.com/r/apple2/comments/g4vtgj/twoline_beagle_bros/?rdt=36300)
 
-![image](https://github.com/Maverick-Shark/retro/assets/10196716/2d1f1a55-fbe8-4c07-bb30-e1edbe57a809)
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/2d1f1a55-fbe8-4c07-bb30-e1edbe57a809" " width="700" title="Mockingboard">
+</p>
 
 * [FaceBook](https://www.facebook.com/groups/418327412201896/permalink/420023238698980/)
 
