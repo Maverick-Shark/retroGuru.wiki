@@ -87,5 +87,12 @@ Horizontal/vertical lines
 | SAVE | Saves a program to the cassette I/O port. |
 | CATALOG | Shows .dsk contents from to the cassette I/O port. |
 | EXEC | Checks and loads a program from to the cassette I/O port. |
+| BRUN | RUNs compiled programs from to the cassette I/O port. |
 
 * [Apple // reference](https://www.landsnail.com/a2ref.htm)
+
+### Games
+* [Puyo Puyo for Apple II](https://www.sunbug.net/5)
+
+- [Mockingboard test](https://www.sunbug.net/6)
+
