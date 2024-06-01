@@ -4,7 +4,7 @@
 
 - [Yo_Me repo](https://github.com/naeloob?tab=repositories)
 
-### Primer arranque
+### Primer arranque (ZXTres++)
 
  1. Usad una microSD limpia (en mi caso, de 4GB y formateada en fat32).
  2. Copiad la raiz el fichero **core.bit** (MiST).
