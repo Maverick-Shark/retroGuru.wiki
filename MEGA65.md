@@ -2,7 +2,7 @@
 * [Mega65 (Altera) by Benitoss](https://github.com/benitoss/Mega65_Altera)
 * [MEGA65](https://github.com/MEGA65/mega65-core)
 
-- [Yo_Me repo](https://github.com/naeloob?tab=repositories)
+- [Yo_Me repo (naeloob)](https://github.com/naeloob?tab=repositories)
 
 ### Primer arranque (ZXTres++)
 
