@@ -1,3 +1,9 @@
+### Core
+* [Mega65 (Altera) by Benitoss](https://github.com/benitoss/Mega65_Altera)
+* [MEGA65](https://github.com/MEGA65/mega65-core)
+
+- [Yo_Me repo](https://github.com/naeloob?tab=repositories)
+
 ### Primer arranque
 
  1. Usad una microSD limpia (en mi caso, de 4GB y formateada en fat32).
