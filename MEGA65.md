@@ -135,12 +135,21 @@ Note: International keyboard support for the future.
   DIR W
   $ W
 ```
+* List
+```sh
+  LIST P            : Lista el programa en Basic por tramos
+```
 * Mode 40/80 columns
 ```sh
   MODE 40           :switches to 40 column mode
   MODE 80           :switches to 80 column mode
 ```
-
+*  SPEED
+```sh
+  SPEED 1           : Cambia la velocidad de la CPU a 1 MHz
+  SPEED 3           : Cambia la velocidad de la CPU a 3.5 MHz
+```
+* Test
 ```sh
   TEXT x,y,value[,flag]
 ```
