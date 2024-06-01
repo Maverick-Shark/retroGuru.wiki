@@ -123,6 +123,10 @@
 
 ## NeptUNO+
 * [NeptUNO+](https://github.com/neptunoplus)
+* [Pinout](https://github.com/neptuno-fpga/Binaries/blob/main/Pinouts_FPGAs.xls)
+
+- [QL](https://github.com/rampa069/QL_MiSTer/tree/demistify)
+- [MiSTery](https://github.com/delgrom/MiSTery)
 
 ## Analogue Pocket
 
