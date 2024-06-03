@@ -10,7 +10,7 @@
 * [Unstable](https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer)
 * [MiSTer - Newsdee](https://github.com/Newsdee/Apple-II_MiSTer)
 
-- SoftCard
+- **SoftCard**
 - Jesus Arias, Apple II ([doc](https://www.ele.uva.es/~jesus/a2.pdf) / [src](https://www.ele.uva.es/~jesus/a2.tgz) / [src-128k](https://www.ele.uva.es/~jesus/a2e128.tgz) / [video](https://www.ele.uva.es/~jesus/a2_01.mp4))
 - [OpenCores CPU6502](https://opencores.org/projects/cpu6502_true_cycle)
 
