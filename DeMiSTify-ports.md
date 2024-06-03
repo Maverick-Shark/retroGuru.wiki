@@ -6,7 +6,7 @@
 * [Gyurco MiST-devel commmits](https://github.com/mist-devel/VIC20_MiST/commit/3deac1ad4e714b2aaa44ed2017ad0d8daec28c17)
 
 
-## Apple //
+## Apple //e
 
 * [MiSTer Devel](https://github.com/MiSTer-devel/Apple-II_MiSTer)
 * [Unstable](https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer)
