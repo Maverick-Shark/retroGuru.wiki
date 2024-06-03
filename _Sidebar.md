@@ -143,7 +143,7 @@
 * [HowTo](https://youtu.be/s7Wcoos7n4s)
 * [Pocket Cores – Strt-Slct](https://strt-slct.com/openfpga/)
 
-- [GamePacks](https://archive.org/download/htgdb-gamepacks
+- [GamePacks](https://archive.org/download/htgdb-gamepacks)
 
 ## Amiga
 * [Comandos CLI](https://github.com/Maverick-Shark/retro/wiki/Comandos)
