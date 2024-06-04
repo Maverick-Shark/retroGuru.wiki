@@ -103,7 +103,7 @@ Horizontal/vertical lines
 ### Games
 * [Puyo Puyo for Apple II](https://www.sunbug.net/5)
 
-- [Mockingboard test](https://www.sunbug.net/6)
+- [Mockingboard test](https://www.sunbug.net/6) (NOTE: Select Slot 4 and BRUN GOONIES)
 
 <p align="left">
   <img src="https://github.com/Maverick-Shark/retro/assets/10196716/0a831565-9bb8-4225-bf74-95804d4ece26" " width="450" title="Mockingboard">
