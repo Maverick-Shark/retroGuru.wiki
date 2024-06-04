@@ -1,7 +1,10 @@
 ### Cores
 * [MiSTer](https://github.com/MiSTer-devel/Apple-II_MiSTer)
-* [MiST](https://github.com/gyurco/apple2efpga)
-* [Poseidon](https://github.com/retrocrypta/apple2efpga_poseidon)
+* [MiSTer Unstable](https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer)
+* [MiSTer - newsdee](https://github.com/Newsdee/Apple-II_MiSTer)
+
+- [MiST](https://github.com/gyurco/apple2efpga)
+- [Poseidon](https://github.com/retrocrypta/apple2efpga_poseidon)
 
 ### Forums
 * [MiSTer Forum](https://misterfpga.org/viewtopic.php?t=141&start=270)
