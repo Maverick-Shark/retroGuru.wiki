@@ -38,11 +38,13 @@
 
 - [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
 - [MiST - xolod79](https://github.com/xolod79/BK0011M_MIST)
-- [MiSTer](https://github.com/MiSTer-devel/BK0011M_MiSTer)
 
-* [BK-0011M core: added Covox support](https://misterfpga.org/viewtopic.php?t=715)
-* [BK-0011M core: added Covox support](https://misterfpga.org/viewtopic.php?p=86646#p86646)
-* [MiSTer - smaslovski (covox)](https://github.com/smaslovski/BK0011M_MiSTer)
+* [MiSTer](https://github.com/MiSTer-devel/BK0011M_MiSTer)
+* [MiSTer - smaslovski](https://github.com/smaslovski/BK0011M_MiSTer)
+
+- [BK-0011M core: added Covox support](https://misterfpga.org/viewtopic.php?t=715)
+- [BK-0011M core: added Covox support](https://misterfpga.org/viewtopic.php?p=86646#p86646)
+- [MiSTer - smaslovski (covox)](https://github.com/smaslovski/BK0011M_MiSTer)
 
 
 ## Core QL
