@@ -171,6 +171,23 @@
 * [GnW Artwork](https://drive.google.com/drive/folders/1vl9O-0jIGCHHY_lrWpOwBtqTXEKsVGOY) **See NON-NINTENDO dir**
 * [MAME](https://bda.retroroms.info:82/downloads/mame/) **See FULL set**
 
+## PiPD-11 - PDP-11/70
+* [CYC1000 FPGA based](https://www.prinmath.com/ham/pdp11/)
+* [PDP2011 - CYC1000](https://pdp2011.sytse.net/wordpress/pdp-11/fpga-boards/cyc1000/)
+* [PiPD-11 Recreating PDP-11/70](https://obsolescence.wixsite.com/obsolescence/pidp-11)
+* [Building Instructions](https://obsolescence.wixsite.com/obsolescence/pidp-11-building-instructions)
+* [PiPD-11 Replica](https://www.instructables.com/PiDP-11-Replica-of-the-1970s-PDP-1170/)
+* [PiPD-11 Based Replica](https://www.hackster.io/obsolescence/pidp-11-a-pi-based-replica-of-the-pdp-11-70-1dcda9)
+* [Conversation Group](https://groups.google.com/g/pidp-11/search?q=led%2Bfront%2Bpanel)
+
+- [PiDP11 Kit Build](https://www.youtube.com/watch?v=Mt4aKVozrmw)
+
+* [Switch Paddle(https://www.thingiverse.com/thing:2829191)
+* [LED receptacle](https://www.thingiverse.com/thing:3219388)
+
+- [PiPD-8 Troubleshooting](https://obsolescence.wixsite.com/obsolescence/pidp-8-troubleshooting)
+- [PiPD-8 LED panel](https://groups.google.com/g/pidp-8/c/XceExhq7a6E/m/yC54BUiwAgAJ)
+
 ## Others
 * [Install Quartus-17.1 on Ubuntu 22.04](https://github.com/Maverick-Shark/retro/wiki/Install-Quartus-17.1-on-Ubuntu-22%E2%80%9004)
 * [Install Ubuntu 22.04 on Win11 (WSL)](https://github.com/Maverick-Shark/retro/wiki/Install-Ubuntu-22.04-on-Win11-(WSL))
