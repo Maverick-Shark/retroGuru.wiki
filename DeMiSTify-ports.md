@@ -71,7 +71,12 @@
 * [MiST-Rampa069](https://github.com/rampa069/ZX_Spectrum-128K_MIST)
 * [MiST-Gyurco](https://github.com/gyurco/ZX_Spectrum-128K_MIST)
 
+## ZX Next
+* [ZXNext MiST (by Gyurco)](https://gitlab.com/gyurco/ZXN_MiST)
 
 ## Sam-Coupe
 * [MiST-Gyurco](https://github.com/gyurco/SAMCoupe_MIST)
 * [DeMiSTity-Rampa069](https://github.com/rampa069/SAM-Coupe_DeMiSTify)
+
+## PSX
+* [PSX MisTer (by Gyurco)](https://github.com/gyurco/PSX_MiSTer)
