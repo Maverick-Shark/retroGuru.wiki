@@ -33,7 +33,7 @@
 
 
 ## Core BK0011M
-* [SiDi128 - gyurco](https://github.com/gyurco/BK0011M_MIST)
+* [SiDi128 - gyurco](https://github.com/gyurco/BK0011M_MIST) --> Review [SAMCoupe SiDi128 port](https://github.com/gyurco/SAMCoupe_MIST/commit/03f8968d2bf79b63b0ed61158978b5781f91ff6e) changes!!
 * [SiDi - DrWh0](https://github.com/Dalekamistoso/BK0011M_SIDI)
 
 - [MiST - Sorgelig](https://github.com/sorgelig/BK0011M_MIST)
@@ -71,12 +71,15 @@
 * [MiST-Rampa069](https://github.com/rampa069/ZX_Spectrum-128K_MIST)
 * [MiST-Gyurco](https://github.com/gyurco/ZX_Spectrum-128K_MIST)
 
+
 ## ZX Next
 * [ZXNext MiST (by Gyurco)](https://gitlab.com/gyurco/ZXN_MiST)
+
 
 ## Sam-Coupe
 * [MiST-Gyurco](https://github.com/gyurco/SAMCoupe_MIST)
 * [DeMiSTity-Rampa069](https://github.com/rampa069/SAM-Coupe_DeMiSTify)
+
 
 ## PSX
 * [PSX MisTer (by Gyurco)](https://github.com/gyurco/PSX_MiSTer)
