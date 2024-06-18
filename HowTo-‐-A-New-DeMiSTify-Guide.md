@@ -334,6 +334,13 @@ git add poseidon-ep4cgx150/top.qip
 git commit --amend --no-edit
 git push --force
 ```
+```sh
+# Move the current head so that it's pointing at the old commit
+git reset --soft HEAD@{1}
+# Commit the current tree using the commit details of the previous
+# HEAD commit.
+git commit -C HEAD@{1}
+```
 
 ## Remove last commit from GitHub
 * First way
