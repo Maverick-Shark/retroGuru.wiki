@@ -310,7 +310,7 @@ $ git add .                                       // Add files
 $ git commit -am "DeMiSTify Poseidon board"
 $ git push --set-upstream origin demistified
 ```
-## Changing committed files (ammend)
+## Changing committed files (amend)
 * Check last commits
 ```sh
 git log -n 2 --oneline
