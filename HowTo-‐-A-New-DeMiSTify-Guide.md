@@ -310,13 +310,18 @@ $ git add .                                       // Add files
 $ git commit -am "DeMiSTify Poseidon board"
 $ git push --set-upstream origin demistified
 ```
-## Changing committed files 
-* Edit hello.py and main.py
+## Changing committed files (ammend)
+* Check last commits
+```sh
+git log -n 2 --oneline
+```
+
+* Example: First edit hello.py and main.py and add only hello.py file
 ```sh
 git add hello.py
 git commit 
 ```
-* Realize you forgot to add the changes from main.py 
+* And realize you forgot to add the changes from main.py 
 ```sh
 git add main.py 
 git commit --amend --no-edit
