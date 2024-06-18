@@ -316,7 +316,7 @@ $ git push --set-upstream origin demistified
 git log -n 2 --oneline
 ```
 ```sh
-git --oneline --all --graph --decorate
+git log --oneline --all --graph --decorate
 ```
 
 * Example: First edit hello.py and main.py and add only hello.py file
