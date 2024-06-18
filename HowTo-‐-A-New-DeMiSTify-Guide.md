@@ -325,12 +325,12 @@ git reset --soft 55d43e9ff8571c3f323441748046c461a85e3869
 
 * Example:
 ```sh
-# First edit files.qip and top.qip and add only 3files.qip file
+# Edit files.qip and top.qip and add only files.qip file
 git add files.qip
 git commit 
 ```
 ```sh
-# And realize you forgot to add the changes from top.qip 
+# Realize you forgot to add the changes from top.qip 
 git add poseidon-ep4cgx150/top.qip 
 git commit --amend --no-edit
 git push --force
