@@ -310,6 +310,49 @@ $ git add .                                       // Add files
 $ git commit -am "DeMiSTify Poseidon board"
 $ git push --set-upstream origin demistified
 ```
+## Changing committed files 
+* Edit hello.py and main.py
+```sh
+git add hello.py
+git commit 
+```
+* Realize you forgot to add the changes from main.py 
+```sh
+git add main.py 
+git commit --amend --no-edit
+```
+
+## Remove last commit from GitHub
+* First way
+```sh
+git reset --hard HEAD^
+git push origin -f
+```
+* Another way
+```sh
+git reset --hard HEAD~1
+git push --force
+```
+
+## Return removed commit to GitHub
+* Step 1. Find full SHA of deleted commit
+```sh
+git fsck --lost-found
+
+Example output:
+Checking object directories: 100% (256/256), done.
+Checking objects: 100% (3/3), done.
+dangling commit 5601624a8926d4426ad42768bd0637fd82b70b80
+dangling commit d5ee3e10a2c8b17b4e3cd7ee0562d6cdafacc5fa
+dangling commit 1b0b23f462cb4c560c3adfa821bcddd4e53e6a43
+dangling blob b99c193caeccb77af13df8adb0358cee0b93eb82
+```
+
+* Step 2. Recover the dangling commit with rebase
+```sh
+git rebase 5601624a8926d4426ad42768bd0637fd82b70b80
+git push
+```
 
 ## Fork a branch
 ```sh
