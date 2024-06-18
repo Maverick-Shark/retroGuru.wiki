@@ -315,6 +315,9 @@ $ git push --set-upstream origin demistified
 ```sh
 git log -n 2 --oneline
 ```
+```sh
+git --oneline --all --graph --decorate
+```
 
 * Example: First edit hello.py and main.py and add only hello.py file
 ```sh
@@ -338,6 +341,13 @@ git push origin -f
 git reset --hard HEAD~1
 git push --force
 ```
+
+## Recover the deleted commits
+```sh
+git reflog
+git reset --hard e0814474
+```
+* Where 'e0814474' is the head number of the previous step.
 
 ## Return removed commit to GitHub
 * Step 1. Find full SHA of deleted commit
