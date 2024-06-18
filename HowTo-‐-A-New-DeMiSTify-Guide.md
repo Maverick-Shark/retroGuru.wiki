@@ -318,16 +318,21 @@ git log -n 2 --oneline
 ```sh
 git log --oneline --all --graph --decorate
 ```
-
-* Example: First edit hello.py and main.py and add only hello.py file
 ```sh
-git add hello.py
+git log --reflog
+git reset --soft 55d43e9ff8571c3f323441748046c461a85e3869
+```
+
+* Example: First edit files.qip and top.qip and add only 3files.qip file
+```sh
+git add files.qip
 git commit 
 ```
-* And realize you forgot to add the changes from main.py 
+* And realize you forgot to add the changes from top.qip 
 ```sh
-git add main.py 
+git add poseidon-ep4cgx150/top.qip 
 git commit --amend --no-edit
+git push --force
 ```
 
 ## Remove last commit from GitHub
@@ -345,9 +350,13 @@ git push --force
 ## Recover the deleted commits
 ```sh
 git reflog
-git reset --hard e0814474
+git reset --soft e0814474
 ```
 * Where 'e0814474' is the head number of the previous step.
+```sh
+git reflog
+git reset --hard e0814474
+```
 
 ## Return removed commit to GitHub
 * Step 1. Find full SHA of deleted commit
