@@ -33,6 +33,15 @@
 ### Sources
 * [Apple // sources](https://apple2online.com/)
 
+## .hdv files
+* How to convert .2mg floppy image to Hard drive image (.hdv)
+
+Example:
+```sh
+   dd if="Ancient Legends - 800k version.2mg" of="Ancient Legends - 800k version.hdv" bs=64 skip=1
+```
+[Ancient Legends (Disk images)](https://github.com/badvision/lawless-legends/tree/master/Example%20Content/Ancient%20Legends/Disk%20images)
+
 ### BASIC programs
 * [Importing Applesoft BASIC programs on the Apple IIe](https://scruss.com/blog/2017/09/18/importing-applesoft-basic-programs-on-the-apple-iie/)
 * [Storing BASIC programs in a virtual floppy with Apple II emulators](https://www.youtube.com/watch?v=mjZDe5nqi7k)
