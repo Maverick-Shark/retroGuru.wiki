@@ -19,6 +19,13 @@
 
 * [FaceBook](https://www.facebook.com/groups/418327412201896/permalink/420023238698980/)
 
+### Hi-res 10 PRINT (Random figure like c64)
+* [Apple II Hi-res 10 PRINT *or* Robin vs. Applesoft BASIC](https://www.youtube.com/watch?v=P17ej57-B9w) (YouTube)
+
+<p align="left">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/bd4c12a6-abfb-4c1a-8a30-b52e9e60a4ed" " width="550" title="Mockingboard">
+</p>
+
 ### Emuladores
 * [URL - scullinsteel.com](https://www.scullinsteel.com/)
 * [Apple //e Online](https://www.scullinsteel.com/apple//e#)
