@@ -87,6 +87,9 @@
 - [agg23 - MiSTer Config](https://github.com/agg23/mister-config)
 - [MiSTer Config Tool online](https://agg23.github.io/mister-config/)
 
+- [MiSTer cores](https://github.com/Maverick-Shark/retro/wiki/MiSTer-cores)
+- [MiSTer config](https://github.com/Maverick-Shark/retro/wiki/MiSTer--config)
+
 ## Poseidon
 * [Cores ManuFerHi](https://github.com/ManuFerHi/Poseidon)
 * [Cores RetroCrypta](https://github.com/retrocrypta/Poseidon)
