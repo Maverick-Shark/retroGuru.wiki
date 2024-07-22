@@ -10,7 +10,7 @@
   <img src="https://github.com/user-attachments/assets/e8316679-97b4-44af-9902-e2be9a04888a" width="350" title="Framework">
 </p>
 
-* NOTE: Disable it (SW2 OFF) for IO ANALOG PRO.
+* NOTE: Put SW2 OFF for IO ANALOG PRO (24 bits board).
 
 ### Enable dual SDRAM
 
@@ -21,7 +21,6 @@
 <p align="left">
   <img src="https://github.com/user-attachments/assets/4585bbf2-4a21-4616-ad40-69dfc469d8bd" width="500" title="SW3 ON">
 </p>
-
 
 * INFO: https://misterfpga.co.uk/dual-sdram-mister-fpga/
 
