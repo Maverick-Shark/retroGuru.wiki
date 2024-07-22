@@ -12,7 +12,8 @@
   <img src="https://github.com/user-attachments/assets/e8316679-97b4-44af-9902-e2be9a04888a" width="350" title="Framework">
 </p>
 
-* NOTE: Put SW2 OFF (24 bits DAC boards). Sorgelig added a new option to the latest framework (menu_20240320.rbf), where you can turn on DIP switch SW2 on the DE10 to disable the 24-bit DAC giving better compatibility to all IO boards that don't have a 24-bit DAC.
+* NOTE: Put SW2 OFF (24 bits DAC boards). Sorgelig added a new option to the latest framework (menu_20240320.rbf), where you can turn on DIP switch SW2 on the DE10 to disable the 24-bit DAC giving better compatibility to all IO boards that don't have a 24-bit DAC. This core included code for the new 24-bit video DAC module. The 24-bit DAC makes use of the old Secondary SDCard signals.
+* INFO: See [JammixO](https://twitter.com/jammixo) on X.
 
 ### Enable dual SDRAM
 
