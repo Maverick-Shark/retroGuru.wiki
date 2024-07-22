@@ -10,6 +10,8 @@
   <img src="https://github.com/user-attachments/assets/e8316679-97b4-44af-9902-e2be9a04888a" width="350" title="Framework">
 </p>
 
+* NOTE: Disable it (SW2 OFF) for IO ANALOG PRO.
+
 ### Enable dual SDRAM
 
 <p align="left">
