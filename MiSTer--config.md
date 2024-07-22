@@ -5,12 +5,12 @@
   <img src="https://github.com/user-attachments/assets/97017924-4539-489b-ab03-cb44cfed74ad" width="500" title="I2S">
 </p>
 
-### Disable video 24bit (old MiSTer addon without 24bit support)
+### Disable 24bit DAC (old MiSTer addon without 24bit support)
 <p align="left">
   <img src="https://github.com/user-attachments/assets/e8316679-97b4-44af-9902-e2be9a04888a" width="350" title="Framework">
 </p>
 
-* NOTE: Put SW2 OFF for IO ANALOG PRO (24 bits board).
+* NOTE: Put SW2 OFF (24 bits DAC boards). Sorgelig added a new option to the latest framework (menu_20240320.rbf), where you can turn on DIP switch SW2 on the DE10 to disable the 24-bit DAC giving better compatibility to all IO boards that don't have a 24-bit DAC.
 
 ### Enable dual SDRAM
 
