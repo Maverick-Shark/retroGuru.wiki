@@ -5,6 +5,8 @@
   <img src="https://github.com/user-attachments/assets/97017924-4539-489b-ab03-cb44cfed74ad" width="500" title="I2S">
 </p>
 
+* NOTE: Put SW0 ON to enable I2S sound.
+
 ### Disable 24bit DAC (old MiSTer addon without 24bit support)
 <p align="left">
   <img src="https://github.com/user-attachments/assets/e8316679-97b4-44af-9902-e2be9a04888a" width="350" title="Framework">
