@@ -4,10 +4,12 @@
 </p>
 
 ## Modo ZXTRES
-* BIOS - Desde el modo MiST, seleccionar el core ZXTRES y seguidamente mantener apretado la tecla F2.
-* Menu ESXDOS - Desde el modo MiST, seleccionar el core ZXTRES y una vez arrancado el core por defecto, apretar la tecla F5.
+* BIOS - Desde el modo MiST, seleccionar el core ZXTRES y seguidamente mantener apretado la tecla F2
+* Menu ESXDOS - Desde el modo MiST, seleccionar el core ZXTRES y una vez arrancado el core por defecto, apretar la tecla F5
 
-* **NOTA:** Para arrancar cores .zx3 y .git, lanzarlos desde el menu ESXDOS
+- NOTA: Para arrancar cores .zx3 y .bit, lanzarlos desde el menu ESXDOS
+
+* Teclas de función:
 
 | PC Key | ZX |
 | --- | --- |
