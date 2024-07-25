@@ -1,11 +1,13 @@
-## ZXTress++
+## ZXTRES++
 <p align="left">
   <img src="https://github.com/Maverick-Shark/retro/assets/10196716/d9697362-44ba-44ff-8009-ea7d111254d4" width="450" title="ZXTres++">
 </p>
 
-## Modo ZXTres
-* BIOS - Desde el modo MiST, seleccionar el core ZXTRES y seguidamente mantener apretado la tecla F2
-* Menu ESXDOS - Desde el modo MiST, seleccionar el core ZXTRES y seguidamente mantener apretado la tecla F5
+## Modo ZXTRES
+* BIOS - Desde el modo MiST, seleccionar el core ZXTRES y seguidamente mantener apretado la tecla F2.
+* Menu ESXDOS - Desde el modo MiST, seleccionar el core ZXTRES y una vez arrancado el core por defecto, apretar la tecla F5.
+
+* **NOTA:** Para arrancar cores .zx3 y .git, lanzarlos desde el menu ESXDOS
 
 | PC Key | ZX |
 | --- | --- |
