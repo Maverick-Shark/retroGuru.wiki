@@ -166,6 +166,9 @@
 ## MAC
 * [MAC](https://github.com/Maverick-Shark/retro/wiki/Mac)
 
+## DOS
+* [Instalar PC-DOS 7.1](https://github.com/Maverick-Shark/retro/wiki/PC%E2%80%90DOS-7.1)
+
 ## HP48
 * [HP48](https://github.com/Maverick-Shark/retro/wiki/HP48)
 
