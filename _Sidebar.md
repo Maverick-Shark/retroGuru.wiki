@@ -188,7 +188,7 @@
 
 - [PiDP11 Kit Build](https://www.youtube.com/watch?v=Mt4aKVozrmw)
 
-* [Switch Paddle(https://www.thingiverse.com/thing:2829191)
+* [Switch Paddle](https://www.thingiverse.com/thing:2829191)
 * [LED receptacle](https://www.thingiverse.com/thing:3219388)
 
 - [PiPD-8 Troubleshooting](https://obsolescence.wixsite.com/obsolescence/pidp-8-troubleshooting)
