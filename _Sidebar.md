@@ -128,8 +128,10 @@
 * [NeptUNO+](https://github.com/neptunoplus)
 * [Pinout](https://github.com/neptuno-fpga/Binaries/blob/main/Pinouts_FPGAs.xls)
 
-- [QL](https://github.com/rampa069/QL_MiSTer/tree/demistify)
+- [Amstrad](https://github.com/delgrom/Amstrad_MiST)
+- [c64](https://github.com/delgrom/c64)
 - [MiSTery](https://github.com/delgrom/MiSTery)
+- [QL](https://github.com/rampa069/QL_MiSTer/tree/demistify)
 
 ## Analogue Pocket
 
