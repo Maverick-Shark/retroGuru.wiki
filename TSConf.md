@@ -5,7 +5,8 @@
 * Tiene infinidad de demos!!!
 
 - TSConf MiST - https://github.com/UzixLS/TSConf_MiST
-- TSConf Demistify - https://github.com/DeMistified/TSConf_Demistify
+- TSConf Demistify (DeMistified) - https://github.com/DeMistified/TSConf_Demistify
+- TSConf Demistify (doraemoncito)- https://github.com/doraemoncito/TSConf_Demistify
 - TSConf MiSTer - https://github.com/MiSTer-devel/TSConf_MiSTer
 - u8ep3c Speccy - https://github.com/tslabs/zx-evo/tree/master/reverse/fpga
 
