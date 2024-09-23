@@ -1,5 +1,27 @@
-## TSConf
+## TS-Conf (ZX Evolution) con TR-DOS
 
 * boot.vhd -> TSConf.vhd
 * Arranca con el Wild Commander v0.99
 * Tiene infinidad de demos!!!
+
+- TSConf MiST - https://github.com/UzixLS/TSConf_MiST
+- TSConf Demistify - https://github.com/DeMistified/TSConf_Demistify
+- TSConf MiSTer - https://github.com/MiSTer-devel/TSConf_MiSTer
+- u8ep3c Speccy - https://github.com/tslabs/zx-evo/tree/master/reverse/fpga
+
+
+### Links
+* https://prods.tslabs.info/
+* https://zxonline.net/platform/ts-conf/
+
+
+**TS Game Pack**
+- https://m.pouet.net/prod.php?which=65503
+- https://zxart.ee/spa/software/compilation/games/ts-game-pack/ts-game-pack2/
+
+
+### Перепрошивка zx evo на ts config
+* https://forum.tslabs.info/viewtopic.php?f=26&t=143
+* https://www.youtube.com/watch?v=8h3M9rjcY74
+
+- https://bruxy.regnet.cz/web/8bit/EN/zx-evolution/
