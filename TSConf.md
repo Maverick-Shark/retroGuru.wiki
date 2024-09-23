@@ -15,10 +15,12 @@
 * https://zxonline.net/platform/ts-conf/
 * https://zxart.ee/eng/software/demoscene/sorting:votes,desc
 
+- Chip Player - https://zxart.ee/eng/software/system-software/music/muzykalnye-plejery/chip-player/
+
 
 **TS Game Pack**
-- https://m.pouet.net/prod.php?which=65503
-- https://zxart.ee/spa/software/compilation/games/ts-game-pack/ts-game-pack2/
+* https://m.pouet.net/prod.php?which=65503
+* https://zxart.ee/spa/software/compilation/games/ts-game-pack/ts-game-pack2/
 
 
 ### Перепрошивка zx evo на ts config
