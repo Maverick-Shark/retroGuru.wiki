@@ -21,3 +21,7 @@
  $ exit
  A> mp
 ```
+
+### Cores
+* Amstrad DeMistified - https://github.com/DeMistified/Amstrad_MiST
+* Amstrad Mist (@delgrom) - https://github.com/delgrom/Amstrad_MiST
