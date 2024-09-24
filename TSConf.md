@@ -8,8 +8,13 @@
 - TSConf Demistify (DeMistified) - https://github.com/DeMistified/TSConf_Demistify
 - TSConf Demistify (doraemoncito)- https://github.com/doraemoncito/TSConf_Demistify
 - TSConf MiSTer - https://github.com/MiSTer-devel/TSConf_MiSTer
-- u8ep3c Speccy - https://github.com/tslabs/zx-evo/tree/master/reverse/fpga
 
+* u8ep3c Speccy - https://github.com/tslabs/zx-evo/tree/master/reverse/fpga
+* ReVerSE-U16_TSConf - https://github.com/mvvproject/ReVerSE-U16/tree/master/u16_tsconf
+
+- ReVerSE-U8 - https://github.com/mvvproject/ReVerSE-U8
+- ReVerSE-U9 - https://github.com/mvvproject/ReVerSE-U9
+- ReVerSE-U16 - https://github.com/mvvproject/ReVerSE-U16
 
 ### Links
 * https://prods.tslabs.info/
