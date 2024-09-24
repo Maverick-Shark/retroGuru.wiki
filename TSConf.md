@@ -16,6 +16,9 @@
 - ReVerSE-U9 - https://github.com/mvvproject/ReVerSE-U9
 - ReVerSE-U16 - https://github.com/mvvproject/ReVerSE-U16
 
+* https://zx-pk.ru/threads/23528-reverse-u16.html
+
+
 ### Links
 * https://prods.tslabs.info/
 * https://zxonline.net/platform/ts-conf/
