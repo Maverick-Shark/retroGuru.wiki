@@ -308,8 +308,19 @@ $ git status                                      // Check files to push
 $ git diff
 $ git add .                                       // Add files
 $ git commit -am "DeMiSTify Poseidon board"
+$ git remote add origin git@github.com:Maverick-Shark/DeMiSTify.git
 $ git push --set-upstream origin demistified
 ```
+
+```ssh
+$ git remote -v
+$ git remote remove origin
+```
+
+```sh
+$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+```
+
 ## Changing committed files (amend)
 * Check last commits
 ```sh
