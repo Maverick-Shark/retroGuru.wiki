@@ -205,4 +205,4 @@
 * [Open Source Tools (External Link)](https://semiwiki.com/wikis/industry-wikis/eda-open-source-tools-wiki/)
 
 ## Telegram Links
-* [On-Telegram by Xeleh](https://github.com/xeleh/on-telegram)
+* [On-Telegram (by Xeleh)](https://github.com/xeleh/on-telegram)
