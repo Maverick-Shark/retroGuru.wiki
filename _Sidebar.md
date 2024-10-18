@@ -53,7 +53,7 @@
 * [Understanding PLLs](https://github.com/Maverick-Shark/retro/wiki/Understanding-PLLs)
 * [PLL in HDL](https://github.com/Maverick-Shark/retro/wiki/PLL-in-HDL)
 
-- [Understanding Concatenation Methods (Padding)]()
+- [Understanding Padding Methods](https://github.com/Maverick-Shark/retro/wiki/Concatenation-Methods)
 
 ## RW-FPGA-devel-Team
 * [RW-FPGA-devel-Team](https://github.com/RW-FPGA-devel-Team)
