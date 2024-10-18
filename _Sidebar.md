@@ -49,9 +49,11 @@
 * [Core ports](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-ports)
 * [DeMiSTify Links](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Links)
 
-## PLLs
+## Verilog
 * [Understanding PLLs](https://github.com/Maverick-Shark/retro/wiki/Understanding-PLLs)
 * [PLL in HDL](https://github.com/Maverick-Shark/retro/wiki/PLL-in-HDL)
+
+- [Understanding Concatenation Methods (Padding)]()
 
 ## RW-FPGA-devel-Team
 * [RW-FPGA-devel-Team](https://github.com/RW-FPGA-devel-Team)
