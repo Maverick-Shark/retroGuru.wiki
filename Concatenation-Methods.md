@@ -1,5 +1,4 @@
-### Concatenation Methods in Verilog (Paddings)
-
+### Concatenation Methods in Verilog (Padding)
 
 1. Zero Padding on the Left (MSB Padding) — Not Recommended:
 
