@@ -45,12 +45,12 @@ more popular methods for bank switching, but for most software 64K should do.
 
 * En Disk 1 (*.xex), probad las siguientes demos descargadas de Pouet
 ```sh
-        BabyJag
-        Beep'Em All 6
-        Get Stupid and Dance!Now
-        Dotty Beats
-        Flight Over Unknown Land
-        ABBUC Magazin Intro 155
+        BabyJag [BabyJag.xex]
+        Beep'Em All 6 [BeepEmAll_IV.atr]
+        Get Stupid and Dance!Now [DanceNow.xex]
+        Dotty Beats [DottyBeats.xex]            // Dual Pokey: Off
+        Flight Over Unknown Land [flight.xex]
+        ABBUC Magazin Intro 155 [intro155.xex]
         Offshoot
         30th Of Zelax
         nyd24invite 
