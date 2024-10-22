@@ -1,27 +1,18 @@
 
-### Cores
+## Cores
 
-BigMiST (Poseidon, SiDi128 y NeptUNO+ - Tribute to fbelavenuto & desUBIKado)
-https://github.com/BigMist/msx1fpga
+[BigMiST](https://github.com/BigMist/msx1fpga) (Poseidon, SiDi128 y NeptUNO+) - Tribute to fbelavenuto & desUBIKado
 
-MSX1 Molekula MiSTer
-https://github.com/tdlabac/MSX1_MiSTer/tree/main/releases
+[MSX1 Molekula MiSTer](https://github.com/tdlabac/MSX1_MiSTer/tree/main/releases)
 
-MSX2 Core
-https://github.com/MiSTer-devel/MSX1_MiSTer/tree/MSX2test/releases
-https://github.com/MiSTer-devel/MSX1_MiSTer/blob/MSX2/releases/MSX1_20230203.rbf
+[MSX2 Core](https://github.com/MiSTer-devel/MSX1_MiSTer/tree/MSX2test/releases) -> [MSX1_20230203.rbf](https://github.com/MiSTer-devel/MSX1_MiSTer/blob/MSX2/releases/MSX1_20230203.rbf)
 
-MSX1 ROMs - Philips VG 8020
-https://www.planetemu.net/roms/msx-bios
+[MSX1 ROMs - Philips VG 8020](https://www.planetemu.net/roms/msx-bios)
+[Core oficial (1chipmsx)](https://github.com/MiSTer-devel/MSX1_MiSTer/blob/MSX2/releases/MSX1_20230203.rbf) - MSX1_20230203.rbf
 
-Core oficial (1chipmsx) -> MSX1_20230203.rbf**
-https://github.com/MiSTer-devel/MSX1_MiSTer/blob/MSX2/releases/MSX1_20230203.rbf
+[Molekula (dev test)](https://github.com/MiSTer-devel/MSX1_MiSTer/tree/MSX2test/releases) -> MSX1_20230306.rbf
 
-Molekula (dev test) -> MSX1_20230306.rbf
-https://github.com/MiSTer-devel/MSX1_MiSTer/tree/MSX2test/releases
-
-
-### CP/M (MSX-DOS)
+## CP/M (MSX-DOS)
 
 M$ y MSX-DOS = CP/M 2.2
 https://telegra.ph/M-y-MSX-DOS--CPM-22-05-22
@@ -29,7 +20,7 @@ https://telegra.ph/M-y-MSX-DOS--CPM-22-05-22
 En MiSTer, usar core MSX1 de Fabio Belavenuto (23.02.03) portado por Molekula.
 
 
-### Turbo Pascal
+## Turbo Pascal
 
 https://msx2.org/Biblioteca
 ```sh
@@ -39,7 +30,7 @@ turbo-pascal-3.01a -> renombrar a .dsk
 https://turpas3.angelfire.com/Sp/readme.txt
 
 
-### Crear .vhd files
+## Crear .vhd files
 
 openmsx.org
 
