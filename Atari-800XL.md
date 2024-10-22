@@ -70,13 +70,13 @@ more popular methods for bank switching, but for most software 64K should do.
 
 * [Visicalc](https://www.atarimania.com/pgesoft.awp?soft=10984)
 
-**Juegos recomendados:
+- Juegos recomendados:
 ```sh
-  Bruce Lee [Bruce Lee (Repro).car]
-  Manic Miner [manicminer.xex]
-  Pole Position (ATARI) [Pole Position (ATARI).car]
-  Skool Daze [skooldaze.xex]
-  Yoomp! [Yoomp!_v1.1_PAL.atr]                  // Stereo ON (Enable Dual Pokey on OSD)
+       Bruce Lee [Bruce Lee (Repro).car]
+       Manic Miner [manicminer.xex]
+       Pole Position (ATARI) [Pole Position (ATARI).car]
+       Skool Daze [skooldaze.xex]
+       Yoomp! [Yoomp!_v1.1_PAL.atr]                  // Stereo ON (Enable Dual Pokey on OSD)
 ```
 
 ### Disks
