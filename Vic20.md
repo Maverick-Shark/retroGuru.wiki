@@ -27,7 +27,7 @@
 
 ## Prince of Persia
 
-* [PoP v1.3](https://sleepingelephant.com/ipw-web/bulletin/bb/viewtopic.php?p=120870#p120870)
+* [PoP v1.5](https://sleepingelephant.com/ipw-web/bulletin/bb/viewtopic.php?p=120870#p120870)
 
 ![image](https://github.com/Maverick-Shark/retro/assets/10196716/7f31345e-b0fc-4ec8-91cb-a8dce93e4501)
 
@@ -44,3 +44,45 @@
 'Q' / 'A' - Up / Down
 'SPACE BAR' - 'Special' movement
 ```
+
+## Hero
+
+* [H.E.R.O (.d64)](https://kollektivet.nu/hero/)
+
+- Select all ExtRAM, +32k (28k free), OSD:
+  - Cartridge: RAM
+  - CRT with load address: No
+  - 3K RAM Cartridge: On
+  - 8K+ RAM Cartridge: 24K
+- Mount .d64 file to disk unit #8
+- LOAD "*",8
+- RUN
+
+* Here are some POKEs for H.E.R.O.:
+
+```sh
+>26DD A9 ► infinite dynamite
+>5F37 A9 ► infinite time
+>6011 A9 ► infinite lives
+```
+
+Enter these in the VICE monitor after the intro, while the game is in demo mode.
+
+On real hardware:
+
+```sh
+LOAD"HERO",8
+
+POKE8641,34:POKE8642,253:RUN
+```
+
+After the intro, you will end up in the BASIC start-up message once again, but H.E.R.O. has now been decompressed.
+
+Enter the POKEs above like this:
+
+```sh
+POKE 9949,169 (dynamite)
+POKE 24375,169 (time)
+POKE 24593,169 (lives)
+```
+... and (re-)start the game with SYS 7424
