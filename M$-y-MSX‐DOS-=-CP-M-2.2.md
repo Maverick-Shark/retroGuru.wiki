@@ -3,7 +3,7 @@
 
 ### MSXDOS
 
-1. En MiSTer, cargar el core MSX1 de Fabio Belavenuto (23.02.03) portado por Molekula.
+1. En MiSTer, cargar el core [MSX1](https://github.com/MiSTer-devel/MSX1_MiSTer/blob/MSX2/releases/MSX1_20230203.rbf) de Fabio Belavenuto (23.02.03) portado por Molekula.
 
 2. Configurar como:
 ```sh
@@ -66,9 +66,8 @@ Opción: Subir la RAM a 512 (en el OSD de la MiSTer)
 ### Links
 
 * Core oficial (1chipmsx) - https://github.com/MiSTer-devel/MSX1_MiSTer/blob/MSX2/releases/MSX1_20230203.rbf
-
 * Core Molekula (devel test) - https://github.com/MiSTer-devel/MSX1_MiSTer/tree/MSX2test/releases
-
+* Core Fabio Belavenuto - https://github.com/fbelavenuto/msx1fpga
 
 ### Biblioteca MSX2
 * http://msx2.org/Biblioteca/Programas%20MSX/
@@ -115,7 +114,7 @@ $ fdisk -l ./MSX_One_Chip_SD_card_drWh0.vhd
 ```
 La salida mostrará que la imagen está en el formato de FAT16
 ```sh
-        06 FAT16!!!
+  06 FAT16!!!
 ```
 
 ### ROMs
