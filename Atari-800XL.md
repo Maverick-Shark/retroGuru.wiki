@@ -9,15 +9,32 @@ full 64K (2K was used for hardware registers). Later attempts to add even more m
 switching from 3rd parties which translated to a lack of a standard. This core also supports several of the
 more popular methods for bank switching, but for most software 64K should do.
 
-### Opciones
+### Modo Atari 800XL
+
 * En System del menú OSD
 ```sh
        CPU Speed:                  1x
        Turbo:                     Off
        Machine:                 XL/XE
        XL/XE Memory:             128K
-       400/800 Memory:            48K
+       400/800 Memory:            48K            // or 52K
        Dual Pokey:                Yes            // Stereo Yes/No
+```
+* En Video del menú OSD 
+```sh
+       Custom hi-res modes:       Off
+```
+
+### Modo Atari 400
+
+* En System del menú OSD
+```sh
+       CPU Speed:                  1x
+       Turbo:                     Off
+       Machine:               400/800
+       XL/XE Memory:              64K
+       400/800 Memory:            48K
+       Dual Pokey:                 No            // Stereo Yes/No
 ```
 * En Video del menú OSD 
 ```sh
@@ -53,6 +70,13 @@ more popular methods for bank switching, but for most software 64K should do.
 
 * [Visicalc](https://www.atarimania.com/pgesoft.awp?soft=10984)
 
+**Juegos recomendados:
+```sh
+  Manic Miner [manicminer.xex]
+  Pole Position (ATARI) [Pole Position (ATARI).car]
+  Skool Daze [skooldaze.xex]
+  Yoomp! [Yoomp!_v1.1_PAL.atr]
+```
 
 ### Disks
 * A800: After mounting the disk, press F10 to boot.
