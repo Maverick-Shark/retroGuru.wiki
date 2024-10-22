@@ -43,15 +43,23 @@ more popular methods for bank switching, but for most software 64K should do.
 
 ### Games & Demos
 
-* En Disk 1 (*.xex), probad las siguientes demos descargadas de Pouet
+* En Disk 1 (*.xex), probad las siguientes demos descargadas de Pouet con la ampliación de 1MB (en OSD, XL/XE Memory: 1088K)
 ```sh
+        Arsantica 3 [arsantica3.atr]
+        BoogieN [boogieN.xex]
         BabyJag [BabyJag.xex]
         Beep'Em All 6 [BeepEmAll_IV.atr]
+        [cdrug.xex]
+        [fornever.xex]
+        [gene.xex]
         Get Stupid and Dance!Now [DanceNow.xex]
         Dotty Beats [DottyBeats.xex]            // Dual Pokey: Off
         Flight Over Unknown Land [flight.xex]
         ABBUC Magazin Intro 155 [intro155.xex]
+        [Numen.atr]
         Offshoot
+        [RGBA.xex]
+        [theshrine.xex]
         30th Of Zelax
         nyd24invite 
 ```
@@ -75,6 +83,7 @@ more popular methods for bank switching, but for most software 64K should do.
        Bruce Lee [Bruce Lee (Repro).car]
        Manic Miner [manicminer.xex]
        Pole Position (ATARI) [Pole Position (ATARI).car]
+       Scramble
        Skool Daze [skooldaze.xex]
        Yoomp! [Yoomp!_v1.1_PAL.atr]                  // Stereo ON (Enable Dual Pokey on OSD)
 ```
