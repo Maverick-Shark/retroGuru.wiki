@@ -40,14 +40,14 @@
 
 - Controls
 ```sh
-'O' / 'P' - Left / Right
-'Q' / 'A' - Up / Down
-'SPACE BAR' - 'Special' movement
+   'O' / 'P' - Left / Right
+   'Q' / 'A' - Up / Down
+   'SPACE BAR' - 'Special' movement
 ```
 
 ## Hero
 
-* [H.E.R.O (.d64)](https://kollektivet.nu/hero/)
+* [H.E.R.O (.d64)](https://kollektivet.nu/hero/), Current version 1.3 ()
 
 - Select all ExtRAM, +32k (28k free), OSD:
   - Cartridge: RAM
@@ -57,6 +57,14 @@
 - Mount .d64 file to disk unit #8
 - LOAD "*",8
 - RUN
+
+* Controls
+```sh
+   Up - Fly (takes a short while before take-off)
+   Down - Place dynamite
+   Left/Right - Run/Fly
+   Fire - Microlaser beam
+```
 
 * Here are some POKEs for H.E.R.O.:
 
