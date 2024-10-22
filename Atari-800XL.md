@@ -83,11 +83,15 @@ more popular methods for bank switching, but for most software 64K should do.
        Bruce Lee [Bruce Lee (Repro).car]
        Manic Miner [manicminer.xex]
        Pole Position (ATARI) [Pole Position (ATARI).car]
+       SCRAM (building a Nuclear Plant)
        Scramble
        Skool Daze [skooldaze.xex]
        Yoomp! [Yoomp!_v1.1_PAL.atr]                  // Stereo ON (Enable Dual Pokey on OSD)
 ```
 
+* [SCRAM](https://archive.org/details/a8b_SCRAM_1980_Atari_US_req_OSb_BASIC)
+* [Scramble](https://www.atarimania.com/pgesoft.awp?version=36326)
+* [Skool Daze](https://forums.atariage.com/topic/273060-new-game-released-skool-daze/)
 * [Yoomp!](https://yoomp.atari.pl/download.htm)
 
 ### Disks
