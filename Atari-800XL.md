@@ -88,6 +88,8 @@ more popular methods for bank switching, but for most software 64K should do.
        Yoomp! [Yoomp!_v1.1_PAL.atr]                  // Stereo ON (Enable Dual Pokey on OSD)
 ```
 
+* [Yoomp!](https://yoomp.atari.pl/download.htm)
+
 ### Disks
 * A800: After mounting the disk, press F10 to boot.
 * Some games don't like the Basic ROM. Keep F8(Option) pressed while pressing F10 to skip the Basic.
