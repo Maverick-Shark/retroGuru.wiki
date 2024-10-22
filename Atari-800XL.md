@@ -42,11 +42,17 @@ more popular methods for bank switching, but for most software 64K should do.
 * [Pouet Atari 800XL/XE](https://www.pouet.net/prodlist.php?platform%5B%5D=Atari%20XL%2FXE)
 * [BabyJag - Atari XL/XE](https://www.pouet.net/prod.php?which=95701)
 
-* Atari64.xex - ROM Cart del c64 para Atari800XL
-* Microsoft Basic 2.rom - ROM Cart con el Microsoft Basic II
-* NOTA: Las ROM Cart no som ROMs del sistema, se cargan desde el Cart del OSD!!!
+- [Atari64.xex](https://github.com/unbibium/atari64) - ROM Cart del c64 para Atari800XL
+- [Microsoft Basic 2.rom](http://ftp.pigwa.net/stuff/collections/nir_dary_cds/ROMS/Games%20Roms%20Cart%20Images/Microsoft%20Basic%202.rom) - ROM Cart con el Microsoft Basic II
+- **NOTA:** Las ROM Cart no som ROMs del sistema, se cargan desde el Cart del OSD!!!
 
-* [ROMs](http://ftp.pigwa.net/stuff/collections/nir_dary_cds/ROMS/Games%20Roms%20Cart%20Images/)
+* [ROMs](http://ftp.pigwa.net/stuff/collections/nir_dary_cds/ROMS/Games%20Roms%20Cart%20Images/) - Pigwa.net FTP
+
+- [Apple II Emulator](https://atarionline.pl/1222984604)
+- [apple_emulator_08.7z](https://atarionline.pl/pliki/apple_emulator_08.7z)
+
+* [Visicalc](https://www.atarimania.com/pgesoft.awp?soft=10984)
+
 
 ### Disks
 * A800: After mounting the disk, press F10 to boot.
