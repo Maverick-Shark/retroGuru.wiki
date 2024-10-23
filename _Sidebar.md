@@ -93,6 +93,9 @@
 * [MiSTer cores](https://github.com/Maverick-Shark/retro/wiki/MiSTer-cores)
 * [MiSTer config](https://github.com/Maverick-Shark/retro/wiki/MiSTer--config)
 
+## BigMiST
+* [BigMiST](https://github.com/BigMist)
+
 ## Poseidon
 * [Cores ManuFerHi](https://github.com/ManuFerHi/Poseidon)
 * [Cores RetroCrypta](https://github.com/retrocrypta/Poseidon)
@@ -124,11 +127,11 @@
 * [SiDi eubrunosilva](https://github.com/eubrunosilva/SiDi)
 
 ## NeptUNO
-* [NeptUNO Binaries](https://github.com/neptuno-fpga/Binaries)
+* [NeptUNO - Binaries](https://github.com/neptuno-fpga/Binaries)
 * [LED Test](https://github.com/turri21/LED_Test-neptuno)
 
 ## NeptUNO+
-* [NeptUNO+](https://github.com/neptunoplus)
+* [NeptUNO+ - Binaries](https://github.com/neptunoplus)
 * [Pinout](https://github.com/neptuno-fpga/Binaries/blob/main/Pinouts_FPGAs.xls)
 
 - [Amstrad](https://github.com/delgrom/Amstrad_MiST)
