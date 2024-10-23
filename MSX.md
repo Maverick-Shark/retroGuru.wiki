@@ -40,6 +40,7 @@ https://turpas3.angelfire.com/Sp/readme.txt
 
 ## Forums
 [Nueva actualización del core MSX1 (versión 1.3)](https://www.zxuno.com/forum/viewtopic.php?f=53&t=2883#p25833)
+[Core MSX1 by Fabio Belavenuto ported to MiSTer by Yo_Me and Benitoss](https://misterfpga.org/viewtopic.php?p=6350&sid=dc9e83c0c3de923705b458035b567e1c#p6350)
 
 
 ## Crear .vhd files
