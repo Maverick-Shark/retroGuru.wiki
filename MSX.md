@@ -3,7 +3,7 @@
 
 [BigMiST](https://github.com/BigMist/msx1fpga) (Poseidon, SiDi128 y NeptUNO+) - Tribute to fbelavenuto & desUBIKado
 
-**MiSter**
+**MiSTer**
 
 [MSX1 MiSTer (tdlabac)](https://github.com/tdlabac/MSX1_MiSTer/tree/main/releases)
 
