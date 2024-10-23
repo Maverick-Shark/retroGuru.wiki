@@ -38,6 +38,10 @@ turbo-pascal-3.01a -> renombrar a .dsk
 https://turpas3.angelfire.com/Sp/readme.txt
 
 
+## Forums
+[Nueva actualización del core MSX1 (versión 1.3)](https://www.zxuno.com/forum/viewtopic.php?f=53&t=2883#p25833)
+
+
 ## Crear .vhd files
 
 openmsx.org
