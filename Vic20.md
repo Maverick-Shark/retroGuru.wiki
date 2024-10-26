@@ -25,7 +25,47 @@
   - characters.901460-03.bin (4KB)
 
 
-## Prince of Persia
+## Games
+
+* TOSEC
+* https://archive.org/details/Commodore_VIC20_TOSEC_2012_04_23
+* https://fastrom.net/commodore-vic-20/
+
+- https://itch.io/games/tag-vic-20
+
+* Games database
+* https://retrocollector.org/index.php
+
+- 20 Great Homebrew games
+- https://ramokromok.com/20-great-vic-20-homebrew-games
+
+* https://ramokromok.com/tag/128tagvic-20tag_urlvic-20
+
+### Load Multifile games and D64 games
+
+* https://www.lemon64.com/forum/viewtopic.php?t=55694&sid=285a6de57b80133f12a7913dd05ce4ae
+
+```sh
+game-2000.prg 1997-05-10 8194
+game-6000.prg 1997-05-10 8194
+game-a000.prg 1997-05-10 8194
+```
+
+```sh
+0 IF A = 0 THEN A = 1 : LOAD"game-2000",8,1
+1 IF A = 1 THEN A = 2 : LOAD"game-6000",8,1
+2 IF A = 2 THEN A = 3 : LOAD"game-a000",8,1
+3 IF A = 3 THEN SYS64802
+```
+
+The cold start vector on 6502 based computers is stored at 65532-65533, so:
+```sh
+  SYS PEEK(65532)+PEEK(65533)*256
+```
+would reset the computer.
+
+
+### Prince of Persia
 
 * [PoP v1.5](https://sleepingelephant.com/ipw-web/bulletin/bb/viewtopic.php?p=120870#p120870)
 
@@ -45,7 +85,8 @@
    'SPACE BAR' - 'Special' movement
 ```
 
-## Hero
+
+### Hero
 
 * [H.E.R.O (.d64)](https://kollektivet.nu/hero/), Current version 1.3 ()
 
