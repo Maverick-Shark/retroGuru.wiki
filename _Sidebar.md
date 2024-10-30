@@ -164,6 +164,7 @@
 * [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
 
 ## VGA & 15 KHz
+* [VGA](https://github.com/Maverick-Shark/retro/wiki/VGA)
 * [VGA Timing](http://www.tinyvga.com/vga-timing/800x600@75Hz)
 
 - [15 KHz](https://github.com/Maverick-Shark/retro/wiki/15KHz)
