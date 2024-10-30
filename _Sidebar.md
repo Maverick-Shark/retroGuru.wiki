@@ -163,12 +163,14 @@
 * [CompactFlash image](https://github.com/Maverick-Shark/retro/wiki/4GB-CF)
 * [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
 
-## 15 KHz
-* [15 KHz](https://github.com/Maverick-Shark/retro/wiki/15KHz)
-* [15KHz Wikidot](http://15khz.wikidot.com/)
-* [15Khz.net](https://15khz.net/)
-* [15Khz List](https://github.com/planeturban/15khz)
-* [15KHz Monitors - Google Drive](https://www.amiga.net.au/15KHz%20Monitors.html)
+## VGA & 15 KHz
+* [VGA Timing](http://www.tinyvga.com/vga-timing/800x600@75Hz)
+
+- [15 KHz](https://github.com/Maverick-Shark/retro/wiki/15KHz)
+- [15KHz Wikidot](http://15khz.wikidot.com/)
+- [15Khz.net](https://15khz.net/)
+- [15Khz List](https://github.com/planeturban/15khz)
+- [15KHz Monitors - Google Drive](https://www.amiga.net.au/15KHz%20Monitors.html)
 
 ## OSSC
 * [OSSC](https://github.com/Maverick-Shark/retro/wiki/OSSC)
