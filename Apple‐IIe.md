@@ -12,10 +12,10 @@
 
 ### CP/M - Z80 SoftCard
 
-* Doc (section 3.7 The Z80 SoftCard):
+* Doc (section 3.7 The Z80 SoftCard)
   * https://www.ele.uva.es/~jesus/a2.pdf
 
-- Sources (with z80 softcard implemented):
+- Sources (with z80 softcard implemented)
   - https://www.ele.uva.es/~jesus/a2.tgz
   - https://www.ele.uva.es/~jesus/a2e128.tgz
 
