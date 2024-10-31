@@ -10,6 +10,18 @@
 * [MiSTer Forum](https://misterfpga.org/viewtopic.php?t=141&start=270)
 * [MiST Forum](https://www.atari-forum.com/viewtopic.php?t=26839)
 
+### CP/M - Z80 SoftCard
+
+* Doc (section 3.7 The Z80 SoftCard):
+  * https://www.ele.uva.es/~jesus/a2.pdf
+
+- Sources (with z80 softcard implemented):
+  - https://www.ele.uva.es/~jesus/a2.tgz
+  - https://www.ele.uva.es/~jesus/a2e128.tgz
+
+* Project
+  * https://opencores.org/projects/cpu6502_true_cycle
+
 ### Two-Line Beagle Bros
 * [Two-Line Beagle Bros code](https://www.reddit.com/r/apple2/comments/g4vtgj/twoline_beagle_bros/?rdt=36300)
 
