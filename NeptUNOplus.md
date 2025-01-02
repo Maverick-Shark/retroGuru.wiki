@@ -22,4 +22,14 @@ https://github.com/neptunoplus/Binaries
 ### Menu core (menu.rbf)
 https://github.com/neptunoplus/Binaries/tree/main/Menu
 
-**NOTA:** Renembrad a core.rbf
+**NOTA:** Renombrad a core.rbf
+
+
+### Add-on Test
+
+NeptUNO MemTest - https://github.com/neptuno-fpga/MemTest_Mister
+NeptUNO BoardTest - https://github.com/neptuno-fpga/board_test
+
+DECA MemTest - https://github.com/DECAfpga/MemTest
+
+MiSTer MemTest - https://github.com/MiSTer-devel/MemTest_MiSTer
