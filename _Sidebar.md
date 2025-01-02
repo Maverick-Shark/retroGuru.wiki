@@ -133,13 +133,15 @@
 * [LED Test](https://github.com/turri21/LED_Test-neptuno)
 
 ## NeptUNO+
-* [NeptUNO+ - Binaries](https://github.com/neptunoplus)
-* [Pinout](https://github.com/neptuno-fpga/Binaries/blob/main/Pinouts_FPGAs.xls)
+* [Guía Esencial](https://github.com/Maverick-Shark/retro/wiki/NeptUNOplus)
 
-- [Amstrad](https://github.com/delgrom/Amstrad_MiST)
-- [c64](https://github.com/delgrom/c64)
-- [MiSTery](https://github.com/delgrom/MiSTery)
-- [QL](https://github.com/rampa069/QL_MiSTer/tree/demistify)
+- [NeptUNO+ - Binaries](https://github.com/neptunoplus)
+- [Pinout](https://github.com/neptuno-fpga/Binaries/blob/main/Pinouts_FPGAs.xls)
+
+* [Amstrad](https://github.com/delgrom/Amstrad_MiST)
+* [c64](https://github.com/delgrom/c64)
+* [MiSTery](https://github.com/delgrom/MiSTery)
+* [QL](https://github.com/rampa069/QL_MiSTer/tree/demistify)
 
 ## Analogue Pocket
 
