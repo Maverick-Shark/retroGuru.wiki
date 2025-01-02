@@ -4,7 +4,8 @@
 
 - [Yo_Me repo (naeloob)](https://github.com/naeloob?tab=repositories)
 
-### Primer arranque (ZXTres++)
+
+### ZXTress++ - Primer arranque
 
  1. Usad una microSD limpia (en mi caso, de 4GB y formateada en fat32).
  2. Copiad la raiz el fichero **core.bit** (MiST).
@@ -18,6 +19,33 @@
 10. Finalmente, bootea con el menu de selección de los discos.
 
 * **NOTA:** Seleccionad el disco 1 y la demo A y flipareis !!!
+
+
+### NeptUNO+ - Primer arranque
+
+ 1. Descargad este [archivo](https://t.me/neptuno_plus/1/3981). No lo copies a ningún sitio (de la microSD) aún.
+ 2. Meted una SD en blanco con solo el core de Mega65 y renombrar el core como "core.rbf".
+ 3. Al encender la NeptUNO+, el core arrancara automáticamente, antes de que llegue a arrancar, mantened pulsado en el teclado la tecla ALT izquierda.
+    - Aparecerá esta pantalla:
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/379ca400-2cd2-42d1-b87f-8d190d76a99d" width="450" alt="Mega65" title="Start">
+</p>
+
+ 4. Pulsad la tecla 2. Vereis que en la SD1 aparecen datos.
+ 5. Seleccionad 1 para la SD1 para formatearla.
+    - Y para formatear teclear "DELETE EVERYTHING" y pulsar ENTER.
+    - La SD se formateara, el core formatea la SD en 2 particiones, la primera es oculta y es donde se salva la configuracion del core.
+    - La segunda particion es visible desde Windows  y MAC.
+ 6. Cuando termine sacais la SD y apagais la NepTUNO
+ 7. Meted la SD en vuestro PC o MAC
+    - Copiad todos los archivos del fichero SD_Mega65_files_without_ROM.zip (descargado anteriormente) en la raiz de la SD y copiad de nuevo el core renombrándolo como "core.rbf".
+ 8. Cuando hayais metido todos esos archivos meteis la SD en la NeptUNO+, al encender la NeptUNO+, voala !! ya esta!!!
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/1416bc72-b965-4249-a492-78090c22d271" width="450" alt="Mega65" title="READY.">
+</p>
+
+**NOTAS:** Sólo funciona con un teclado PS2. Es necesario copiar el fichero de la ROM del Mega65 (MEGA65.ROM) en la raiz de la microSD. 
+
 
 ### Demos
 * 256 colores: TUTTER, en disco 1, letra F
@@ -122,6 +150,7 @@ Note: International keyboard support for the future.
 6. Use the BACKUP U9 TO U8 command to copy the SD card disk image contents to the 3.5” floppy disk. This process will take a long time and there’s no visual sign. Be patient.
 7. Verify the contents on the 3.5” floppy disk using the DIR command.
 
+
 ### Commands
 * Extended COPY command:
 ```sh
@@ -162,9 +191,11 @@ Set color attribute at x,y, to value (if flag == 2)
 Returns char value at position x,y (if flag == 1)
 Returns color attribute at position x,y (if flag == 2)
 
+
 ### Games
 * [Hibernated 1](https://8bitgames.itch.io/hibernated1)
 * [Hibernated 1 Director Cut](https://www.polyplay.xyz/Hibernated-1-Directors-Cut-MEGA65_1)
+
 
 ### Links
 * [Mega65 Public ROM](https://github.com/MEGA65/mega65-rom-public/blob/main/CHANGELOG.md)
