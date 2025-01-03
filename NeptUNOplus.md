@@ -34,3 +34,8 @@ NeptUNO BoardTest - https://github.com/neptuno-fpga/board_test
 DECA MemTest - https://github.com/DECAfpga/MemTest
 
 MiSTer MemTest - https://github.com/MiSTer-devel/MemTest_MiSTer
+
+
+### FPGA Training modules
+
+https://github.com/mcleod-ideafix/fpga_training_modules
