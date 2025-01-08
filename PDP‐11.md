@@ -131,3 +131,6 @@ volume.
 * FSX (FSX-master)
 * File System Exchange, a utility to access data stored in disk images
 * simh (emulador) - http://decuser.blogspot.com/2015/12/tutorial-setting-up-rt-11-v53-on-simh.html
+
+### Building a RK disk with simh
+https://pdp2011.sytse.net/wordpress/building-a-rk-minc-disk/
