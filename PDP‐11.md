@@ -145,4 +145,7 @@ https://www.youtube.com/watch?v=WpNRDaiI8EY
 
 ### Install DOS v9.20c (PDP-11)
 
+* https://iamvirtual.ca/PDP-11/DOS-11/Install.htm
 * https://iamvirtual.ca/PDP-11/DOS-11/InstallDOSv9-20C.htm
+
+[RK05 disk image with DOS v9-20C installed](https://iamvirtual.ca/PDP-11/DOS-11/DOSv9-20C-RK05.DSK)
