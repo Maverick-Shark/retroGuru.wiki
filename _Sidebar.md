@@ -39,8 +39,9 @@
 * [Tatung Einstein](https://github.com/Maverick-Shark/retro/wiki/Tatung-Einstein)
 * [TSConf](https://github.com/Maverick-Shark/retro/wiki/TSConf)
 * [Zemmix Neo](https://github.com/Maverick-Shark/retro/wiki/Zemmix%E2%80%90Neo)
-* [ZXNext](https://github.com/Maverick-Shark/retro/wiki/ZXNext)
 * [ZX81](https://github.com/Maverick-Shark/retro/wiki/ZX81)
+* [ZXNext](https://github.com/Maverick-Shark/retro/wiki/ZXNext)
+* [ZXSpectrum](https://github.com/Maverick-Shark/retroGuru/wiki/ZXSpectrum)
 
 - [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
 - [FMTOWNS](https://github.com/Maverick-Shark/retro/wiki/FMTOWNS)
