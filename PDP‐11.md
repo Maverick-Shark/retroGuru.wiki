@@ -134,3 +134,12 @@ volume.
 
 ### Building a RK disk with simh
 https://pdp2011.sytse.net/wordpress/building-a-rk-minc-disk/
+
+### Installing RT-11 5.3 in simh (PDP-11)
+
+ * Installing RT-11 5.3 on SIMH [Wiki]
+https://gunkies.org/wiki/Installing_RT-11_5.3_on_SIMH
+
+https://www.youtube.com/watch?v=WpNRDaiI8EY
+
+
