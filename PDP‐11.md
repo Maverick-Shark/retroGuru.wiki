@@ -168,7 +168,7 @@ RL02 image that contains:
 ```sh
 set cpu 11/35
 set cpu 64k
-SET RL0 RL02
+set RL0 RL02
 att rl0 rt11V.dsk
 set dz disable
 set vt crt=vr14
