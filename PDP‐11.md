@@ -1,8 +1,14 @@
-### Core (by Rampa)
+### PDP2011 Cores
+
+* https://github.com/birdybro/PDP2011_MiSTer
+* https://github.com/birdybro/w11
+
+#### Core (by Rampa)
 * https://github.com/MiSTer-Enhanced/PDP2011_MiSTer
 
-### PDP2011 (CYC1000)
+#### PDP2011 (CYC1000)
 * https://pdp2011.sytse.net/wordpress/download/
+* https://github.com/DavidJRichards/pdp2011
 
 ### Disk image
 For convenience, I’m putting up my base image of 2.11BSD here. It’s installed according to the page under the HOWTO section, and patches have been applied up to #469.
