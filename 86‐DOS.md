@@ -3,8 +3,9 @@
 ### Museum
 
 * [86-DOS Revised](https://www.os2museum.com/wp/86-dos-revisited/)
+* [86 DOS Version 0.1 C Serial # 11 (ORIGINAL DISK)](https://archive.org/details/86-dos-version-0.1-c-serial-11-original-disk)
 
-- [86 DOS Version 0.1 C Serial # 11 (ORIGINAL DISK)](https://archive.org/details/86-dos-version-0.1-c-serial-11-original-disk)
+- [THE ROOTS OF DOS: TIM PATERSON (by David Hunter)](https://web.archive.org/web/20190906120449/http://www.patersontech.com/dos/softalk.aspx)
 
 #### GitHubs
 
