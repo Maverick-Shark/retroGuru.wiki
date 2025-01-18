@@ -189,6 +189,7 @@
 
 ## DOS
 * [Instalar PC-DOS 7.1](https://github.com/Maverick-Shark/retro/wiki/PC%E2%80%90DOS-7.1)
+* [86-DOS](https://github.com/Maverick-Shark/retroGuru/wiki/86%E2%80%90DOS)
 
 ## HP48
 * [HP48](https://github.com/Maverick-Shark/retro/wiki/HP48)
