@@ -27,6 +27,7 @@
 * [Vic20](https://github.com/Maverick-Shark/retro/wiki/Vic20)
 * [C16](https://github.com/Maverick-Shark/retro/wiki/C16)
 * [C64](https://github.com/Maverick-Shark/retro/wiki/C64)
+* [C65](https://github.com/Maverick-Shark/retroGuru/wiki/C65)
 * [MEGA65](https://github.com/Maverick-Shark/retro/wiki/MEGA65)
 * [CoCo](https://github.com/Maverick-Shark/retro/wiki/CoCo)
 * [Coleco-Ti994a](https://github.com/Maverick-Shark/retro/wiki/Coleco%E2%80%90Ti994a)
