@@ -25,6 +25,6 @@
 
 #### Docs
 
-* [ 86-DOS User's Manual Version 0.3 [pdf]](https://bitsavers.org/pdf/seattleComputer/86-DOS_0.3_Users_Manual_1980.pdf)
-
+* [86-DOS User's Manual Version 0.3 [PDF]](https://bitsavers.org/pdf/seattleComputer/86-DOS_0.3_Users_Manual_1980.pdf)
+* [XLT86™ 8080 to 8086 Assembly Language Translator USER'S GUIDE [PDF]](http://www.s100computers.com/Software%20Folder/Assembler%20Collection/Digital%20Research%20XLT86%20Manual.pdf)
 - [Showing how to use the Earliest known copy of 86-DOS, the antecedent to IBM PC-DOS. (MS-DOS)](https://www.youtube.com/watch?v=Zd7T5euID1E)
