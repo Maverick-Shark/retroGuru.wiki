@@ -55,7 +55,7 @@ $ git submodule update
 
 ### Create or copy (from other existent project) *site.mk* file
 
-This file contents all Quartus routes related with the project or copy and edit from site.template file.
+This file contents all Quartus routes related with the project. You can create a new one or copy and edit it from site.template file. Or copy from another site.mk file from other DeMiSTify project.
 
 * Copy site.mk file from other project to DeMiSTify folder
 
