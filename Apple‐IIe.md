@@ -147,7 +147,7 @@ Horizontal/vertical lines
 
 * [Set of Apple II Hard Drive Images (archive.org)](https://archive.org/details/apple_ii_hard_drive_set_2017)
 
-- [Games Collectiosn (apple2.org.za)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/games/collections/)
+- [Games Collection (apple2.org.za)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/games/collections/)
 - [HDV images (apple2.org.za)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/misc/hdv_images/)
 
 * [Apple II DeskTop (GitHub - a2d)](https://github.com/a2stuff/a2d)
