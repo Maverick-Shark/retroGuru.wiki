@@ -146,6 +146,7 @@ Horizontal/vertical lines
 ### Links
 
 * [Set of Apple II Hard Drive Images (archive.org)](https://archive.org/details/apple_ii_hard_drive_set_2017)
+* [Apple DOS Disk Image](https://discmaster.textfiles.com/browse/16568)
 
 - [Games Collection (apple2.org.za)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/games/collections/)
 - [HDV images (apple2.org.za)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/misc/hdv_images/)
