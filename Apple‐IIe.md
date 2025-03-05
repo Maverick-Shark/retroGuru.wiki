@@ -22,6 +22,9 @@
 * Project
   * https://opencores.org/projects/cpu6502_true_cycle
 
+### CFFA board
+* [CFFA3000_CFv1.5.zip](https://web.archive.org/web/20230916003336/https://dreher.net/projects/CFforAppleII/downloads/CFFA3000/CFFA3000_CFv1.5.zip)
+
 ### Two-Line Beagle Bros
 * [Two-Line Beagle Bros code](https://www.reddit.com/r/apple2/comments/g4vtgj/twoline_beagle_bros/?rdt=36300)
 
