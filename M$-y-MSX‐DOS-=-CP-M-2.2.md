@@ -6,14 +6,14 @@
 1. En MiSTer, cargar el core [MSX1](https://github.com/MiSTer-devel/MSX1_MiSTer/blob/MSX2/releases/MSX1_20230203.rbf) de Fabio Belavenuto (23.02.03) portado por Molekula.
 
 2. Configurar como:
-```sh
-    MSX type: MSX2
-    SLOT A: ROM
-    Mapper type: ASCII16
-    SRAM size: 16kb
-    SLOT B: ROM
-    Mapper type: AUTO
-```
+
+       MSX type: MSX2
+       SLOT A: ROM
+       Mapper type: ASCII16
+       SRAM size: 16kb
+       SLOT B: ROM
+       Mapper type: AUTO
+
 3. Dentro de Advanced Settings, en la Main ROM, meter la del Philips:
 
        vg8240_basic-bios2.rom
@@ -41,27 +41,27 @@ Opción: Subir la RAM a 512 (en el OSD de la MiSTer)
 
 
 ### Commandos
-```sh
-    set prompt on
-    mode 80
-```
+
+       set prompt on
+       mode 80
+
 * Crear unidad virtual
-```sh
-    ramdisk 128
-    h:
-```
+
+       ramdisk 128
+       h:
+
 * Ir a BASIC (desde MSX-DOS)
-```sh
-    basic
-```
+
+       basic
+
 * Ir a MSX-DOS (desde BASIC)
-```sh
-    call system
-```
+
+       call system
+
 * Desde BASIC
-```sh
-    call mkdir ("dir_name")
-```
+
+       call mkdir ("dir_name")
+
 
 ### Links
 
@@ -92,30 +92,28 @@ Opción: Subir la RAM a 512 (en el OSD de la MiSTer)
 
 ### Tool E.A.S.E. (Desktop w/Mouse)
 
-```sh
-E.A.S.E. - Philips Desktop (1988)(Philips)(M5)[mouse]
-```
+       E.A.S.E. - Philips Desktop (1988)(Philips)(M5)[mouse]
+
 
 ### Como montar imagenes VHD (último core de Molekula, test del 14 de Junio 2023)
-```sh
-1. SLOT A: MegaFlashROM SCC+ SD
-2. SLOT B: Nothing
-3. Load FW PACK *.MSX: CART_FW_EN.MSX
-4. Load ROM PACK *.MSX: Philips_NMS_8245.MSX (o Philips_VG_8240.MSX)
-5. Load SD card *.VHD: Seleccionar la imagen .VHD (la modificada para MiSTer)
-6. Reset (si fuera necesario) o Save settings.
-```
+
+       1. SLOT A: MegaFlashROM SCC+ SD
+       2. SLOT B: Nothing
+       3. Load FW PACK *.MSX: CART_FW_EN.MSX
+       4. Load ROM PACK *.MSX: Philips_NMS_8245.MSX (o Philips_VG_8240.MSX)
+       5. Load SD card *.VHD: Seleccionar la imagen .VHD (la modificada para MiSTer)
+       6. Reset (si fuera necesario) o Save settings.
+
 * Una vez arranque 'MSX One Chip SD Card Image Ready to use (DrWh0)', aparecerá el MultiMente, dar a la letra L, e indicar que quieres ir a la unidad B, y ya saldrá el contenido del VHD.
 
 * Imagen: MSX_OneChip_SD_Card_Image_Ready_to_use_DrWh0_MiSTer (FAT16 06)
 
-```sh
-$ fdisk -l ./MSX_One_Chip_SD_card_drWh0.vhd
-```
+       $ fdisk -l ./MSX_One_Chip_SD_card_drWh0.vhd
+
 La salida mostrará que la imagen está en el formato de FAT16
-```sh
-  06 FAT16!!!
-```
+
+       06 FAT16!!!
+
 
 ### ROMs
 * https://www.patreon.com/posts/msx1-and-msx2-84442453
