@@ -56,9 +56,9 @@
 * How to convert .2mg floppy image to Hard drive image (.hdv)
 
 Example:
-```sh
-   dd if="Ancient Legends - 800k version.2mg" of="Ancient Legends - 800k version.hdv" bs=64 skip=1
-```
+
+    dd if="Ancient Legends - 800k version.2mg" of="Ancient Legends - 800k version.hdv" bs=64 skip=1
+
 [Ancient Legends (Disk images)](https://github.com/badvision/lawless-legends/tree/master/Example%20Content/Ancient%20Legends/Disk%20images)
 
 ### BASIC programs
@@ -72,42 +72,42 @@ Example:
 * [Download](https://applecommander.sourceforge.net/index.html#download)
 
 GNU bash script for Linux or Mac OS X (ac.sh):
-```sh
-#!/bin/sh
-java -jar ~/bin/ac.jar "${@}"
-```
+
+    #!/bin/sh
+    java -jar ~/bin/ac.jar "${@}"
+
 
 MS DOS batch file (ac.bat):
-```sh
-@echo off
-java -jar AppleCommander-ac-1.9.0.jar %*
-```
+
+    @echo off
+    java -jar AppleCommander-ac-1.9.0.jar %*
+
 
 ### Maze gen
-```sh
-1 S = 10:L = 9: GOSUB 20:S = 9
-2 GOSUB 20:S = 8: GOSUB 20:S = 7: GOSUB 20
-3 S = 6:L = 7:GOSUB 20:S = 5:L = 5: GOSUB 20
-10 PRINT : PRINT "MAX LEVEL REACHED": END
-20 HOME : HGR : HCOLOR= 7
-30 FOR Y = 0 TO 150 STEP S:FOR X = 0 TO 270 STEP S
-40 A = 0:B = L:IF RND (1) > .5 THEN A = L:B= 0
-50 HPLOT X,Y + A TO X + L,Y + B
-60 NEXT : NEXT : VTAB 24
-70 PRINT "NEXT MAZE ";:GET A$: RETURN
-```
+
+    1 S = 10:L = 9: GOSUB 20:S = 9
+    2 GOSUB 20:S = 8: GOSUB 20:S = 7: GOSUB 20
+    3 S = 6:L = 7:GOSUB 20:S = 5:L = 5: GOSUB 20
+    10 PRINT : PRINT "MAX LEVEL REACHED": END
+    20 HOME : HGR : HCOLOR= 7
+    30 FOR Y = 0 TO 150 STEP S:FOR X = 0 TO 270 STEP S
+    40 A = 0:B = L:IF RND (1) > .5 THEN A = L:B= 0
+    50 HPLOT X,Y + A TO X + L,Y + B
+    60 NEXT : NEXT : VTAB 24
+    70 PRINT "NEXT MAZE ";:GET A$: RETURN
+
 
 Horizontal/vertical lines
-```sh
-50 HPLOT X,Y TO X + A,Y + B
-```
+
+    50 HPLOT X,Y TO X + A,Y + B
+
 
 ### Beagle
-```sh
-0 REM BEAGLE -- BY ROBY SHERMAN
-1 GR :P = 1:A$ = "DF!CBEBJF!BBHAHAFA!AAKAFAAFAA!AADGAADAADAAGBA!EIAABAAHCA!EACACAAAAABHCA!EBBABBAAAAABBABBCA!AABFACAAAAABABCA!AAAGACAAAAAHAB!ABBCCCAAAAABBF!BAEAAACACAEDBA!CAEACAKCAA!DAFBGDBABA!EAEAFBADBB!FEIADB!UD!A!":S = LEN (A$): FOR U = = 10 to 26:X = 4
+
+    0 REM BEAGLE -- BY ROBY SHERMAN
+    1 GR :P = 1:A$ = "DF!CBEBJF!BBHAHAFA!AAKAFAAFAA!AADGAADAADAAGBA!EIAABAAHCA!EACACAAAAABHCA!EBBABBAAAAABBABBCA!AABFACAAAAABABCA!AAAGACAAAAAHAB!ABBCCCAAAAABBF!BAEAAACACAEDBA!CAEACAKCAA!DAFBGDBABA!EAEAFBADBB!FEIADB!UD!A!":S = LEN (A$): FOR U = = 10 to 26:X = 4
 2 C = 1: FOR R = 5 TO 50:Q = ASC ( MID$ (A$,P,1)):P = P + 1:C = C <  > 1: COLOR = C * 15:K = 1:C = C - (Q = 33) * C:J = J + (Q = 33) * 99 - (Q = 33) * J:R = R + (Q = 33) * 51 - (Q = 33) * R:C = C - (P = S) * C:K = K + (P = S) * 99 - (P = S) * K:R = R + (P = S) * 51 - (P = S) * R:U = U + (P = S) *23 - (P - S) * U: FOR J = K TO Q -64: PLOT X,U : X = X + 1: NEXT : NEXT : NEXT
-```
+
 
 ### Commands
 * Operations on Whole Programs
@@ -131,13 +131,12 @@ Horizontal/vertical lines
 ### Games
 * [Puyo Puyo for Apple II](https://www.sunbug.net/5)
 
-- [Mockingboard test](https://www.sunbug.net/6) (NOTE: Select Slot 4 and BRUN GOONIES)
+- [Mockingboard test](https://www.sunbug.net/6) (NOTE: Select CPU: 65c02 and Slot 4 then BRUN GOONIES)
 
-```sh
-]BRUN GOONIES
-]BRUN KNIGHTMARE1
-]CATALOG
-```
+      ]BRUN GOONIES
+      ]BRUN KNIGHTMARE1
+      ]CATALOG
+
 
 <p align="left">
   <img src="https://github.com/Maverick-Shark/retro/assets/10196716/0a831565-9bb8-4225-bf74-95804d4ece26" " width="450" title="Mockingboard">
