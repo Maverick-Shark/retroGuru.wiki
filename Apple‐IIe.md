@@ -109,7 +109,7 @@ Horizontal/vertical lines
 
     0 REM BEAGLE -- BY ROBY SHERMAN
     1 GR :P = 1:A$ = "DF!CBEBJF!BBHAHAFA!AAKAFAAFAA!AADGAADAADAAGBA!EIAABAAHCA!EACACAAAAABHCA!EBBABBAAAAABBABBCA!AABFACAAAAABABCA!AAAGACAAAAAHAB!ABBCCCAAAAABBF!BAEAAACACAEDBA!CAEACAKCAA!DAFBGDBABA!EAEAFBADBB!FEIADB!UD!A!":S = LEN (A$): FOR U = = 10 to 26:X = 4
-2 C = 1: FOR R = 5 TO 50:Q = ASC ( MID$ (A$,P,1)):P = P + 1:C = C <  > 1: COLOR = C * 15:K = 1:C = C - (Q = 33) * C:J = J + (Q = 33) * 99 - (Q = 33) * J:R = R + (Q = 33) * 51 - (Q = 33) * R:C = C - (P = S) * C:K = K + (P = S) * 99 - (P = S) * K:R = R + (P = S) * 51 - (P = S) * R:U = U + (P = S) *23 - (P - S) * U: FOR J = K TO Q -64: PLOT X,U : X = X + 1: NEXT : NEXT : NEXT
+    2 C = 1: FOR R = 5 TO 50:Q = ASC ( MID$ (A$,P,1)):P = P + 1:C = C <  > 1: COLOR = C * 15:K = 1:C = C - (Q = 33) * C:J = J + (Q = 33) * 99 - (Q = 33) * J:R = R + (Q = 33) * 51 - (Q = 33) * R:C = C - (P = S) * C:K = K + (P = S) * 99 - (P = S) * K:R = R + (P = S) * 51 - (P = S) * R:U = U + (P = S) *23 - (P - S) * U: FOR J = K TO Q -64: PLOT X,U : X = X + 1: NEXT : NEXT : NEXT
 
 
 ### Commands
