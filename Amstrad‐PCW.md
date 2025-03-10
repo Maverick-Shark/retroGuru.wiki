@@ -12,3 +12,7 @@
 ```sh
         A>dir
 ```
+
+### User Guide
+
+* PCW8256 User Guide [pcw8256.pdf](https://web.archive.org/web/20160107122301/http://amstrad.cpc.free.fr/amstrad/manuals/pcw8256/pcw8256.pdf)
