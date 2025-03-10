@@ -29,7 +29,7 @@
 * [Two-Line Beagle Bros code](https://www.reddit.com/r/apple2/comments/g4vtgj/twoline_beagle_bros/?rdt=36300)
 
 <p align="left">
-  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/2d1f1a55-fbe8-4c07-bb30-e1edbe57a809" " width="700" title="Mockingboard">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/2d1f1a55-fbe8-4c07-bb30-e1edbe57a809" width="700" title="Mockingboard">
 </p>
 
 * [FaceBook](https://www.facebook.com/groups/418327412201896/permalink/420023238698980/)
@@ -38,7 +38,7 @@
 * [Apple II Hi-res 10 PRINT *or* Robin vs. Applesoft BASIC](https://www.youtube.com/watch?v=P17ej57-B9w) (YouTube)
 
 <p align="left">
-  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/bd4c12a6-abfb-4c1a-8a30-b52e9e60a4ed" " width="550" title="Mockingboard">
+  <img src="https://github.com/Maverick-Shark/retro/assets/10196716/bd4c12a6-abfb-4c1a-8a30-b52e9e60a4ed" width="550" title="Mockingboard">
 </p>
 
 ### Emuladores
