@@ -36,7 +36,7 @@ Step 12: cd /mnt/c
         \\wsl.localhost\Ubuntu-22.04\Cores
 ```
 
-### root access / Change password
+### root access / change root password
 
  1. Open Windows terminal _cmd.exe_
  2. Type _wsl -u root_ (optional -d <distro-name>)
