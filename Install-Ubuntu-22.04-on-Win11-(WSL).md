@@ -36,6 +36,15 @@ Step 12: cd /mnt/c
         \\wsl.localhost\Ubuntu-22.04\Cores
 ```
 
+### root access / Change password
+
+ 1. Open Windows terminal _cmd.exe_
+ 2. Type _wsl -u root_ (optional -d <distro-name>)
+ 3. Type _passwd username_ and change the password
+ 4. Type _exit_
+ 5. Type _wsl_ (optional -d <distro-name>)
+ 6. Type _sudo echo hi_ to confirm the new root password works
+
 ### Links
 
 * Linux kernel component: https://aka.ms/wsl2kernel
