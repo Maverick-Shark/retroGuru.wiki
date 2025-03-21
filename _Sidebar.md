@@ -66,6 +66,10 @@
 
 - [Understanding Padding Methods](https://github.com/Maverick-Shark/retro/wiki/Concatenation-Methods)
 
+* [Phase Shift Calculator](https://maverick-shark.github.io/retroGuru/fpgas/PLL/calc_Phase-Shift.html)
+* [PLL Calc (by Turri)](https://maverick-shark.github.io/retroGuru/fpgas/PLL/calc_PLL.html)
+* [Quartus PLL Freq Calc (by Turri)](https://maverick-shark.github.io/retroGuru/fpgas/PLL/calc_Quartus-PLL-Freq.html)
+
 ## RW-FPGA-devel-Team
 * [RW-FPGA-devel-Team](https://github.com/RW-FPGA-devel-Team)
 * [Neurorulez](https://github.com/neurorulez)
