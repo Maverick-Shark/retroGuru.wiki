@@ -41,7 +41,7 @@ Cuando el procesador de una computadora es de n bits, se dice que la computadora
 	PC 386		16 bits
 	VAX		32 bits
 
-Complemento de 2 (sistema Nibble):
+* Complemento de 2 (sistema Nibble):
 
 	bs	b2	b1	b0	Decimal
 	0	0	0	0	   0
@@ -61,7 +61,7 @@ Complemento de 2 (sistema Nibble):
 	1	1	1	0	  -2
 	1	1	1	1	  -1
 
-Complemento de 10 (sistema de 4 dígitos):
+* Complemento de 10 (sistema de 4 dígitos):
 
 El complemento 10 de 3564 es:
 				  9999
@@ -78,26 +78,25 @@ Así se pueden realizar:
 
 Si se suman dos cantidades del mismo signo y el resultado es de signo contrario, se dice que ha ocurrido un sobre flujo (overflow).
 
-Complemento de 2 (sistema Nibble):
+* Complemento de 2 (sistema Nibble):
 
-	Número 6 en base 10 = Número 110 en base 2
+			  1111
+			- 0110
+			------
+			  1001 + 1 = 1010
+		
+		Número 6 en base 10 = Número 110 en base 2
+		Número -6 en base 10 = Número 1010 en complemento 2 Nibble
 
-				  1111
-			        - 0110
-				------
-				  1001 + 1 = 1010
+* Valores máximos que se pueden representar según los diversos tipos de procesadores:
 
-	Número -6 en base 10 = Número 1010 en complemento 2 Nibble
-
-Valores máximos que se pueden representar según los diversos tipos de procesadores:
-
-	Tamaño				Binario		Complemento 2
-	4 bits		Nibble		0..15		-8..7
-	8 bits		Byte		0..255		-128..127
-	16 bits		Word		0..65535	-32768..32767
-	32 bits		LongWord	0..2^32-1	-2^31..2^31-1
-	64 bits		QuadWord	0..2^64-1	-2^63..2^63-1
-	n bits				0..2^n-1	-2^(n-1)..2^(n-1)-1
+		Tamaño				Binario		Complemento 2
+		4 bits		Nibble		0..15		-8..7
+		8 bits		Byte		0..255		-128..127
+		16 bits		Word		0..65535	-32768..32767
+		32 bits		LongWord	0..2^32-1	-2^31..2^31-1
+		64 bits		QuadWord	0..2^64-1	-2^63..2^63-1
+		n bits				0..2^n-1	-2^(n-1)..2^(n-1)-1
 
 ### Componentes de una computadora
 
@@ -157,8 +156,9 @@ Calentar una hamburguesa en horno de microondas:
 11. Sacar hamburguesa
 12. Si la hamburguesa está fría ir a 4
 13. Cerrar la puerta
-	Entrada: Hamburguesa fría, tiempo, potencia
-	Salida: Hamburguesa caliente
+
+		Entrada: Hamburguesa fría, tiempo, potencia
+		Salida: Hamburguesa caliente
 
 Algoritmo de transformación de base 10 a base 2:
 
