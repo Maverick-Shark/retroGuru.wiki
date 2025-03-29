@@ -13,9 +13,8 @@ Es un aparato al cual se le proporcionan datos, los computa y nos da un resultad
 Las computadoras digitales representan los fenómenos a base de dígitos binarios. Dígito binario = binary digit = bit. Puede tomar solo uno de dos valores posibles: 0, 1. A los dígitos binarios se les aplica el álgebra booleana.
 La computadora usa voltajes para representar cada bit:
 
-
-0 voltios = 0 = falso
-5 voltios = 1 = verdadero
+	0 voltios = 0 = falso
+	5 voltios = 1 = verdadero
 
 Con un código binario (números binarios) se pueden representar una serie de valores:
 
@@ -145,40 +144,39 @@ Programa: Secuencia de instrucciones que indican a la computadora qué hacer.
 
 Calentar una hamburguesa en horno de microondas:
 
-1.- Quitar envoltura
-2.- Poner hamburguesa en plato
-3.- Abrir la puerta
-4.- Meter hamburguesa
-5.- Cerrar la puerta
-6.- Definir el tiempo
-7.- Definir potencia
-8.- Oprimir botón de inicio
-9.- Esperar
-10.- Abrir la puerta
-11.- Sacar hamburguesa
-12.- Si la hamburguesa está fría ir a 4
-13.- Cerrar la puerta
-Entrada: Hamburguesa fría, tiempo, potencia
-Salida: Hamburguesa caliente
+1. Quitar envoltura
+2. Poner hamburguesa en plato
+3. Abrir la puerta
+4. Meter hamburguesa
+5. Cerrar la puerta
+6. Definir el tiempo
+7. Definir potencia
+8. Oprimir botón de inicio
+9. Esperar
+10. Abrir la puerta
+11. Sacar hamburguesa
+12. Si la hamburguesa está fría ir a 4
+13. Cerrar la puerta
+	Entrada: Hamburguesa fría, tiempo, potencia
+	Salida: Hamburguesa caliente
 
 Algoritmo de transformación de base 10 a base 2:
 
-1.- Designar número a convertir
-2.- Dividir enteramente el número entre 2
-3.- Guardar el residuo
-4.- Si el cociente de la división fue 0 ve a 7
-5.- Sustituir el número por el cociente
-6.- ir a 2
-7.- Escribir números en orden inverso, el primer residuo va hasta la derecha
+1. Designar número a convertir
+2. Dividir enteramente el número entre 2
+3. Guardar el residuo
+4. Si el cociente de la división fue 0 ve a 7
+5. Sustituir el número por el cociente
+6. Ir a 2
+7. Escribir números en orden inverso, el primer residuo va hasta la derecha
 
 #### Programas y lenguajes de programación
 
-Programa; Es un texto, secuencia de caracteres, que indica una forma precisa y detallada de lo que se va a hacer. Su significado se indica mediante un formulismo que se conoce como lenguaje.
+Programa: Es un texto, secuencia de caracteres, que indica una forma precisa y detallada de lo que se va a hacer. Su significado se indica mediante un formulismo que se conoce como lenguaje.
 
 Lenguaje de programación: Reglas que indican cómo se deben construir los programas. Existen dos categorías: Lenguajes de bajo nivel (de máquina y ensamblador) y lenguajes de alto nivel.
 
 El lenguaje de máquina baja directamente los códigos de máquina de la memoria al CPU, es particular a cada procesador, es difícil de programar para el programador, solo hay portabilidad entre miembros de la misma familia:
-
 
 	PC's: 8086, 8088, 80286, 80386, 80486, ...
 	Mac's: 68000, 68010, 68020, 68030, 68040, ...
@@ -252,19 +250,19 @@ El software de utilerías son programas de extensión del sistema operativo.
 
 La ejecuta y realiza la ingeniería del software:
 
-1.- Análisis de requerimientos: Se descubre la necesidad de contar con un sistema y se identifican y documentan sus requerimientos exactos en términos entendibles por el usuario.
-2.- Especificación: Se desarrolla una descripción formal del sistema tomando en cuenta las limitaciones y los recursos.
-3.- Diseño arquitectónico: En base a las especificaciones se diseña la estructura del sistema, se definen algoritmos generales y principales así como las estructuras de datos.
-4.- Diseño detallado: Se detallan las partes del diseño arquitectónico, se describen algoritmos y estructuras de datos, se detallan interfases entre las partes.
-5.- Implantación: Se realiza físicamente el diseño detallado, se integra el sistema de hardware y software completo.
-6.- Mantenimiento: Localizar y depurar fallas. Se introducen nuevas funciones o se cambian las existentes:
+1. Análisis de requerimientos: Se descubre la necesidad de contar con un sistema y se identifican y documentan sus requerimientos exactos en términos entendibles por el usuario.
+2. Especificación: Se desarrolla una descripción formal del sistema tomando en cuenta las limitaciones y los recursos.
+3. Diseño arquitectónico: En base a las especificaciones se diseña la estructura del sistema, se definen algoritmos generales y principales así como las estructuras de datos.
+4. Diseño detallado: Se detallan las partes del diseño arquitectónico, se describen algoritmos y estructuras de datos, se detallan interfases entre las partes.
+5. Implantación: Se realiza físicamente el diseño detallado, se integra el sistema de hardware y software completo.
+6. Mantenimiento: Localizar y depurar fallas. Se introducen nuevas funciones o se cambian las existentes:
 
 			Versión		Revisión	Revisión menor:
 			   1.0		  1.1		    1.1.1
 			   2.0		  2.1		    2.1.1
 			   3.0		  3.1		    3.1.1
 
-7.- [Documentación](https://www.oocities.org/v.iniestra/apuntes/docum)
+7. [Documentación](https://www.oocities.org/v.iniestra/apuntes/docum)
 
 #### Herramientas para el desarrollo de programas
 
