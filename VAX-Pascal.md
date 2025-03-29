@@ -1,5 +1,7 @@
 # **Introducción a la computación**
 
+**Source** https://www.oocities.org/v.iniestra/apuntes/tall_prog/
+
 ## Organización básica de una computadora
 
 ### Definición de computadora
@@ -30,10 +32,10 @@ Con un código binario (números binarios) se pueden representar una serie de va
 El código ASCCI (American Standar for Information Interchange) es un código binario que representa todos los caracteres, numerales y códigos de control. Usa 8 bits (0 a 255).
 
 	Nibble			4 bits		1/2 Byte
-	Palabra de 8 bits		8 bits		1 Byte
+	Palabra de 8 bits	8 bits		1 Byte
 	Word (palabra)		16 bits		2 Bytes
-	LongWord			32 bits		4 Bytes (DoubleWord)
-	QuadWord			64 bits		8 Bytes
+	LongWord		32 bits		4 Bytes (DoubleWord)
+	QuadWord		64 bits		8 Bytes
 
 Cuando el procesador de una computadora es de n bits, se dice que la computadora maneja datos de n bits.
 
@@ -102,10 +104,10 @@ Valores máximos que se pueden representar según los diversos tipos de procesad
 
 #### Procesador: Funciones y categorías
 
-	Unidad central de procesamiento (CPU) - Lee, controla y ejecuta las instrucciones que están en memoria.
-	Unidad aritmética lógica (ALU) - Realiza las operaciones aritméticas y lógicas
-	Unidad de control - Controla todo el funcionamiento de toda la computadora
-	Conjunto de registros - Memoria intermedia pequeña temporal de altísima velocidad que guarda el status del procesador, así como resultados potenciales.
+* Unidad central de procesamiento (CPU) - Lee, controla y ejecuta las instrucciones que están en memoria.
+* Unidad aritmética lógica (ALU) - Realiza las operaciones aritméticas y lógicas
+* Unidad de control - Controla todo el funcionamiento de toda la computadora
+* Conjunto de registros - Memoria intermedia pequeña temporal de altísima velocidad que guarda el status del procesador, así como resultados potenciales.
 
 #### Memoria: Organización; conceptos de localidad y contenido
 
@@ -119,9 +121,9 @@ Es la parte de la computadora que es la interfase entre ella y los dispositivos 
 
 ### Dispositivos periféricos
 
-	Dispositivos de almacenamiento masivo.
-	Dispositivos de entrada de datos
-	Dispositivos de salida de datos
+* Dispositivos de almacenamiento masivo.
+* Dispositivos de entrada de datos
+* Dispositivos de salida de datos
 
 ## Conceptos básicos para el desarrollo de programas
 ### Programación
@@ -133,41 +135,41 @@ Algoritmo: Conjunto finito de reglas las cuales dan una secuencia de operaciones
 
 Programa: Secuencia de instrucciones que indican a la computadora qué hacer.
 
-	Ser finito, siempre debe terminar
-	Debe ser definido
-	Debe tener entradas, desde 0 hasta un número finito entero
-	Debe tener salidas, desde 1 hasta un número finito entero
-	Debe ser efectivo, resultados correctos en tiempo finito
+* Ser finito, siempre debe terminar
+* Debe ser definido
+* Debe tener entradas, desde 0 hasta un número finito entero
+* Debe tener salidas, desde 1 hasta un número finito entero
+* Debe ser efectivo, resultados correctos en tiempo finito
 
 #### Ejemplos de algoritmos
 
 Calentar una hamburguesa en horno de microondas:
 
-	1.- Quitar envoltura
-	2.- Poner hamburguesa en plato
-	3.- Abrir la puerta
-	4.- Meter hamburguesa
-	5.- Cerrar la puerta
-	6.- Definir el tiempo
-	7.- Definir potencia
-	8.- Oprimir botón de inicio
-	9.- Esperar
-	10.- Abrir la puerta
-	11.- Sacar hamburguesa
-	12.- Si la hamburguesa está fría ir a 4
-	13.- Cerrar la puerta
-	Entrada: Hamburguesa fría, tiempo, potencia
-	Salida: Hamburguesa caliente
+1.- Quitar envoltura
+2.- Poner hamburguesa en plato
+3.- Abrir la puerta
+4.- Meter hamburguesa
+5.- Cerrar la puerta
+6.- Definir el tiempo
+7.- Definir potencia
+8.- Oprimir botón de inicio
+9.- Esperar
+10.- Abrir la puerta
+11.- Sacar hamburguesa
+12.- Si la hamburguesa está fría ir a 4
+13.- Cerrar la puerta
+Entrada: Hamburguesa fría, tiempo, potencia
+Salida: Hamburguesa caliente
 
 Algoritmo de transformación de base 10 a base 2:
 
-	1.- Designar número a convertir
-	2.- Dividir enteramente el número entre 2
-	3.- Guardar el residuo
-	4.- Si el cociente de la división fue 0 ve a 7
-	5.- Sustituir el número por el cociente
-	6.- ir a 2
-	7.- Escribir números en orden inverso, el primer residuo va hasta la derecha
+1.- Designar número a convertir
+2.- Dividir enteramente el número entre 2
+3.- Guardar el residuo
+4.- Si el cociente de la división fue 0 ve a 7
+5.- Sustituir el número por el cociente
+6.- ir a 2
+7.- Escribir números en orden inverso, el primer residuo va hasta la derecha
 
 #### Programas y lenguajes de programación
 
@@ -229,16 +231,16 @@ Son funciones esenciales para usar el sistema de cómputo; administra la memoria
 
 Algunos sistemas operativos:
 
-	MS-DOS: Deja que las aplicaciones manejen el Hardware lo que está mal.
-	Windows NT: No deja al software tocar el hardware, opera en diversas plataformas pero es más lento que el MS-DOS.
-	Sistema Macintosh
-	OS/2
-	DR-Dos
-	[Unix](https://www.oocities.org/v.iniestra/apuntes/unix.html): Se tiene un Kernel (núcleo) diferente para cada computadora, pero los comandos son similares.
-	VM/ESA: Usa memoria del disco como RAM dinámica (Virtual Memory).
-	VMS: Evolución del VM/ESA.
-	VAX MS: Sólo corre en sistemas VAX.
-	OPEN VMS: Corre en sistemas VAX y en otros varios sistemas.
+* MS-DOS: Deja que las aplicaciones manejen el Hardware lo que está mal.
+* Windows NT: No deja al software tocar el hardware, opera en diversas plataformas pero es más lento que el MS-DOS.
+* Sistema Macintosh
+* OS/2
+* DR-Dos
+* [Unix](https://www.oocities.org/v.iniestra/apuntes/unix.html): Se tiene un Kernel (núcleo) diferente para cada computadora, pero los comandos son similares.
+* VM/ESA: Usa memoria del disco como RAM dinámica (Virtual Memory).
+* VMS: Evolución del VM/ESA.
+* VAX MS: Sólo corre en sistemas VAX.
+* OPEN VMS: Corre en sistemas VAX y en otros varios sistemas.
 
 ##### Aplicaciones y utilerías
 
@@ -246,49 +248,46 @@ El software de aplicación son los programas que normalmente usa el usuario: edi
 
 El software de utilerías son programas de extensión del sistema operativo.
 
-
 #### Ciclo de vida del software
 
 La ejecuta y realiza la ingeniería del software:
 
-	1.- Análisis de requerimientos: Se descubre la necesidad de contar con un sistema y se identifican y documentan sus requerimientos exactos en términos entendibles por el usuario.
-	2.- Especificación: Se desarrolla una descripción formal del sistema tomando en cuenta las limitaciones y los recursos.
-	3.- Diseño arquitectónico: En base a las especificaciones se diseña la estructura del sistema, se definen algoritmos generales y principales así como las estructuras de datos.
-	4.- Diseño detallado: Se detallan las partes del diseño arquitectónico, se describen algoritmos y estructuras de datos, se detallan interfases entre las partes.
-	5.- Implantación: Se realiza físicamente el diseño detallado, se integra el sistema de hardware y software completo.
-	6.- Mantenimiento: Localizar y depurar fallas. Se introducen nuevas funciones o se cambian las existentes:
+1.- Análisis de requerimientos: Se descubre la necesidad de contar con un sistema y se identifican y documentan sus requerimientos exactos en términos entendibles por el usuario.
+2.- Especificación: Se desarrolla una descripción formal del sistema tomando en cuenta las limitaciones y los recursos.
+3.- Diseño arquitectónico: En base a las especificaciones se diseña la estructura del sistema, se definen algoritmos generales y principales así como las estructuras de datos.
+4.- Diseño detallado: Se detallan las partes del diseño arquitectónico, se describen algoritmos y estructuras de datos, se detallan interfases entre las partes.
+5.- Implantación: Se realiza físicamente el diseño detallado, se integra el sistema de hardware y software completo.
+6.- Mantenimiento: Localizar y depurar fallas. Se introducen nuevas funciones o se cambian las existentes:
 
 			Versión		Revisión	Revisión menor:
 			   1.0		  1.1		    1.1.1
 			   2.0		  2.1		    2.1.1
 			   3.0		  3.1		    3.1.1
 
-	7.- [Documentación](https://www.oocities.org/v.iniestra/apuntes/docum)
+7.- [Documentación](https://www.oocities.org/v.iniestra/apuntes/docum)
 
-Herramientas para el desarrollo de programas
+#### Herramientas para el desarrollo de programas
+
 Son programas de aplicación, le sirven al programador para la realización de los programas:
 
 Editores, editores orientados a lenguajes
 Programas que sirven para la creación o modificación de archivos de texto. Los editores orientados a lenguajes tienen incluida ayuda de sintaxis del lenguaje, inserción abreviada de elementos gramaticales, detección de errores de sintaxis, señalamiento de errores dentro del programa fuente, pueden llamar al compilador, al encadenador, al depurador, etc.
 
-Compiladores y ensambladores
+#### Compiladores y ensambladores
+
 Compilador: Traduce el código de alto nivel al código de máquina, consta de 5 fases:
 
 1.- Análisis lexicográfico: Separa cada elemento gramatical del programa y le asigna una secuencia de símbolos que se utilizan por el resto de las fases.
 2.- Análisis sintáctico: Valida la secuencia de símbolos de acuerdo a la sintaxis del lenguaje.
-
 3.- Generación del código intermedio: Se traduce el código fuente a un código binario de bajo nivel independiente de la máquina.
-
 4.- Optimización del código: El compilador intenta optimizar el código intermedio quitando código que no se ejecuta y haciendo más eficiente el código repetitivo.
-
 5.- Generación del código de máquina: Traduce el código intermedio al código de máquina necesario para la computadora. Su salida es código objeto.
-
 
 Intérprete: Programa que lee una instrucción, la traduce y la ejecuta. Se realiza instrucción por instrucción, es fácil de programar.
 Ensamblador: Traduce un programa de lenguaje ensamblador a lenguaje de máquina. Genera OBJ o EXE.
 
+#### Encadenadores
 
-Encadenadores
 Enlaza un conjunto de módulos compilados o ensamblados separadamente y genera un sólo módulo que puede usar las funciones y los procedimientos de cada módulo, además debe incluir bibliotecas como la del sistema operativo, la de algún lenguaje en particular, las de uso general, y la del usuario.
 
 1.- Combina módulos separados en uno solo.
@@ -297,42 +296,44 @@ Enlaza un conjunto de módulos compilados o ensamblados separadamente y genera u
 
 El cargador es el programa que lee un archivo y lo pone en la memoria para su posterior ejecución, le asigna un espacio en la memoria.
 
-Depuradores (Debugger)
+#### Depuradores (Debugger)
+
 Facilita encontrar errores de lógica de los programas. Da funciones como monitoreo de variables al ejecutar los programas bajo su supervisión.
 Todas estas fases se usan en la implantación y mantenimiento de los sistemas.
 
+#### Aplicación de las herramientas de desarrollo dentro del ciclo de vida del software
 
-Aplicación de las herramientas de desarrollo dentro del ciclo de vida del software
+		------->Escribir programa			Editor
+		|	     fuente
+		|		|
+		|		|
+		|	Traducir a código			Compiladores, Intérpretes,
+		|	    de máquina				Ensambladores
+		|		|
+		|		|
+		|	Encadenar el archivo			Encadenador
+		|	     binario
+		|		|
+		|		|
+		|	    ¿Funciona? -----------> Si=Fin	Cargador
+		|		|
+		|		|
+		|	 No=Busca errores			Depurador
+		|		|
+		-----------------
 
-		|------>Escribir programa		Editor
-		|	fuente
-		|		|
-		|		|
-		|	Traducir a código		compiladores, intérpretes,
-		|	de máquina			ensambladores
-		|		|
-		|		|
-		|	Encadenar el archivo		Encadenador
-		|	binario
-		|		|
-		|		|
-		|	¿Funciona?----------->Si=Fin	Cargador
-		|		|
-		|		|
-		|	No=Busca errores		Depurador
-		|		|
-		|------------------
+#### Herramientas para la especificación de sintaxis de lenguajes de programación
 
-Herramientas para la especificación de sintaxis de lenguajes de programación
 La sintaxis son un conjunto de reglas que definen como construir oraciones en un lenguaje. La semántica es el significado de las oraciones.
+
 La semántica se da como una explicación de lo que hace la oración. La sintaxis se especifica mediante dos métodos: EBNF y diagramas de sintaxis.
 
+#### Notación EBNF Extended Backus Naur Form
 
-Notación EBNF Extended Backus Naur Form
 Existen dos tipos de símbolos:
 
-Terminales, encerrados entre comillas, no requieren de mayor definición
-No terminales, requieren de mas definiciones
+* Terminales, encerrados entre comillas, no requieren de mayor definición
+* No terminales, requieren de mas definiciones
 
 Los símbolos se separan con limitadores:
 
@@ -439,7 +440,6 @@ El último ejemplo corresponde al disco que contiene el sistema operativo.
 El nodo tiene un máximo de 6 caracteres. El dispositivo tiene un máximo de 32.
 
 Normalmente sys$login es el directorio que se asigna como directorio "home" de una cuenta. El archivo Login.com es el equivalente al autoexec.bat del MS-DOS.
-
 
 ### Comandos
 
@@ -590,6 +590,7 @@ Otro ejemplo:
 	;
 	;;
 	END.
+
 ## Representación de valores simples
 ### Tipos simples: operadores y funciones estándar
 #### Enteros
