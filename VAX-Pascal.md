@@ -141,40 +141,40 @@ Programa: Secuencia de instrucciones que indican a la computadora qué hacer.
 
 #### Ejemplos de algoritmos
 
-Calentar una hamburguesa en horno de microondas:
+* Calentar una hamburguesa en horno de microondas:
 
-1. Quitar envoltura
-2. Poner hamburguesa en plato
-3. Abrir la puerta
-4. Meter hamburguesa
-5. Cerrar la puerta
-6. Definir el tiempo
-7. Definir potencia
-8. Oprimir botón de inicio
-9. Esperar
-10. Abrir la puerta
-11. Sacar hamburguesa
-12. Si la hamburguesa está fría ir a 4
-13. Cerrar la puerta
+	1. Quitar envoltura
+	2. Poner hamburguesa en plato
+	3. Abri	r la puerta
+	4. Meter hamburguesa
+	5. Cerrar la puerta
+	6. Definir el tiempo
+	7. Definir potencia
+	8. Oprimir botón de inicio
+	9. Esperar
+	10. Abrir la puerta
+	11. Sacar hamburguesa
+	12. Si la hamburguesa está fría ir a 4
+	13. Cerrar la puerta
 
 		Entrada: Hamburguesa fría, tiempo, potencia
 		Salida: Hamburguesa caliente
 
-Algoritmo de transformación de base 10 a base 2:
+* Algoritmo de transformación de base 10 a base 2:
 
-1. Designar número a convertir
-2. Dividir enteramente el número entre 2
-3. Guardar el residuo
-4. Si el cociente de la división fue 0 ve a 7
-5. Sustituir el número por el cociente
-6. Ir a 2
-7. Escribir números en orden inverso, el primer residuo va hasta la derecha
+	1. Designar número a convertir
+	2. Dividir enteramente el número entre 2
+	3. Guardar el residuo
+	4. Si el cociente de la división fue 0 ve a 7
+	5. Sustituir el número por el cociente
+	6. Ir a 2
+	7. Escribir números en orden inverso, el primer residuo va hasta la derecha
 
 #### Programas y lenguajes de programación
 
-Programa: Es un texto, secuencia de caracteres, que indica una forma precisa y detallada de lo que se va a hacer. Su significado se indica mediante un formulismo que se conoce como lenguaje.
+* Programa: Es un texto, secuencia de caracteres, que indica una forma precisa y detallada de lo que se va a hacer. Su significado se indica mediante un formulismo que se conoce como lenguaje.
 
-Lenguaje de programación: Reglas que indican cómo se deben construir los programas. Existen dos categorías: Lenguajes de bajo nivel (de máquina y ensamblador) y lenguajes de alto nivel.
+* Lenguaje de programación: Reglas que indican cómo se deben construir los programas. Existen dos categorías: Lenguajes de bajo nivel (de máquina y ensamblador) y lenguajes de alto nivel.
 
 El lenguaje de máquina baja directamente los códigos de máquina de la memoria al CPU, es particular a cada procesador, es difícil de programar para el programador, solo hay portabilidad entre miembros de la misma familia:
 
@@ -195,29 +195,29 @@ Es una técnica de escritura de programas que usa estructuras de datos y estruct
 
 Ventajas:
 
-	Secuencias de operaciones fáciles de seguir y de corregir
-	Número de estructuras reducidas a un número útil, completas y suficientes
-	Terminología que sigue una norma común
-	Se pueden constituir fácilmente en módulos
-	El código es autodocumentable y fácil de leer
-	Se describen fácilmente secuencias de enunciados
+* Secuencias de operaciones fáciles de seguir y de corregir
+* Número de estructuras reducidas a un número útil, completas y suficientes
+* Terminología que sigue una norma común
+* Se pueden constituir fácilmente en módulos
+* El código es autodocumentable y fácil de leer
+* Se describen fácilmente secuencias de enunciados
 
 Desventajas:
 
-	No todos los lenguajes de alto nivel aceptan las estructuras directamente
-	Los programas estructurados generan más código, su ejecución es más lenta y ocupan más memoria
-	Limitación de estructuras de control para programas más complejos
-	Algunas estructuras son difíciles de entender
-	A algunos programadores les parece bastante restrictivo
+* No todos los lenguajes de alto nivel aceptan las estructuras directamente
+* Los programas estructurados generan más código, su ejecución es más lenta y ocupan más memoria
+* Limitación de estructuras de control para programas más complejos
+* Algunas estructuras son difíciles de entender
+* A algunos programadores les parece bastante restrictivo
 
 ### Hardware y Software
 #### Definición de hardware y software
 
-Hardware: Componentes físicos que forman a la computadora. Se suele referir como arquitectura a la estructura interna de la computadora.
+* Hardware: Componentes físicos que forman a la computadora. Se suele referir como arquitectura a la estructura interna de la computadora.
 
-Software: Programas que hacen funcional a la computadora.
+* Software: Programas que hacen funcional a la computadora.
 
-Firmware: Software en chips tipo ROM.
+* Firmware: Software en chips tipo ROM.
 
 En el núcleo se encuentra el Hardware de la computadora, alrededor está la arquitectura de la misma (combinación de Firmware y Hardware). En seguida se encuentra el sistema operativo, es un Software que aísla los componentes de la computadora del resto de los programas. Por último se encuentran los programas de aplicación, son el Software con el que se interactúa normalmente.
 
@@ -252,7 +252,7 @@ La ejecuta y realiza la ingeniería del software:
 
 1. Análisis de requerimientos: Se descubre la necesidad de contar con un sistema y se identifican y documentan sus requerimientos exactos en términos entendibles por el usuario.
 2. Especificación: Se desarrolla una descripción formal del sistema tomando en cuenta las limitaciones y los recursos.
-3. Diseño arquitectónico: En base a las especificaciones se diseña la estructura del sistema, se definen algoritmos generales y principales así como las estructuras de datos.
+3. Diseño arquitectónico: En base a las especificaciones se diseña la estructura del sistema, se definen algoritmos generales y principales así cómo las estructuras de datos.
 4. Diseño detallado: Se detallan las partes del diseño arquitectónico, se describen algoritmos y estructuras de datos, se detallan interfases entre las partes.
 5. Implantación: Se realiza físicamente el diseño detallado, se integra el sistema de hardware y software completo.
 6. Mantenimiento: Localizar y depurar fallas. Se introducen nuevas funciones o se cambian las existentes:
@@ -275,11 +275,11 @@ Programas que sirven para la creación o modificación de archivos de texto. Los
 
 Compilador: Traduce el código de alto nivel al código de máquina, consta de 5 fases:
 
-1.- Análisis lexicográfico: Separa cada elemento gramatical del programa y le asigna una secuencia de símbolos que se utilizan por el resto de las fases.
-2.- Análisis sintáctico: Valida la secuencia de símbolos de acuerdo a la sintaxis del lenguaje.
-3.- Generación del código intermedio: Se traduce el código fuente a un código binario de bajo nivel independiente de la máquina.
-4.- Optimización del código: El compilador intenta optimizar el código intermedio quitando código que no se ejecuta y haciendo más eficiente el código repetitivo.
-5.- Generación del código de máquina: Traduce el código intermedio al código de máquina necesario para la computadora. Su salida es código objeto.
+	1. Análisis lexicográfico: Separa cada elemento gramatical del programa y le asigna una secuencia de símbolos que se utilizan por el resto de las fases.
+	2. Análisis sintáctico: Valida la secuencia de símbolos de acuerdo a la sintaxis del lenguaje.
+	3. Generación del código intermedio: Se traduce el código fuente a un código binario de bajo nivel independiente de la máquina.
+	4. Optimización del código: El compilador intenta optimizar el código intermedio quitando código que no se ejecuta y haciendo más eficiente el código repetitivo.
+	5. Generación del código de máquina: Traduce el código intermedio al código de máquina necesario para la computadora. Su salida es código objeto.
 
 Intérprete: Programa que lee una instrucción, la traduce y la ejecuta. Se realiza instrucción por instrucción, es fácil de programar.
 Ensamblador: Traduce un programa de lenguaje ensamblador a lenguaje de máquina. Genera OBJ o EXE.
@@ -288,9 +288,9 @@ Ensamblador: Traduce un programa de lenguaje ensamblador a lenguaje de máquina.
 
 Enlaza un conjunto de módulos compilados o ensamblados separadamente y genera un sólo módulo que puede usar las funciones y los procedimientos de cada módulo, además debe incluir bibliotecas como la del sistema operativo, la de algún lenguaje en particular, las de uso general, y la del usuario.
 
-1.- Combina módulos separados en uno solo.
-2.- Se enlazan los símbolos contenidos en distintos módulos.
-3.- Incluye rutinas y definiciones de las bibliotecas.
+	1. Combina módulos separados en uno solo.
+	2. Se enlazan los símbolos contenidos en distintos módulos.
+	3. Incluye rutinas y definiciones de las bibliotecas.
 
 El cargador es el programa que lee un archivo y lo pone en la memoria para su posterior ejecución, le asigna un espacio en la memoria.
 
@@ -396,7 +396,6 @@ Utiliza un sistema operativo especial VMS (Virtual Memory System) que es el enca
 
 ALPHA: Sustituirá a la VAX ya que es capaz de correr múltiples sistemas operativos: OPEN VMS, Windows NT y OSF/1 (Unix estándar).
 
-
 ### Características del VMS
 
 * Sistema operativo multiusuario, el número de usuarios está limitado por la licencia y la memoria.
@@ -448,53 +447,68 @@ Normalmente sys$login es el directorio que se asigna como directorio "home" de u
 	$ es el nodo en el que nos encontramos.
 
 Para mostrar el contenido de un archivo:
+
 	$Type archivo.lis
 
-Para salir a modo local (Terminal service)
+Para salir a modo local (Terminal service):
+
 	$Logout
 
 Despliega los archivos del directorio:
+
 	$Directory
 	$Dir /size
 	$Dir *.pas
 
 Despliega el nombre del directorio actual:
+
 	$Show default
 
 Cambia al directorio especificado:
+
 	$Set default dispositivo:[directorio.subdirectorio...]
 
 Cambia al directorio "raíz":
 	$Set default sys%login
 
 Cambia al subdirectorio que esté debajo del directorio en uso:
+
 	$Set default [.subdirectorio]
 
 Mueve al directorio superior:
+
 	$Set default [-]
 
 Copia un archivo:
+
 	$Copy origen destino
 
 Borra un archivo:
+
 	$Delete archivo;version
 
 Borra pidiendo confirmación:
+
 	$Delete /query *.*;*
 
 Borra y despliega los nombres de los archivos borrados:
+
 	$Delete *.*;* /log
 
 Borra las versiones antiguas de los archivos:
+
 	$Purge
 
-Borra y despliega los nombres de las versiones antiguas de los archivos
+Borra y despliega los nombres de las versiones antiguas de los archivos:
+
 	$Purge /log
 
 Borra todas excepto las últimas 2 versiones:
+
 	$Purge /keep=2
 
 Para llamar al editor:
+
 	$eve archivo.pas
 
 La ayuda se invoca con "PGF 2", para salir usar Ctrl-Z
@@ -514,17 +528,19 @@ Comandos dentro del Editor:
 	PF1 y luego alguna flecha : Mueve la ventana del editor sobre la pantalla.
 
 Para llamar al compilador:
-	$Pascal archivo.pas
-Se generará un archivo .obj
+
+	$Pascal archivo.pas			// Se generará un archivo .obj
 
 Para encadenar:
-	$Link archivo.obj
-Se generará un archivo .exe
+
+	$Link archivo.obj			// Se generará un archivo .exe
 
 Para correrlo:
+
 	$RUN archivo.exe
 
 Para el debugger:
+
 	$Pascal /nooptimize /debug archivo.pas
 	$Link /debug archivo.obj
 	$Run archivo.exe
@@ -703,25 +719,25 @@ El tipo puede ser subrango, arreglo, registro o conjunto, mientras que el tipo-o
 
 Ejemplos:
 
-**TYPE**
-	diasDeLaSemana = (lunes, martes, miercoles, jueves, viernes, sabado, domingo);
-	rangoDeDias = lunes..domingo;
-	arregloDeDias (supD: Integer) = ARRAY [1..supD] OF diasDeLaSemana;
-	arregloDeHorasEnteras (infE, supE: rangoDeDias) = 
-		ARRAY [infE..supE] OF Integer;
-	matrizDeReales (maxCol, maxRen: Integer) =
-		ARRAY [1..maxRen, 1..maxCol] OF Real;
-	conjuntoDeCaracteres (minCar, maxCar: Char) = SET OF
-		(minCar..maxCar);
+	TYPE
+		diasDeLaSemana = (lunes, martes, miercoles, jueves, viernes, sabado, domingo);
+		rangoDeDias = lunes..domingo;
+		arregloDeDias (supD: Integer) = ARRAY [1..supD] OF diasDeLaSemana;
+		arregloDeHorasEnteras (infE, supE: rangoDeDias) = 
+			ARRAY [infE..supE] OF Integer;
+		matrizDeReales (maxCol, maxRen: Integer) =
+			ARRAY [1..maxRen, 1..maxCol] OF Real;
+		conjuntoDeCaracteres (minCar, maxCar: Char) = SET OF
+			(minCar..maxCar);
 
 Comentarios sobre los ejemplos:
 
-	El tipo "diasDeLaSemana" es un enumerado simple, por lo que no es un esquema.
-	El tipo "rangoDeDias" es un subrango simple, por lo que no es un esquema.
-	"arregloDeDias" es un esquema consistente en un arreglo del tipo "arregloDeDias", con índices que pueden ir de 1 a "supD", donde este último es 				un discriminante formal del tipo "Integer".
-	"arregloDeHorasEnteras" es un esquema consistente en un arreglo del tipo "Integer", con índices que pueden ir de "infE" a "supD", donde estos últimos dos son discriminantes formales del tipo "rangoDeDias".
-	"matrizDeReales" es un esquema consistente en un arreglo bidimensional del tipo "Real", con índices que pueden ir de 1 a "maxRen" para los renglones, y de 1 a "maxCol" para las columnas, donde "maxRen" y "maxCol" son discriminantes formales del tipo "Integer".
-	"conjuntoDeCaracteres" es un esquema consistente en un conjunto con elementos posibles entre el carácter "minCar" y "maxCar", donde estos dos últimos son discriminantes formales del tipo "Char".
+* El tipo "diasDeLaSemana" es un enumerado simple, por lo que no es un esquema.
+* El tipo "rangoDeDias" es un subrango simple, por lo que no es un esquema.
+* "arregloDeDias" es un esquema consistente en un arreglo del tipo "arregloDeDias", con índices que pueden ir de 1 a "supD", donde este último es 				un discriminante formal del tipo "Integer".
+* "arregloDeHorasEnteras" es un esquema consistente en un arreglo del tipo "Integer", con índices que pueden ir de "infE" a "supD", donde estos últimos dos son discriminantes formales del tipo "rangoDeDias".
+* "matrizDeReales" es un esquema consistente en un arreglo bidimensional del tipo "Real", con índices que pueden ir de 1 a "maxRen" para los renglones, y de 1 a "maxCol" para las columnas, donde "maxRen" y "maxCol" son discriminantes formales del tipo "Integer".
+* "conjuntoDeCaracteres" es un esquema consistente en un conjunto con elementos posibles entre el carácter "minCar" y "maxCar", donde estos dos últimos son discriminantes formales del tipo "Char".
 
 Las definiciones anteriores no son tipos válidos hasta que no se especifiquen los discriminantes reales que delimiten los índices de los subrangos. A estos esquemas se les conoce como esquemas indiscriminados, ya que sólo contienen discriminantes formales, y no se les ha determinado su tamaño real. Un esquema indiscriminado sólo puede definirse en una parte de definiciones de tipos, y ser referido por un puntero que apunte al esquema, aunque no esté discriminado, o como parámetro formal de un procedimiento o función.
 
@@ -768,11 +784,11 @@ Los esquemas indiscriminados no tienen mayor utilidad que la de servir de patró
 
 Comentarios sobre los ejemplos:
 
-	"algunosDias" es una variable de un tipo equivalente a un ARRAY [1..12] OF diasDeLaSemana. "supD" se discrimina con un valor de 12.
-	"horasTrabajadas" es una variable de tipo equivalente a un ARRAY [lunes..viernes] OF Integer. "infE" toma un valor de "lunes" y "supE" toma un valor de "viernes".
-	"horasDeEntretenimiento" es una variable de tipo equivalente a un ARRAY [sabado..domingo] OF Integer. "infE" toma un valor de "sabado" y "supE" toma un valor de "domingo".
-	"matriz4x5" es una variable de tipo equivalente a un ARRAY [1..4, 1..5] OF Real. "maxRen" toma un valor de 4, y "maxCol" toma un valor de 5.
-	"matriz5x4" es una variable de tipo equivalente a un ARRAY [1..5, 1..4] OF Real. "maxRen" toma un valor de 5, y "maxCol" toma un valor de 4.
+* "algunosDias" es una variable de un tipo equivalente a un ARRAY [1..12] OF diasDeLaSemana. "supD" se discrimina con un valor de 12.
+* "horasTrabajadas" es una variable de tipo equivalente a un ARRAY [lunes..viernes] OF Integer. "infE" toma un valor de "lunes" y "supE" toma un valor de "viernes".
+* "horasDeEntretenimiento" es una variable de tipo equivalente a un ARRAY [sabado..domingo] OF Integer. "infE" toma un valor de "sabado" y "supE" toma un valor de "domingo".
+* "matriz4x5" es una variable de tipo equivalente a un ARRAY [1..4, 1..5] OF Real. "maxRen" toma un valor de 4, y "maxCol" toma un valor de 5.
+* "matriz5x4" es una variable de tipo equivalente a un ARRAY [1..5, 1..4] OF Real. "maxRen" toma un valor de 5, y "maxCol" toma un valor de 4.
 
 Las declaraciones anteriores determinan el tamaño de las variables en función a discriminantes reales, por lo que se conocen como esquemas discriminados. Estos esquemas pueden aparecer en la parte de definición de tipos o en la de declaración de variables. El discriminante real puede evaluarse en tiempo de compilación (como en los ejemplos anteriores), o durante la corrida, a partir de una expresión que haya sido o pueda ser evaluada en el momento en que se encuentra la declaración.
 
@@ -788,7 +804,7 @@ Un tipo esquema indiscriminado y los tipos discriminados que de él se derivan s
 	arreglo2 = arregloDeEnteros(1,10);
 	arreglo3 = arregloDeEnteros(5,15);
 
-"arreglo1", "arreglo2" y "arreglo3" son esquemas discriminados que forman una familia junto con el esquema indiscriminado "arregloDeEnteros". "arreglo1" y "arreglo3" son iguales, por lo que se pueden hacer asignaciones entre ellos.
+* "arreglo1", "arreglo2" y "arreglo3" son esquemas discriminados que forman una familia junto con el esquema indiscriminado "arregloDeEnteros". "arreglo1" y "arreglo3" son iguales, por lo que se pueden hacer asignaciones entre ellos.
 
 Como se indicó anteriormente, un esquema indiscriminado puede especificarse como tipo de un parámetro formal de un procedimiento o función, por ejemplo:
 
@@ -874,44 +890,44 @@ Para dar un valor estructurado a una constante, se requiere conocer el tipo del 
 Para dar un valor inicial a una constante o variable estructurada, es necesario definir un constructor con todos los valores posibles para el tipo.
 
 
-Unicidad y orden de las definiciones de identificadores
-Enunciados, expresiones y asignaciones, entrada y salida de datos
-Enunciados
-Expresiones
-El enunciado de asignación
-Acceso a la aplicación, mecanismos simples de entrada y salida de datos
-Flujo de control de datos
-Enunciados compuestos
-Enunciados de repetición
-El enunciado FOR
-El enunciado WHILE
-El enunciado REPEAT
-Enunciados condicionales
-El enunciado IF
-El enunciado CASE
-Procedimientos y funciones
-Procedimientos y concepto de abstracción
-Estructura de bloque y alcance de variables
-Parámetros
-Parámetros reales y formales
-Parámetros de valor
-Parámetros variables
-Funciones y efectos colaterales
-Conceptos avanzados de programación estructurada
-Tipos estructurados de datos
-Arreglos
+### Unicidad y orden de las definiciones de identificadores
+### Enunciados, expresiones y asignaciones, entrada y salida de datos
+### Enunciados
+### Expresiones
+### El enunciado de asignación
+### Acceso a la aplicación, mecanismos simples de entrada y salida de datos
+### Flujo de control de datos
+### Enunciados compuestos
+#### Enunciados de repetición
+#### El enunciado FOR
+#### El enunciado WHILE
+#### El enunciado REPEAT
+#### Enunciados condicionales
+#### El enunciado IF
+#### El enunciado CASE
+### Procedimientos y funciones
+#### Procedimientos y concepto de abstracción
+### Estructura de bloque y alcance de variables
+### Parámetros
+#### Parámetros reales y formales
+#### Parámetros de valor
+#### Parámetros variables
+### Funciones y efectos colaterales
+### Conceptos avanzados de programación estructurada
+### Tipos estructurados de datos
+### Arreglos
 #### Concepto de arreglo
 #### Operaciones con arreglos
 #### Constructores de arreglos
 
 El constructor de arreglos se define como sigue:
 
-	constructor-de-arreglo=[tipo] "["(lista-de-valores ["OTHERWISE" valor]) | ("OTHERWISE" valor) "]".
-	lista-de-valores=valor-de-componentes{";" valor-de-componentes}.
-	valor-de-componentes=lista-de-componentes ";" valor.
-	lista-de-componentes=componente {";" componente}.
-	componente=indice | (indice ".." indice).
-	valor=expresion-constante | constructor.
+	constructor-de-arreglo = [tipo] "["(lista-de-valores ["OTHERWISE" valor]) | ("OTHERWISE" valor) "]".
+	lista-de-valores = valor-de-componentes{";" valor-de-componentes}.
+	valor-de-componentes = lista-de-componentes ";" valor.
+	lista-de-componentes = componente {";" componente}.
+	componente = indice | (indice ".." indice).
+	valor = expresion-constante | constructor.
 
 El "tipo" del constructor sólo es necesario en definiciones de constantes (para asignarle un tipo a la constante), y al asignarle a una variable estructurada un constructor dentro de la parte de enunciados. En el caso de dar valor inicial en la declaración de una variable con VALUE, no se debe poner el tipo, dado que ya se proporciona en la misma declaración al designar el tipo de la variable, antes de la palabra VALUE. Cuando se aniden suscriptores (sean de arreglos o de registros), sólo debe ponerse el tipo antes del corchete más externo, pero nunca antes de los descriptores anidados.
 
@@ -952,13 +968,13 @@ Ejemplos:
 		matrizB:= matriz[1, 3, 5: [1..2:10; 3: 0; 4..5: -10];
 				 OTHERWISE [OTHERWISE 0]];
 
-Arreglos empacados
-Arreglos empacados de caracteres
-Esquemas de arreglos
-Definición de esquemas de arreglos
-Esquemas como parámetros de procedimientos y funciones
-Esquemas discriminados al tiempo de ejecución del programa
-#### Cadenas
+#### Arreglos empacados
+#### Arreglos empacados de caracteres
+### Esquemas de arreglos
+#### Definición de esquemas de arreglos
+#### Esquemas como parámetros de procedimientos y funciones
+#### Esquemas discriminados al tiempo de ejecución del programa
+### Cadenas
 ##### Definición y propiedades de las cadenas
 
 Una categoría especial de esquemas es "String", la cual está definida como una estructura semejante a la siguiente:
@@ -1033,14 +1049,14 @@ Asimismo, si las cadenas contienen signos de acentuación, la comparación se ha
 Otras funciones definidas en el estándar extendido son:
 
 	Index(cadena,texto)	Index('buen día','día')		6
-Entrega un entero con el índice donde se encuentra un texto en una cadena.
+	// Entrega un entero con el índice donde se encuentra un texto en una cadena.
 
 	Length(cadena)		Length('buen día')		8
-Entrega un entero con el número de caracteres en la cadena.
+	// Entrega un entero con el número de caracteres en la cadena.
 
 	Substr(cadena, inicio, numCaracteres)
 				Substr('buen día', 6, 3)	'día'
-Entrega una subcadena a partir de la cadena, desde el carácter de inicio y con una longitud de numCaracteres.
+	// Entrega una subcadena a partir de la cadena, desde el carácter de inicio y con una longitud de numCaracteres.
 
 ### Registros
 #### Concepto de registro
@@ -1050,8 +1066,8 @@ Entrega una subcadena a partir de la cadena, desde el carácter de inicio y con 
 El constructor de registros se define como sigue:
 
 	constructor-de-registro = [tipo] "[" (constructor-fijo
-		{";" constructor-fijo} [";" constructor-variante])
-		| constructor-variante [";" "OTHERWISE Zero"] "]".
+			{";" constructor-fijo} [";" constructor-variante])
+			| constructor-variante [";" "OTHERWISE Zero"] "]".
 	constructor-fijo = valor-de-seccion {";" valor-de-seccion}.
 	valor-de-seccion = lista-de-identificadores ";" valor.
 	lista-de-identificadores = identificador {";" identificador}.
@@ -1105,8 +1121,8 @@ Los valores pueden darse en cualquier orden, pero deben inicializarse todos. Par
 						{no cursado aún}
 				CASE primerIngreso: False OF [promedioCarrera: 8.2]];
 
-Registros empacados
-Manipulación del tiempo
+#### Registros empacados
+#### Manipulación del tiempo
 
 Pascal extendido incluye una estructura estándar para la manipulación del tiempo, la cual se define como sigue:
 
@@ -1213,7 +1229,7 @@ El nuevo estándar también define la función "Card", la cual da cardinalidad (
 ##### Concepto de archivo indexado
 ##### Manipulación de archivos
 
-## Programas
+### Programas
 
 [Álgebra Matricial](https://www.oocities.org/v.iniestra/apuntes/tall_prog/alg_mat.txt)
 [Animales](https://www.oocities.org/v.iniestra/apuntes/tall_prog/animales.txt)
@@ -1228,7 +1244,7 @@ El nuevo estándar también define la función "Card", la cual da cardinalidad (
 [Triángulo](https://www.oocities.org/v.iniestra/apuntes/tall_prog/triangul.txt)
 [Factorial](https://www.oocities.org/v.iniestra/apuntes/tall_prog/factoria.txt)
 
-## Apuntes con programas en Pascal
+### Apuntes con programas en Pascal
 
 [Apuntes de Preparatoria](https://www.oocities.org/v.iniestra/apuntes/prepa)
 [Análisis Numérico](https://www.oocities.org/v.iniestra/apuntes/ana_num)
@@ -1236,3 +1252,5 @@ El nuevo estándar también define la función "Card", la cual da cardinalidad (
 [Diseño Lógico](https://www.oocities.org/v.iniestra/apuntes/dis_log)
 [Introducción a la Ingeniería](https://www.oocities.org/v.iniestra/apuntes/int_ing)
 [Programación orientada a objetos](https://www.oocities.org/v.iniestra/delphi)
+
+[Curso de Pascal](https://www.nachocabanes.com/pascal/cupas5/cupas09b.php)
