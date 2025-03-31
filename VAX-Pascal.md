@@ -1231,26 +1231,28 @@ El nuevo estándar también define la función "Card", la cual da cardinalidad (
 
 ### Programas
 
-[Álgebra Matricial](https://www.oocities.org/v.iniestra/apuntes/tall_prog/alg_mat.txt)
-[Animales](https://www.oocities.org/v.iniestra/apuntes/tall_prog/animales.txt)
-[Animales 2](https://www.oocities.org/v.iniestra/apuntes/tall_prog/animale2.txt)
-[Lee Dia](https://www.oocities.org/v.iniestra/apuntes/tall_prog/lee_dia.txt)
-[Meses](https://www.oocities.org/v.iniestra/apuntes/tall_prog/meses.txt)
-[Mínimos Cuadrados](https://www.oocities.org/v.iniestra/apuntes/tall_prog/mini_cua.txt)
-[Pirámide](https://www.oocities.org/v.iniestra/apuntes/tall_prog/piramide.txt)
-[Raíces](https://www.oocities.org/v.iniestra/apuntes/tall_prog/raices.txt)
-[Suma de Matrices](https://www.oocities.org/v.iniestra/apuntes/tall_prog/sum_mat.txt)
-[Trapecio](https://www.oocities.org/v.iniestra/apuntes/tall_prog/trapecio.txt)
-[Triángulo](https://www.oocities.org/v.iniestra/apuntes/tall_prog/triangul.txt)
-[Factorial](https://www.oocities.org/v.iniestra/apuntes/tall_prog/factoria.txt)
+* [Álgebra Matricial](https://www.oocities.org/v.iniestra/apuntes/tall_prog/alg_mat.txt)
+* [Animales](https://www.oocities.org/v.iniestra/apuntes/tall_prog/animales.txt)
+* [Animales 2](https://www.oocities.org/v.iniestra/apuntes/tall_prog/animale2.txt)
+* [Lee Dia](https://www.oocities.org/v.iniestra/apuntes/tall_prog/lee_dia.txt)
+* [Meses](https://www.oocities.org/v.iniestra/apuntes/tall_prog/meses.txt)
+* [Mínimos Cuadrados](https://www.oocities.org/v.iniestra/apuntes/tall_prog/mini_cua.txt)
+* [Pirámide](https://www.oocities.org/v.iniestra/apuntes/tall_prog/piramide.txt)
+* [Raíces](https://www.oocities.org/v.iniestra/apuntes/tall_prog/raices.txt)
+* [Suma de Matrices](https://www.oocities.org/v.iniestra/apuntes/tall_prog/sum_mat.txt)
+* [Trapecio](https://www.oocities.org/v.iniestra/apuntes/tall_prog/trapecio.txt)
+* [Triángulo](https://www.oocities.org/v.iniestra/apuntes/tall_prog/triangul.txt)
+* [Factorial](https://www.oocities.org/v.iniestra/apuntes/tall_prog/factoria.txt)
 
 ### Apuntes con programas en Pascal
 
-[Apuntes de Preparatoria](https://www.oocities.org/v.iniestra/apuntes/prepa)
-[Análisis Numérico](https://www.oocities.org/v.iniestra/apuntes/ana_num)
-[Computadoras y Programci¢n](https://www.oocities.org/v.iniestra/apuntes/fesc)
-[Diseño Lógico](https://www.oocities.org/v.iniestra/apuntes/dis_log)
-[Introducción a la Ingeniería](https://www.oocities.org/v.iniestra/apuntes/int_ing)
-[Programación orientada a objetos](https://www.oocities.org/v.iniestra/delphi)
+* [Apuntes de Preparatoria](https://www.oocities.org/v.iniestra/apuntes/prepa)
+* [Análisis Numérico](https://www.oocities.org/v.iniestra/apuntes/ana_num)
+* [Computadoras y Programci¢n](https://www.oocities.org/v.iniestra/apuntes/fesc)
+* [Diseño Lógico](https://www.oocities.org/v.iniestra/apuntes/dis_log)
+* [Introducción a la Ingeniería](https://www.oocities.org/v.iniestra/apuntes/int_ing)
+* [Programación orientada a objetos](https://www.oocities.org/v.iniestra/delphi)
 
-[Curso de Pascal](https://www.nachocabanes.com/pascal/cupas5/cupas09b.php)
+- [Curso de Pascal](https://www.nachocabanes.com/pascal/cupas5/cupas09b.php)
+
+* [VAX Pascal v1.0 User Guide (Nov79)](http://www.bitsavers.org/pdf/dec/vax/lang/pascal/AA-H485A-TE_VAX-11_PASCAL_V1.0_Users_Guide_Nov79.pdf)
