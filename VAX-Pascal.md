@@ -1,6 +1,6 @@
 # **Introducción a la computación**
 
-**Source** https://www.oocities.org/v.iniestra/apuntes/tall_prog/
+**Source** (geocities) https://www.oocities.org/v.iniestra/apuntes/tall_prog/
 
 ## Organización básica de una computadora
 
