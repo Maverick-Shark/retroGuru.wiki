@@ -216,8 +216,8 @@
 * [Switch Paddle](https://www.thingiverse.com/thing:2829191)
 * [LED receptacle](https://www.thingiverse.com/thing:3219388)
 
-- [PiPD-8 Troubleshooting](https://obsolescence.wixsite.com/obsolescence/pidp-8-troubleshooting)
-- [PiPD-8 LED panel](https://groups.google.com/g/pidp-8/c/XceExhq7a6E/m/yC54BUiwAgAJ)
+- [PiDP-8 Troubleshooting](https://obsolescence.wixsite.com/obsolescence/pidp-8-troubleshooting)
+- [PiDP-8 LED panel](https://groups.google.com/g/pidp-8/c/XceExhq7a6E/m/yC54BUiwAgAJ)
 
 ## HP48
 * [HP48](https://github.com/Maverick-Shark/retro/wiki/HP48)
