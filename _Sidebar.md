@@ -57,6 +57,8 @@
 * [DeMistified](https://github.com/DeMistified)
 * [DeMiSTify Tatung-Einstein (by Rampa069)](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Tatung-Einstein)
 
+- [Fast DeMiSTify Guide (by Somhic)](https://github.com/Maverick-Shark/retroGuru/wiki/Fast%E2%80%90DeMiSTify%E2%80%90Guide)
+
 ## DeMiSTify ports
 * [Core ports](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-ports)
 * [DeMiSTify Links](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Links)
