@@ -16,6 +16,7 @@
 - [MSX](https://github.com/Maverick-Shark/retro/wiki/MSX)
 - [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
 
+* [Adam-Coleco](https://github.com/Maverick-Shark/retroGuru/wiki/ADAM)
 * [Aquarius](https://github.com/Maverick-Shark/retro/wiki/Aquarius)
 * [Atari 800XL](https://github.com/Maverick-Shark/retro/wiki/Atari-800XL)
 * [Atari ST](https://github.com/Maverick-Shark/retro/wiki/Atari-ST)
