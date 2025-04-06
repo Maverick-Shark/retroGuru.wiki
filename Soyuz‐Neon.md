@@ -78,5 +78,5 @@ video_mode=9
 
 ## UKNC
 
-https://github.com/lordamot/tang-uknc/tree/main
+* [UKNC core for TANG FPGA](https://github.com/lordamot/tang-uknc/tree/main)
 
