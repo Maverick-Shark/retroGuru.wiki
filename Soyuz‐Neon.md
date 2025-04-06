@@ -72,7 +72,7 @@ video_mode=9
 
 * [PK11-16 (by troosh)](https://github.com/troosh/pk11-16)
 
-- [Soyuz Neoun FPGA (zzx-pk.ru forum)](https://zx-pk.ru/threads/35482-soyuz-neon-pk-11-16-na-fgpa.html)
+- [Soyuz Neoun FPGA (zx-pk.ru forum)](https://zx-pk.ru/threads/35482-soyuz-neon-pk-11-16-na-fgpa.html)
 
 * [Some Soviet PDP-11s port games](https://wiki.mamedev.org/index.php/Driver:Soviet_PDP-11s)
 
