@@ -15,8 +15,7 @@
 - [RC2014 & MSX](https://github.com/Maverick-Shark/retro/wiki/RC2014-&-MSX)
 - [MSX](https://github.com/Maverick-Shark/retro/wiki/MSX)
 
-- [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
-
+* [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
 * [Adam-Coleco](https://github.com/Maverick-Shark/retroGuru/wiki/ADAM)
 * [Amstrad CPC](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90CPC)
 * [Amstrad PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
