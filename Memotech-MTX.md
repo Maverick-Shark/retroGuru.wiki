@@ -29,13 +29,21 @@ Si no se concatenan, se tendrá unicamente un disco, por lo tanto será el disco
 
      Con 4 particiones de 8 MB en CP/M vamos que chutamos. Para todo ello utiliza el comando RECONFIG
 
+### CP-M
 
-### Comandos
+* Boot desde el disco del CP-M (.VHD)
+* Una vez cargado el .vhd, seleccionar **Video Out: 80Col** seguido de un **Reset** desde el menu OSD
+
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/ffb24cbe-de22-4107-89ea-984258c7a823" width="550" title="CP-M">
+</p>
+
+### Comandos CP-M
 
 ```sh
 A> RECONFIG B:18
 A> MTX
-// y reset desde el OSD, el drive A: qeudará mapeada la partición B:)
+// y reset desde el OSD, el drive A: quedará mapeada la partición B:)
 A> RECONFIG
 // Mostrará con configuración actual del Drive A:
 A> DIR
@@ -44,7 +52,49 @@ A> PACMAN
 ```
 
 ```sh
+A>b:
+B>dir
+B>pacman
+```
+
+#### Memotech
+
+```sh
 A> RECONFIG C:19
-A>  MTX
-// Reset en el OSD para que haga el boot
+A> MTX
+// Reset en el OSD para que haga el boot del Memotech (salimos del modo CP/M)
+```
+
+* En modo Memotech, bajar la velocidad de la CPU (Cpu Mzh: en el menu OSD) a **4.1666** 
+* Seleccionar **Video Out: VDP** en el menu OSD
+
+- Para volver al modo CP/M, seleccionar **Video Out: 80Col** seguido de un **Reset** desde el menu OSD
+
+```sh
+B>mtxl
+```
+
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/b7735de1-6dca-4cbb-aa01-611f60a83015" width="550" title="MTX">
+</p>
+
+```sh
+ROM5
+USER DIR
+```
+
+#### Carga de un fichero .MTX desde CP/M:
+* Desde el modo CP/M
+```sh
+A>B:
+B>DIR *.MTX
+B>RETAPE MM.MTX 0
+// Cargamos el Manic Miner
+B>MTXL
+// Saltamos al Memotech
+```
+* Seleccionar seleccionar **Video Out: VDP** desde el menu OSD
+* Entrará al Memotech y lanzamos el Manic Miner:
+```sh
+LOAD "MM"
 ```
