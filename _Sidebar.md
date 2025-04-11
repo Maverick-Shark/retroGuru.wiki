@@ -33,7 +33,7 @@
 * [Vic20](https://github.com/Maverick-Shark/retro/wiki/Vic20)
 * [CoCo](https://github.com/Maverick-Shark/retro/wiki/CoCo)
 * [Coleco-Ti994a](https://github.com/Maverick-Shark/retro/wiki/Coleco%E2%80%90Ti994a)
-* [EACA Colour Genie](https://github.com/Maverick-Shark/retroGuru/wiki/ColourGenie)
+* [EACA EG2000 Colour Genie](https://github.com/Maverick-Shark/retroGuru/wiki/ColourGenie)
 * [EG2000 Colour Genie](https://github.com/Maverick-Shark/retro/wiki/EG2000-Colour-Genie)
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
 * [Fujitsu FM7](https://github.com/Maverick-Shark/retro/wiki/Fujitsu-FM7)
