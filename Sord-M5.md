@@ -10,13 +10,13 @@
 * Put tape command on Basic-I
 
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/98e94502-5805-451e-831c-aa9da7afc31b" width="550" title="Tapuino tape">
+  <img src="https://github.com/user-attachments/assets/98e94502-5805-451e-831c-aa9da7afc31b" width=450" title="Tapuino tape">
 </p>
 
 * Or Put chain on Basic-I
 
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/6c1f6590-394a-4030-9b6a-6419066e53f0" width="550" title="Tapuino chain">
+  <img src="https://github.com/user-attachments/assets/6c1f6590-394a-4030-9b6a-6419066e53f0" width="500" title="Tapuino chain">
 </p>
 
 ```sh
