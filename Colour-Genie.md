@@ -59,3 +59,9 @@ READY
 <p align="left">
   <img src="https://github.com/user-attachments/assets/e85e31d0-cdfe-42a1-bd6d-b040be0403f6" width=450" title="Andromeda">
 </p>
+
+* When load process has finished, do:
+```sh
+*? /
+```
+* Game will run!!!
