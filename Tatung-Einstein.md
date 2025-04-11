@@ -14,6 +14,8 @@ To run Manic Miner game:
   <img src="https://github.com/user-attachments/assets/d249eeba-3568-4a85-8f7f-b3d0107728c8" width="450" title="XtalDOS">
 </p>
 
+Games like Manuc Miner, Elite (elite-s1), Jet Set Willy,...
+
 For **XBS** basic files (.XBS files), you will need to load the XBasic first (insert the disk and type XBAS),
 then load your XBS file with LOAD "filename" and type RUN.
 
