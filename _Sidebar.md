@@ -47,7 +47,7 @@
 * [ZX81](https://github.com/Maverick-Shark/retro/wiki/ZX81)
 * [ZXNext](https://github.com/Maverick-Shark/retro/wiki/ZXNext)
 * [ZXSpectrum](https://github.com/Maverick-Shark/retroGuru/wiki/ZXSpectrum)
-
+* [EACA ColourGenie](https://github.com/Maverick-Shark/retroGuru/wiki/ColourGenie)
 - [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
 - [FMTOWNS](https://github.com/Maverick-Shark/retro/wiki/FMTOWNS)
 - [x68000](https://github.com/Maverick-Shark/retro/wiki/x68000)
