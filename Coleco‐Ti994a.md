@@ -15,7 +15,7 @@
 * Road Fighter (Taiwan) (English Logo) (by Konami)
 * Zaxxon (Japan)
 
-- **NOTA:** Mismos juegos que SVI, MTX-512, MSX1 and ColecoVision (SEGA SG-1000)
+- **NOTA:** Mismos juegos que SVI, MTX512, MSX1 and ColecoVision (SEGA SG-1000)
 
 ### Cores
 
