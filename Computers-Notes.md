@@ -19,4 +19,4 @@
 
 ### Apple II core
 
-* Mouse code added to: [Apple-II-Verilog for MiSTer (by AlanSWX)](https://github.com/alanswx/Apple-II-Verilog_MiSTer)
+* Mouse code : [Apple-II-Verilog for MiSTer (by AlanSWX)](https://github.com/alanswx/Apple-II-Verilog_MiSTer)
