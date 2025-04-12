@@ -1,6 +1,7 @@
 ## Wiki-Retro-Pedia
 
 ## General
+* [Notes](https://github.com/Maverick-Shark/retroGuru/wiki/Computers-Notes)
 
 ## Computers
 - [PDP-11](https://github.com/Maverick-Shark/retro/wiki/PDP%E2%80%9011)
