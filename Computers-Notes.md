@@ -1,0 +1,22 @@
+
+
+## Notes
+
+### TZX Tape controller
+
+* Kyp added to EACA EG-2000 Colour Genie TZX tape controller created by by György Szombathelyi:
+```sh
+---------------------------------------------------------------------------------
+-- TZX player
+-- by György Szombathelyi
+-- basic idea for the structure based on c1530 tap player by darfpga
+--
+---------------------------------------------------------------------------------
+```
+
+* [Amstrad MiST (by Sorgelig)](https://github.com/sorgelig/Amstrad_MiST/blob/master/tzxplayer.vhd] has the same TZX.
+* Turri21 added it to his Sord M5 core (for Poseidon FPGA).
+
+### Apple II core
+
+* Mouse code added to: [Apple-II-Verilog for MiSTer (by AlanSWX)](https://github.com/alanswx/Apple-II-Verilog_MiSTer)
