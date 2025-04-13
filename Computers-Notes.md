@@ -36,3 +36,18 @@
 
 - [Game and Watch - Retro-Go](https://github.com/sylverb/game-and-watch-retro-go)
 - [Retro-GO](https://github.com/ducalex/retro-go)
+
+
+### How to create a RAM Drive in MS-DOS
+
+Since version 3.2, Microsoft included the file RAMDRIVE.SYS in MS-DOS (released in 1986).
+
+Did you ever wonder why Microsoft invested effort and resources into providing a tool for creating RAM drives during a time when memory was a pricey commodity? Back in the mid-80s, your typical personal computer boasted a mere 1 or 2 MBs of system memory. Perhaps Microsoft felt compelled to compete with IBM’s PC DOS (version 3.0, released in 1984), which included RAM drive capabilities via VDISK.SYS. While it’s uncertain if this was the sole motive behind Microsoft’s addition of this feature to MS-DOS, it’s certainly something worth exploring. After all, it gives us an intriguing avenue for experimentation.
+
+Setting up a RAM drive in MS-DOS is fairly easy. We just need to add a reference to our CONFIG.SYS file like so:
+
+      DEVICE=C:\DOS\HIMEM.SYS /TESTMEM:OFF
+      DEVICE=C:\DOS\RAMDRIVE.SYS 25600 512 1024 /E
+
+![image](https://github.com/user-attachments/assets/405c570c-c7a6-44a1-ad9f-3863bdac9c86)
+
