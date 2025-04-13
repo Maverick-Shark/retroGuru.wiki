@@ -1,6 +1,10 @@
 
-
 ## Notes
+
+### ESPectrum
+
+* [ESPeccy, fork de ESPectrum - ESP32](https://retrowiki.es/viewtopic.php?t=200040822)
+
 
 ### TZX Tape controller
 
@@ -16,6 +20,7 @@
 
 * [Amstrad MiST (by Sorgelig)](https://github.com/sorgelig/Amstrad_MiST/blob/master/tzxplayer.vhd] has the same TZX.
 * Turri21 added it to his Sord M5 core (for Poseidon FPGA).
+
 
 ### Apple II core
 
