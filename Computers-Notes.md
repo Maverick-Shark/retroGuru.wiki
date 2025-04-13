@@ -28,8 +28,8 @@
 
 * Softcard:
 
-https://www.ele.uva.es/~jesus/a2.pdf
+      https://www.ele.uva.es/~jesus/a2.pdf
 
-https://www.applefritter.com/content/revisting-alex-freed-z80-card
-http://apple2.guidero.us/doku.php/mg_notes/cpm/cpm_combos
 
+      https://www.applefritter.com/content/revisting-alex-freed-z80-card
+      http://apple2.guidero.us/doku.php/mg_notes/cpm/cpm_combos
