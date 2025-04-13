@@ -1,13 +1,6 @@
 
 ## Notes
 
-### ESPectrum
-
-* [ESPeccy, fork de ESPectrum - ESP32](https://retrowiki.es/viewtopic.php?t=200040822)
-
-- [Game and Watch - Retro-Go](https://github.com/sylverb/game-and-watch-retro-go)
-- [Retro-GO](https://github.com/ducalex/retro-go)
-
 ### TZX Tape controller
 
 * Kyp added to EACA EG-2000 Colour Genie TZX tape controller created by by György Szombathelyi:
@@ -35,3 +28,11 @@
 
       https://www.applefritter.com/content/revisting-alex-freed-z80-card
       http://apple2.guidero.us/doku.php/mg_notes/cpm/cpm_combos
+
+
+### ESPectrum
+
+* [ESPeccy, fork de ESPectrum - ESP32](https://retrowiki.es/viewtopic.php?t=200040822)
+
+- [Game and Watch - Retro-Go](https://github.com/sylverb/game-and-watch-retro-go)
+- [Retro-GO](https://github.com/ducalex/retro-go)
