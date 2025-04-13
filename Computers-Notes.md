@@ -5,6 +5,8 @@
 
 * [ESPeccy, fork de ESPectrum - ESP32](https://retrowiki.es/viewtopic.php?t=200040822)
 
+- [Game and Watch - Retro-Go](https://github.com/sylverb/game-and-watch-retro-go)
+- [Retro-GO](https://github.com/ducalex/retro-go)
 
 ### TZX Tape controller
 
