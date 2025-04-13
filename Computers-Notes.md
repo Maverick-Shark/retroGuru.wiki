@@ -19,7 +19,7 @@
 
 ### Apple II core
 
-* Mouse code : [Apple-II-Verilog for MiSTer (by AlanSWX)](https://github.com/alanswx/Apple-II-Verilog_MiSTer)
+* Mouse code : [Apple-II-Verilog for MiSTer](https://github.com/alanswx/Apple-II-Verilog_MiSTer) & [Apple-II (MiSTer)](https://github.com/alanswx/Apple-II_MiSTer) by AlanSWX based on Gyurco code.
 
 * Softcard:
 
