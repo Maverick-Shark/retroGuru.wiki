@@ -49,5 +49,6 @@ Setting up a RAM drive in MS-DOS is fairly easy. We just need to add a reference
       DEVICE=C:\DOS\HIMEM.SYS /TESTMEM:OFF
       DEVICE=C:\DOS\RAMDRIVE.SYS 25600 512 1024 /E
 
-![image](https://github.com/user-attachments/assets/405c570c-c7a6-44a1-ad9f-3863bdac9c86)
+The commands above will create a 25 MB RAM drive configured with a sector size of 512 KB and a maximum of 1024 root entries. By specifying the /E parameter, the space required for the RAM drive is allocated in extended memory. However, to utilize extended memory, it is essential to place HIMEM.SYS before RAMDRIVE.SYS.
+
 
