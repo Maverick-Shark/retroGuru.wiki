@@ -161,6 +161,9 @@
 * [MiSTery](https://github.com/delgrom/MiSTery)
 * [QL](https://github.com/rampa069/QL_MiSTer/tree/demistify)
 
+## Tang Nano 20k
+* [Mistery Nano](https://github.com/Maverick-Shark/retroGuru/wiki/TangNano20K-MisteryNano)
+
 ## Analogue Pocket
 
 * [Pocket Updater](https://github.com/RetroDriven/Pocket_Updater)
