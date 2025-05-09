@@ -171,6 +171,7 @@
 * [Pocket Sync](https://github.com/neil-morrison44/pocket-sync)
 
 - [Cores Inventory](https://openfpga-cores-inventory.github.io/analogue-pocket/)
+- [All Cores (List)](https://www.timeextension.com/guides/all-analogue-pocket-openfpga-cores-and-where-to-download-them)
 - [Cores](https://github.com/spiritualized1997)
 - [Other cores](https://github.com/nullobject/openfpga-tecmo/releases/)
 
