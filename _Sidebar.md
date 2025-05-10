@@ -181,6 +181,7 @@
 * [Pocket Cores – Strt-Slct](https://strt-slct.com/openfpga/)
 
 - [GamePacks](https://archive.org/download/htgdb-gamepacks)
+- [Atari Lynx (archive.org)](https://archive.org/download/atari-lynx-champion-collection)
 
 ## Amiga
 * [Comandos CLI](https://github.com/Maverick-Shark/retro/wiki/Comandos)
