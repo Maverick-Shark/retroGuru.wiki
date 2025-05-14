@@ -88,6 +88,13 @@ $ set def sys$login
 ### Imagen games_rl.dsk
 * Es un disco RL
 
+
+### Some old russian games for PDP11
+**Game disk image #1 for RT11 system**
+* Run the games under SJ/BL kernel, because they're writing directly to console port (017756x).
+* For playing most of them you'll have to use a VT52-compatible terminal or switch your VT100+ to VT52 mode I have no sources, so can't make an english translation, if you interested, we can try to patch them.
+* [game.dsk.gz (420kb)](https://qbus.narod.ru/game.dsk.gz)
+
 ### Crear un disco de arranque
 **How to Make a Bootable Volume**
 * The preceding command file shows you one way of making a bootable VM device.
@@ -185,3 +192,4 @@ boot rl0
 ```
 
 * [Link](https://groups.google.com/g/pidp-11/c/h-Wigv9ljnE?pli=1)
+
