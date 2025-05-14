@@ -1,5 +1,8 @@
 ## PiDP-11
 
+* [PDP2011](https://pdp2011.sytse.net/)
+* [PDP11 for CYC1000 mod by dougbert-b](https://github.com/dougbert-b/PDP11_stuff/tree/main)
+
 ### PiDP-11 Group
 https://groups.google.com/g/pidp-11/
 
