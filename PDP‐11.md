@@ -3,6 +3,8 @@
 * https://github.com/birdybro/PDP2011_MiSTer
 * https://github.com/birdybro/w11
 
+- [PDP2011 by DavidJRichards for OmdazZ FPGA](https://github.com/DavidJRichards/pdp2011)
+
 #### Core (by Rampa)
 * https://github.com/MiSTer-Enhanced/PDP2011_MiSTer
 
