@@ -164,6 +164,10 @@
 ## Tang Nano 20k
 * [Mistery Nano](https://github.com/Maverick-Shark/retroGuru/wiki/Tang-Nano-20K-MisteryNano)
 
+## DE0-Nano
+* [De0-Nano w/ PSP Screen (by eStuffz)]https://sites.google.com/site/fpgaandco/de0-nano-psp-screen)
+* [De0-Nano w/ PSP Screen](https://telegra.ph/DE0-Nano-PSP-Screen-05-18)
+
 ## Analogue Pocket
 
 * [Pocket Updater](https://github.com/RetroDriven/Pocket_Updater)
