@@ -8,7 +8,7 @@ Installing VMS V1.0 on SIMH
 Preparations
 --------------
 
-### simh vax780 simulator
+### Simh vax780 simulator
 
 You have to use the SIMH vax780 simulator because the VAX-11/780 was the only VAX existing when VMS was introduced.
 
