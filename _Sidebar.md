@@ -215,7 +215,8 @@
 - [Tetris (DOS)](https://github.com/Maverick-Shark/retroGuru/wiki/Tetris)
 
 ## VAX/VMS
-* [VAX-VMS-Simh](https://github.com/Maverick-Shark/retroGuru/wiki/VAX%E2%80%90VMS-Simh)
+* [VAX-VMS Simh](https://github.com/Maverick-Shark/retroGuru/wiki/VAX%E2%80%90VMS-Simh)
+* [VAX-VMS v4.4 Installation](https://github.com/Maverick-Shark/retroGuru/wiki/Install-VMS)
 * [VAX Pascal](https://github.com/Maverick-Shark/retroGuru/wiki/VAX-Pascal)
 
 ## PiPD-11 - PDP-11/70
