@@ -1,4 +1,14 @@
-https://www.9track.net/simh/vax782/
+# VAX-VMS v4.4 Installation process 
+Link: https://www.9track.net/simh/vax782/
+
+## Introduction
+The VAX-11/782 is a dual processor version of the VAX-11/780 and was introduced in 1982. Rather than a single machine containing 2 CPUs, the VAX-11/782 is actually two VAX-11/780 systems connected via an MA780 multi-port shared memory. The system operates in an asymmetric multiprocessor (ASMP) configuration where the primary CPU handles the process scheduling and I/O and the secondary is only used for additional computationally-intensive work. This is the configuration as supported by VAX/VMS for multi-processing however the MA780 multi-port shared memory can also be used for other user-defined purposes.
+
+The diagram below shows a typical VAX-11/782 configuration
+
+![image](https://github.com/user-attachments/assets/59fc0096-46a4-417c-8f83-5452711807c1)
+
+This diagram clearly demonstrates the asymmetric nature of the system whereby all I/O devices must be connected to the primary processor. The attached processor has to route all I/O requests through the primary which means that only certain types of workloads will benefit from this multi-processor configuration.
 
 ## Simulator
 There are various documents that describe the VAX-11/782 and the MA780 multi-port shared memory but unfortunately not all of them are available online.
