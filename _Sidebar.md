@@ -16,7 +16,6 @@
 - [RC2014 & MSX](https://github.com/Maverick-Shark/retro/wiki/RC2014-&-MSX)
 - [MSX](https://github.com/Maverick-Shark/retro/wiki/MSX)
 
-* [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
 * [Adam-Coleco](https://github.com/Maverick-Shark/retroGuru/wiki/ADAM)
 * [Amstrad CPC](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90CPC)
 * [Amstrad PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
@@ -49,9 +48,13 @@
 * [ZX81](https://github.com/Maverick-Shark/retro/wiki/ZX81)
 * [ZXNext](https://github.com/Maverick-Shark/retro/wiki/ZXNext)
 * [ZXSpectrum](https://github.com/Maverick-Shark/retroGuru/wiki/ZXSpectrum)
-- [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
-- [FMTOWNS](https://github.com/Maverick-Shark/retro/wiki/FMTOWNS)
-- [x68000](https://github.com/Maverick-Shark/retro/wiki/x68000)
+
+- [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
+- [IBM PS1](https://github.com/Maverick-Shark/retroGuru/wiki/IBM-PS1)
+
+* [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
+* [FMTOWNS](https://github.com/Maverick-Shark/retro/wiki/FMTOWNS)
+* [x68000](https://github.com/Maverick-Shark/retro/wiki/x68000)
 
 ## DeMiSTify
 * [HowTo - A New DeMiSTify Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-%E2%80%90-A-New-DeMiSTify-Guide)
