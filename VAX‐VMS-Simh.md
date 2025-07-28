@@ -43,6 +43,12 @@ SYSGEN> CONNECT CONSOLE
 SYSGEN> EXIT
 ```
 
+```sh
+{SYSTEM password}  MANGLER
+{SYSTEST password} TESTICLE
+{FIELD password}   CIRCUS
+```
+
 Installing VMS V1.0 on SIMH
 ---------------------------
 
