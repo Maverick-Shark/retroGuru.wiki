@@ -1,3 +1,48 @@
+Running VMS v4.4 on simh (vax780)
+----------------
+
+* [Running VMS 4.x in an emulator](https://forum.vcfed.org/index.php?threads/running-vms-4-x-in-an-emulator.64159/)
+
+File | Description |
+----|----|
+vms040stb.rx3 | RX33 image of VAX/VMS 4.0 Standalone Backup (Bootable!) |
+bb-bt05c-be_vms_v4_4_c1986.tap | SIMH tape image of VAX/VMS V4.4 Distribution Tape |
+vms044mup.rx1 | RX01 image of VAX/VMS V4.4 Mandatory Update |
+**RD54_VAXVMSRL4.img** | VMS V4.4 Bootable (installed) |
+
+
+* **780boot.ini**
+```sh
+SET CPU MODEL=780
+SET CPU 64M
+
+; Create new RD54 disk to install VMS 4.4 onto
+SET RQ0 RD54
+ATTACH RQ0 RD54_VAXVMSRL4.img
+
+; Mount standalone backup floppy
+SET RQ1 RX33
+ATTACH RQ1 vms040stb.rx3
+
+; Mount distribution tape
+ATTACH TS bb-bt05c-be_vms_v4_4_c1986.tap
+
+; Mount mandatory update floppy
+ATTACH CS vms044mup.rx1
+
+BOOT RQ0
+```
+
+* **Starting Simh (vax780)**
+```
+sim> b rq0
+Username: SYSTEM
+Password: MANGLER
+$ RUN SYS$SYSTEM:SYSGEN
+SYSGEN> CONNECT CONSOLE
+SYSGEN> EXIT
+```
+
 Installing VMS V1.0 on SIMH
 ---------------------------
 
