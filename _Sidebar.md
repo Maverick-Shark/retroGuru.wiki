@@ -165,6 +165,7 @@
 * [QL](https://github.com/rampa069/QL_MiSTer/tree/demistify)
 
 ## Tang Nano 20k
+* [BL616 µC](https://github.com/Maverick-Shark/retroGuru/wiki/Tang-Nano-20K-BL616)
 * [Mistery Nano](https://github.com/Maverick-Shark/retroGuru/wiki/Tang-Nano-20K-MisteryNano)
 
 ## DE0-Nano
