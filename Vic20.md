@@ -4,6 +4,16 @@
 * [MiST port (by rampa069)](https://github.com/rampa069/VIC20_MiST)
 * [Atlas (by Somhic)](https://github.com/AtlasFPGA/VIC20_MiST)
 
+## RAM
+
+**RAM map:**
+* 3k Extension: $0400
+* 8k+ Extensions: $2000, $4000, $6000
+* 8k ROM/RAM: $a000
+
+If the Mega-Cart is used, then managing the RAM expansion configuration is done in its menu.
+
+
 ## ROM
 
 * A VIC20.ROM file is mandatory at the root of the SD Card.
@@ -30,6 +40,13 @@
   - basic.901486-01.bin (8KB)
   - characters.901460-03.bin (4KB)
 
+
+## Hotkeys
+
+* F9 - Tape start/stop
+* F10 - Reset
+* RShift + F10 - Reset with cart unload
+* F11 - Restore
 
 ## Games
 
