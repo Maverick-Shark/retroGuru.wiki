@@ -1,4 +1,4 @@
-### Cores
+## Cores
 
 * [MiST (by gyurco)](https://github.com/mist-devel/VIC20_MiST)
 * [MiST port (by rampa069)](https://github.com/rampa069/VIC20_MiST)
