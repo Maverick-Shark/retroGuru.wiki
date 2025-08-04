@@ -2,6 +2,7 @@
 
 * [MiST (by gyurco)](https://github.com/mist-devel/VIC20_MiST)
 * [MiST port (by rampa069)](https://github.com/rampa069/VIC20_MiST)
+* [MiSTer](https://github.com/MiSTer-devel/VIC20_MiSTer)
 * [Atlas (by Somhic)](https://github.com/AtlasFPGA/VIC20_MiST)
 
 ## RAM
