@@ -1,3 +1,9 @@
+### Cores
+
+* [MiST (by gyurco)](https://github.com/mist-devel/VIC20_MiST)
+* [MiST port (by rampa069)](https://github.com/rampa069/VIC20_MiST)
+* [Atlas (by Somhic)](https://github.com/AtlasFPGA/VIC20_MiST)
+
 ## ROM
 
 * A VIC20.ROM file is mandatory at the root of the SD Card.
