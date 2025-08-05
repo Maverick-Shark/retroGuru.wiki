@@ -1,7 +1,19 @@
 
-## GitHub
+### Cores
 
 * [ao486 MiSTer](https://github.com/MiSTer-devel/ao486_MiSTer)
 * [ao486 opl3](https://github.com/gtaylormb/ao486_MiSTer)
 
 - [PC-XT](https://github.com/MiSTer-devel/PCXT_MiSTer)
+
+
+### Bios
+
+* [Commodore PC (Zimmers)](https://www.zimmers.net/anonftp/pub/cbm-pc/ALLFILES.html)
+* [Commodore PC (forum)](https://forum.vcfed.org/index.php?threads/commodore-pc-bios-chips.69900/)
+
+- [Commodore PC (CBM ROMs)](http://mhv.bplaced.net/cbmroms/cbmroms.php) (needs pwd)
+
+* [Super PC/Turbo XT BIOS 3.1](https://www.phatcode.net/downloads.php?id=101)
+
+- [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
