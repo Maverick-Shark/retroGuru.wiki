@@ -12,6 +12,7 @@
 * [Commodore PC (Zimmers)](https://www.zimmers.net/anonftp/pub/cbm-pc/ALLFILES.html)
 * [Commodore PC (forum)](https://forum.vcfed.org/index.php?threads/commodore-pc-bios-chips.69900/)
 
+- [Commodore PC-100-III](https://theretroweb.com/motherboards/s/commodore-pc-10-iii#bios)
 - [Commodore PC (CBM ROMs)](http://mhv.bplaced.net/cbmroms/cbmroms.php) (needs pwd)
 
 * [Super PC/Turbo XT BIOS 3.1](https://www.phatcode.net/downloads.php?id=101)
