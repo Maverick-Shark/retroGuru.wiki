@@ -15,6 +15,9 @@
 * [Rememotech MTX ported to MiSTer by retrovader [Yo_Me]](https://misterfpga.org/viewtopic.php?t=248)
 * [Memotech MTX Core "Rememotech"](https://misterfpga.org/viewtopic.php?t=9118)
 
+- @nml32 posted a video some time back which you may also find helpful: https://m.youtube.com/watch?v=jDNdzK2SNRI&t=16s
+
+
 ### Crear un disco
 
 ```sh
