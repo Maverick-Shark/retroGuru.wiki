@@ -1,9 +1,12 @@
 ### Cores
 
-* [Rememotech (MiSTer by @yo_me)](https://github.com/RW-FPGA-devel-Team/Rememotech-Mister/) (RW-FPGA-Dev-Team, with Debugger)
+* [Rememotech (MiSTer) by @rampa069 & @yo_me](https://github.com/RW-FPGA-devel-Team/Rememotech-Mister/) (RW-FPGA-Dev-Team, with Debugger)
+* [Rememotech (Senhor) by @Turri21](https://github.com/turri21/Rememotech-Senhor)
+* [Rememotech (Poseidon) by @Turri21](https://github.com/turri21/Rememotech_poseidon-ep4cgx150)
 
-- [MTX512 for Poseidon (by @Turri21)](https://github.com/turri21/MTX512Cal_poseidon-ep4cgx150/)
+- [MTX512 (Poseidon) by @Turri21](https://github.com/turri21/MTX512Cal_poseidon-ep4cgx150/)
 - [MTX512 (Retrocrypta)](https://github.com/retrocrypta/MTX512Cal_poseidon-ep4cgx150)
+- [MTX512 (NeptUNO) by @Turri21](https://github.com/turri21/MTX512-neptuno)
 
 * [Rememotech (Altera DE1)](http://www.nyangau.org/rememotech/rememotech.htm) (Original development from Andy.Z.Key)
 
