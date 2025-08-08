@@ -1,3 +1,11 @@
+### Cores
+
+* [Rememotech (MiSTer by @yo_me)](https://github.com/RW-FPGA-devel-Team/Rememotech-Mister/) (RW-FPGA-Dev-Team, with Debugger)
+
+- [MTX512 for Poseidon (by @Turri21)](https://github.com/turri21/MTX512Cal_poseidon-ep4cgx150/)
+- [MTX512 (Retrocrypta)](https://github.com/retrocrypta/MTX512Cal_poseidon-ep4cgx150)
+
+* [Rememotech (Altera DE1)](http://www.nyangau.org/rememotech/rememotech.htm) (Original development from Andy.Z.Key)
 
 ### Crear un disco
 
