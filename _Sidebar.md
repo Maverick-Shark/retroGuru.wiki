@@ -11,7 +11,6 @@
 * [CP/M-86 - How To](https://github.com/Maverick-Shark/retro/wiki/CP-M%E2%80%9086-%E2%80%90-How-To)
 * [CP/M 2.2 (MSXDOS)](https://github.com/Maverick-Shark/retro/wiki/M$-y-MSX%E2%80%90DOS-=-CP-M-2.2)
 * [CP/M65](https://github.com/davidgiven/cpm65)
-* [Multi CP/M](https://github.com/Maverick-Shark/retroGuru/wiki/Multi-CP-M)
 
 - [RC2014](https://github.com/Maverick-Shark/retro/wiki/RC2014)
 - [RC2014 & MSX](https://github.com/Maverick-Shark/retro/wiki/RC2014-&-MSX)
@@ -40,6 +39,7 @@
 * [Fujitsu FM7](https://github.com/Maverick-Shark/retro/wiki/Fujitsu-FM7)
 * [Jupiter ACE](https://github.com/Maverick-Shark/retro/wiki/JupiterACE)
 * [Memotech MTX512](https://github.com/Maverick-Shark/retro/wiki/Memotech-MTX)
+* [MultiComp CP/M](https://github.com/Maverick-Shark/retroGuru/wiki/MultiComp)
 * [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Sinclair-QL) [QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
 * [Sord M5](https://github.com/Maverick-Shark/retroGuru/wiki/Sord-M5)
 * [Soyuz Neon](https://github.com/Maverick-Shark/retroGuru/wiki/Soyuz%E2%80%90Neon)
