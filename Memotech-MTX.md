@@ -10,6 +10,11 @@
 
 * [Rememotech (Altera DE1)](http://www.nyangau.org/rememotech/rememotech.htm) (Original development from Andy.Z.Key)
 
+### Foros
+
+* [Rememotech MTX ported to MiSTer by retrovader [Yo_Me]](https://misterfpga.org/viewtopic.php?t=248)
+* [Memotech MTX Core "Rememotech"](https://misterfpga.org/viewtopic.php?t=9118)
+
 ### Crear un disco
 
 ```sh
