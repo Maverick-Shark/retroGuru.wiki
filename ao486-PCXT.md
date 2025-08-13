@@ -26,6 +26,6 @@
 * Use ide_xtl.rom for hdd support.
 * Use common Tandy bios (randy1t1.rom).
 
--Configure CPU Speed to 7MHz.
--When BIOS starts, pulse ESC to jump checks.
--And pulse A to boot from HDD.
+- Configure CPU Speed to 7MHz.
+- When BIOS starts, pulse ESC to jump checks.
+- And pulse A to boot from HDD.
