@@ -18,3 +18,14 @@
 * [Super PC/Turbo XT BIOS 3.1](https://www.phatcode.net/downloads.php?id=101)
 
 - [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
+
+
+### How to play Abadia game
+
+* Use pcxt_xtsergey.rom bios
+* Use ide_xtl.rom for hdd support.
+* Use common Tandy bios (randy1t1.rom).
+
+-Configure CPU Speed to 7MHz.
+-When BIOS starts, pulse ESC to jump checks.
+-And pulse A to boot from HDD.
