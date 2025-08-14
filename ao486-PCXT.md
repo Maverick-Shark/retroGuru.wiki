@@ -55,5 +55,5 @@ https://www.youtube.com/watch?v=ilEZB5pY0VI
 
 * XTIDE Build Instructions: https://www.xtideuniversalbios.org/wiki/BuildInstructions
 * XTIDE Binaries: https://xtideuniversalbios.org/binaries/
-* XTIDE Wiki: https://www.lo-tech.co.uk/wiki/XTIDE_Universal_BIOS&v=ilEZB5pY0VI
+* XTIDE Wiki: https://www.lo-tech.co.uk/wiki/XTIDE_Universal_BIOS
 * XTIDE Help: https://minuszerodegrees.net/xtide/XUB/XUB.htm
