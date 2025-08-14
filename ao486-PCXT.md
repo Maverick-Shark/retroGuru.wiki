@@ -17,6 +17,7 @@
 - [Commodore PC (CBM ROMs)](http://mhv.bplaced.net/cbmroms/cbmroms.php) (needs pwd)
 
 * [Super PC/Turbo XT BIOS 3.1](https://www.phatcode.net/downloads.php?id=101)
+* [ Super PC/Turbo XT BIOS for Intel 8088 or NEC "V20" Motherboards](https://github.com/virtualxt/pcxtbios)
 
 - [IBM 5160](https://www.pcjs.org/machines/pcx86/ibm/5160/rom/)
 - [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
