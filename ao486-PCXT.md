@@ -18,6 +18,7 @@
 
 * [Super PC/Turbo XT BIOS 3.1](https://www.phatcode.net/downloads.php?id=101)
 
+- [IBM 5160] (https://www.pcjs.org/machines/pcx86/ibm/5160/rom/)
 - [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
 
 
