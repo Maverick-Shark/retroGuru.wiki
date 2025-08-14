@@ -7,6 +7,23 @@
 
 - [PC-XT](https://github.com/MiSTer-devel/PCXT_MiSTer)
 
+## PCXT
+
+### CP/M-86 
+
+* Attach cpm86_8Mb.vhd file to IDE 0-0
+* Select pcxt_5160_09MAY86 as PCXT BIOS
+
+### How to play Abadia game
+
+* Use pcxt_xtsergey.rom bios
+* Use ide_xtl.rom for hdd support.
+* Use common Tandy bios (tandy1t1.rom).
+
+- Configure CPU Speed to 7MHz.
+- When BIOS starts, pulse ESC to jump checks.
+- And pulse A to boot from HDD.
+
 
 ### Bios
 
@@ -32,24 +49,10 @@
 
 * [Tandy BIOS (v2 has DOS v2.11 in ROM)](http://retrograde.inf.ua/index2.htm)
 
-
-## PCXT
-
-### CP/M-86 
-
-* Attach cpm86_8Mb.vhd file to IDE 0-0
-* Select pcxt_5160_09MAY86 as PCXT BIOS
-
-
-### How to play Abadia game
-
-* Use pcxt_xtsergey.rom bios
-* Use ide_xtl.rom for hdd support.
-* Use common Tandy bios (tandy1t1.rom).
-
-- Configure CPU Speed to 7MHz.
-- When BIOS starts, pulse ESC to jump checks.
-- And pulse A to boot from HDD.
+**IBM 5160 Memory Layout of BIOS and BASIC**
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/28511761-a94f-4e97-aa71-f49c712ae34b" width="750" title="Framework">
+</p>
 
 
 ### Build your own XTIDE Universal BIOS from scratch!
