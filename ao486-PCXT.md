@@ -20,6 +20,14 @@
 - [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
 
 
+## PCXT
+
+### CP/M-86 
+
+* Attach cpm86_8Mb.vhd file to IDE 0-0
+* Select pcxt_5160_09MAY86 as PCXT BIOS
+
+
 ### How to play Abadia game
 
 * Use pcxt_xtsergey.rom bios
