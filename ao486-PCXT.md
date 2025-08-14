@@ -24,6 +24,8 @@
 
 * [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
 
+- [GLaBIOS](https://github.com/640-KB/GLaBIOS)
+
 
 ## PCXT
 
