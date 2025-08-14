@@ -43,11 +43,13 @@
 - [IBM XT - Type 5160](https://theretroweb.com/motherboards/s/ibm-xt-type-5160-64-256kb-6323560,-6323362,#bios)
 - [IBM PC XT 5160 BIOS versions](https://forum.vcfed.org/index.php?threads/ibm-pc-xt-5160-bios-versions.9694/)
 
-* [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
+* [IBM PC BIOS ASM Sources (GitHub)](https://github.com/philspil66/IBM-PC-BIOS)
 
-- [GLaBIOS](https://github.com/640-KB/GLaBIOS)
+- [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
 
-* [Tandy BIOS (v2 has DOS v2.11 in ROM)](http://retrograde.inf.ua/index2.htm)
+* [GLaBIOS](https://github.com/640-KB/GLaBIOS)
+
+- [Tandy BIOS (v2 has DOS v2.11 in ROM)](http://retrograde.inf.ua/index2.htm)
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/28511761-a94f-4e97-aa71-f49c712ae34b" width="650" title="Framework">
