@@ -90,6 +90,86 @@ $ set def sys$login
 ### Imagen games_rl.dsk
 * Es un disco RL
 
+### RT-11 v4.0 - PDP-11/70 for RK11 Disk Controller (RK03 RT-11 v4.0 Disk)
+* [RK03 RT-11 v4.0 Disk](https://www.pcjs.org/software/dec/pdp11/disks/rk03/rt11v4/)
+* [GitHub Source](https://github.com/jeffpar/pcjs/tree/gh-pages/software/dec/pdp11/disks/rk03/rt11v4)
+* [rk0.dsk (with Unix v5)](https://skn.noip.me/pdp11/media/rk1.dsk.zst)
+
+**Boot**
+1. To boot the RK03 “RT-11 v4.0” disk, start PDP2011 core and mount rt11v4_rk11_pdp11-70.dsk file.
+2. Then, select PDP-11/70 and RK11 disk controller.
+3. And that's all folks!!! (after reset, of course!!!)
+
+```sh
+boot from rk:
+
+RT-11SJ  V04.00C
+
+.D 56=5015
+
+.TYPE V4USER.TXT
+Welcome to RT-11 Version 4. RT-11 V04 provides new hardware support
+and some major enhancements over Version 3B.
+
+Please use the HELP command;  it describes the new options in many
+of the utilities.
+
+If you are using a terminal that requires fill characters,
+modify location 56 with a Deposit command before proceeding with
+system installation. LA36 DECwriter II and VT52 DECscope terminals
+do NOT require such modification.
+
+
+.D 56=0
+
+.DIR
+
+SWAP  .SYS    25  01-Feb-82      RT11BL.SYS    65  01-Feb-82
+RT11SJ.SYS    67  01-Feb-82      RT11FB.SYS    80  01-Feb-82
+TT    .SYS     2  01-Feb-82      DT    .SYS     3  01-Feb-82
+DP    .SYS     3  01-Feb-82      DX    .SYS     3  01-Feb-82
+DY    .SYS     ...
+...
+```
+
+NOTE: Any RK11 disk drive (RK0-RK7) can be used. RK0 was selected for demonstration purposes.
+
+
+### Unix v5 - PDP-11/70 for RK11 Disk Controller
+* [RK03 Unix v5 Disk](https://www.pcjs.org/software/dec/pdp11/disks/rk03/unixv5/)
+* [GitHub Source](https://github.com/jeffpar/pcjs/tree/gh-pages/software/dec/pdp11/disks/rk03/unixv5/)
+* [rk0.dsk (with Unix v5)](https://skn.noip.me/pdp11/media/rk0.dsk.zst)
+
+- [Unix v5 rk .dsk](https://github.com/paulorlyk/pdp-11/tree/master/img/unix_v5_rk)
+
+**Boot**
+1. To boot the RK03 “Unix v5” disk, start PDP2011 core and mount unixv5_pdp11-70_rk11.dsk file.
+2. Then, select PDP-11/70 and RK11 disk controller.
+3. And wait for the message:
+
+```sh
+boot from rk:
+@
+```
+
+At the prompt, type “unix” at the “@” prompt, followed by “root” for the login:
+
+```sh
+@unix
+
+login: root
+# ls -l
+total 60
+drwxr-xr-x  2 bin       944 Nov 26 18:13 bin
+drwxr-xr-x  2 bin        80 Nov 26 18:13 dev
+drwxr-xr-x  2 bin       240 Mar 21 12:07 etc
+drwxr-xr-x  2 bin       224 Nov 26 18:13 lib
+drwxr-xr-x  2 bin        32 Nov 26 18:13 mnt
+drwxrwxrwx  2 bin        32 Nov 26 18:13 tmp
+-rwxrwxrwx  1 bin     25802 Mar 21 12:07 unix
+drwxr-xr-x 14 bin       224 Nov 26 18:13 usr
+#
+```
 
 ### Some old russian games for PDP11
 **Game disk image #1 for RT11 system**
