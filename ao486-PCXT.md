@@ -19,6 +19,7 @@
 * [Super PC/Turbo XT BIOS 3.1](https://www.phatcode.net/downloads.php?id=101)
 * [Super PC/Turbo XT BIOS for Intel 8088 or NEC "V20" Motherboards](https://github.com/virtualxt/pcxtbios)
 
+- [IBM BIOS (5150 & 5160)](https://www.minuszerodegrees.net/bios/bios.htm)
 - [IBM 5160](https://www.pcjs.org/machines/pcx86/ibm/5160/rom/)
 - [IBM XT - Type 5160](https://theretroweb.com/motherboards/s/ibm-xt-type-5160-64-256kb-6323560,-6323362,#bios)
 - [IBM PC XT 5160 BIOS versions](https://forum.vcfed.org/index.php?threads/ibm-pc-xt-5160-bios-versions.9694/)
