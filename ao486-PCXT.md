@@ -28,6 +28,8 @@
 
 - [GLaBIOS](https://github.com/640-KB/GLaBIOS)
 
+* [Tandy BIOS (v2 has DOS v2.11 in ROM)](http://retrograde.inf.ua/index2.htm)
+
 
 ## PCXT
 
