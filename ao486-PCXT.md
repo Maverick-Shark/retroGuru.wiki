@@ -45,3 +45,15 @@
 - Configure CPU Speed to 7MHz.
 - When BIOS starts, pulse ESC to jump checks.
 - And pulse A to boot from HDD.
+
+
+### Build your own XTIDE Universal BIOS from scratch!
+
+https://www.youtube.com/watch?v=ilEZB5pY0VI
+
+-Resources:
+
+* XTIDE Build Instructions: https://www.xtideuniversalbios.org/wiki/BuildInstructions
+* XTIDE Binaries: https://xtideuniversalbios.org/binaries/
+* XTIDE Wiki: https://www.lo-tech.co.uk/wiki/XTIDE_Universal_BIOS&v=ilEZB5pY0VI
+* XTIDE Help: https://minuszerodegrees.net/xtide/XUB/XUB.htm
