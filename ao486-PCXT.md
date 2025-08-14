@@ -49,11 +49,10 @@
 
 * [Tandy BIOS (v2 has DOS v2.11 in ROM)](http://retrograde.inf.ua/index2.htm)
 
-**IBM 5160 Memory Layout of BIOS and BASIC**
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/28511761-a94f-4e97-aa71-f49c712ae34b" width="750" title="Framework">
+  <img src="https://github.com/user-attachments/assets/28511761-a94f-4e97-aa71-f49c712ae34b" width="650" title="Framework">
+  <img src="https://github.com/user-attachments/assets/bff7d4bb-02f2-4b30-a08a-68db78cd13fa" width="650" title="Framework">
 </p>
-
 
 ### Build your own XTIDE Universal BIOS from scratch!
 
