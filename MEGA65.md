@@ -1,8 +1,10 @@
 ### Core
-* [Mega65 (Altera) by Benitoss](https://github.com/benitoss/Mega65_Altera)
-* [MEGA65](https://github.com/MEGA65/mega65-core)
+* [Mega65 (Altera) by @benitoss](https://github.com/benitoss/Mega65_Altera)
 
-- [Yo_Me repo (naeloob)](https://github.com/naeloob?tab=repositories)
+- [MEGA65](https://github.com/MEGA65/mega65-core)
+- [Mega65 by @benitoss](https://github.com/benitoss/mega65-core)
+
+* [Yo_Me repo (naeloob)](https://github.com/naeloob?tab=repositories)
 
 
 ### ZXTress++ - Primer arranque
