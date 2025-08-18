@@ -205,8 +205,11 @@ You should be able to be get programs like Turbo PASCAL V3.01A to work in the C1
 * [Zimmers - c128 CP/M Index](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/index.html)
 * [Zimmers - CP/M](https://www.zimmers.net/anonftp/pub/cpm/ALLFILES.html)
 
-- [ctools (github)](https://github.com/mist64/ctools) ctools - Tools for editing d64 files
-- [ctools (for Windows)](https://www.retroisle.com/commodore/c64128/Articles/c128_cpm.php)
+- [CPMUTools](https://github.com/xahmol/CPMUTools) - Toolset for using the Ultimate II+ cartridge for C128 CP/M
+- [CPMUlt2Tools-v091 (Zimmers)](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/CPMUlt2Tools-v091-20231030-1632_d64.zip)
+
+* [ctools (github)](https://github.com/mist64/ctools) ctools - Tools for editing d64 files
+* [ctools (for Windows)](https://www.retroisle.com/commodore/c64128/Articles/c128_cpm.php)
 
 #### Compile ctools
 
@@ -216,3 +219,21 @@ NOTE: Down use v0.4a (it fails under g++ v4.8 and up).
 ```sh
 $ make install
 ```
+
+**CTools
+**
+
+The file below contains some DOS and LINUX tools that can help you in processing Commodore CP/M disk images, including adding or extracting CP/M files from the CP/M .D64 image file:
+
+[CTools 0.4](https://www.retroisle.com/commodore/c64128/Media/C128_CPM/ctools.zip)
+
+Some examples of use on the command-line are:
+
+... to show a directory:  
+C:\CPMFILES>ctools example.d64 d
+
+... to get all files with pattern *.com from image into current directory:  
+C:\CPMFILES>ctools example.d64 g *.com
+
+... to put all files with pattern *.com from current directory into image:  
+C:\CPMFILES>ctools example.d64 p *.com
