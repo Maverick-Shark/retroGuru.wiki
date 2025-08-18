@@ -171,6 +171,7 @@
 
 ## DE0-Nano
 * [De0-Nano w/ PSP Screen (by eStuffz)](https://sites.google.com/site/fpgaandco/de0-nano-psp-screen)
+* [DE0-Nano PSP Screen](https://github.com/Maverick-Shark/retroGuru/wiki/De0%E2%80%90Nano)
 * [De0-Nano w/ PSP Screen](https://telegra.ph/DE0-Nano-PSP-Screen-05-18)
 
 ## Analogue Pocket
