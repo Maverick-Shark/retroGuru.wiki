@@ -197,6 +197,9 @@
 * [CompactFlash image](https://github.com/Maverick-Shark/retro/wiki/4GB-CF)
 * [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
 
+## 6502
+* [6502](https://github.com/Maverick-Shark/retroGuru/wiki/6502)
+
 ## VGA & 15 KHz
 * [VGA](https://github.com/Maverick-Shark/retro/wiki/VGA)
 * [VGA Timing](http://www.tinyvga.com/vga-timing/800x600@75Hz)
