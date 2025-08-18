@@ -29,6 +29,7 @@
 * [C64](https://github.com/Maverick-Shark/retro/wiki/C64)
 * [C65](https://github.com/Maverick-Shark/retroGuru/wiki/C65)
 * [C128](https://github.com/Maverick-Shark/retroGuru/wiki/c128)
+* [C128 CP/M](https://github.com/Maverick-Shark/retroGuru/wiki/C128%E2%80%90CPM)
 * [MEGA65](https://github.com/Maverick-Shark/retro/wiki/MEGA65)
 * [Vic20](https://github.com/Maverick-Shark/retro/wiki/Vic20)
 * [CoCo](https://github.com/Maverick-Shark/retro/wiki/CoCo)
