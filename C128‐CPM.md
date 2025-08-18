@@ -11,11 +11,16 @@
 
 ### CP/M
 
-* Copy files, **PIP**.com
+* Copy files, **PIP**.com  
+**PIP [d:][newfile.ext]=[d:][filespec][**  
+Copy files between peripherals whilst performing optional conversion.
 
        pip <dest>=<source>
-
        PIP A:=B:*.COM
+
+       Copy file from drive to drive: C> PIP H:=A:INFO.DAT
+       Copy file to new name: C> PIP A:NEW.DAT=A:INFO.DAT
+       Copy file to printer: C> PIP LST:=A:LETTER.TXT
 
 * Erase files, **ERASE**.com
 
@@ -230,10 +235,13 @@ The file below contains some DOS and LINUX tools that can help you in processing
 Some examples of use on the command-line are:
 
 ... to show a directory:  
-C:\CPMFILES>ctools example.d64 d
+
+        C:\CPMFILES>ctools example.d64 d
 
 ... to get all files with pattern *.com from image into current directory:  
-C:\CPMFILES>ctools example.d64 g *.com
+
+        C:\CPMFILES>ctools example.d64 g *.com
 
 ... to put all files with pattern *.com from current directory into image:  
-C:\CPMFILES>ctools example.d64 p *.com
+
+        C:\CPMFILES>ctools example.d64 p *.com
