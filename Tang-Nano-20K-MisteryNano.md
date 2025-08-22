@@ -46,6 +46,15 @@ bash-5.0$
 ## Firmware recovery
 * Use Bouffalo Flash Cube v1.1 and flash friend_20k_cfg.ini (friend_20k_bl616.bin)
 
+## How To Flash (openFPGAloader)
+* Link: https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-Doc/flash-in-linux.html
+
+```sh
+$ sudo ./openFPGALoader --detect 
+$ sudo  openFPGAloader --list-boards | grep tang
+$ sudo ./openFPGALoader -b tangnano9k -f core.fs
+```
+
 ## How To Flash Fused Firmware
 For the latest version of fpga-companion to work correctly, there are two steps:  
 
