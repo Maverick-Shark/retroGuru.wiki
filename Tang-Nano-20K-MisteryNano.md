@@ -1,4 +1,115 @@
-**Tang Nano 20K - MisteryNano**
+## TN20k 3921 PCBA NOT fused
+
+Basically you do both ROM and FPGA bitstream programming with the TN20k factory firmware [friend_20k_cfg.ini](https://github.com/harbaum/MiSTeryNano/tree/main/firmware/friend_20k) and then as last step overwrite with fpga_companion_NANO20K_unfused_cfg.ini. You will instantly loose bitstream programming capability but have FPGA-Companion running. If you want to flash a new core then first [friend_20k_cfg.ini](https://github.com/harbaum/MiSTeryNano/tree/main/firmware/friend_20k) need to programmed and after that you can start with programming a new core and maybe needed ROM using Gowin/ openFPGAloader. After that once again overwrite friend_20k with fpga_companion_NANO20K_unfused_cfg.ini to get FPGA-Companion again up and running.
+
+**WARNING!!!**  
+In you have an unfused BL616 on your TN20k (older PCBA or not even marking 3921) and program the new µC firmware you will for sure brick it.
+Even if you have a 3921 type it is impossible to figure out is that an unfused or fused one.
+In order to unbrick it you have to flash factory firmware friend_20k_cfg.
+The unbrick process is as such harmless but you need to be aware of it.
+
+## Check USB!!!
+
+* First Install usbipd (PowerShell):
+```sh
+> winget install --interactive --exact dorssel.usbipd-win
+```
+
+* Then:
+```sh
+> usbipd list
+BUSID  VID:PID    DEVICE                                                        STATE
+4-1    0403:6010  USB Serial Converter A, USB Serial Converter B                Not shared
+
+> usbipd bind -b 4-1
+> usbipd attach -w -b 4-1
+```
+
+* WSL:
+```sh
+> wsl -u root
+# lsusb
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 001 Device 002: ID 0403:6010 Future Technology Devices International, Ltd FT2232C/D/H Dual UART/FIFO IC
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+```
+
+* WSL Tips:
+```sh
+C:\> wsl --system -u root
+```
+```sh
+C:\> wsl ~ -e bash --norc --noprofile
+bash-5.0$
+```
+
+## Firmware recovery
+For the latest version of fpga-companion to work correctly, there are two steps:  
+
+The first thing we'll do is download the original firmware for the BL616 of the Tang Nano20k; it's the first-stage loader.  
+https://api.dl.sipeed.com/shareURL/TANG/Debugger/onboard/BL616/2025030317  
+
+Select: bl616_fpga_partner_20kNano.bin and save it to a folder on our PC.  
+
+Now, download the BL616 programmer from:  
+https://dev.bouffalolab.com/download/ and select:  
+
+4 Bouffalo Lab Dev Cube Development Tool All-Platform V1.9.0 2024-06-19  
+
+Now, save it to the PC folder where we have the necessary files.  
+
+We download the three files corresponding to the second-stage firmware, the latest version of the FPGA companion, from Harbaum's GitHub:  
+
+https://github.com/harbaum/FPGA-Companion/releases/download/v1.4.3/fpga_companion_NANO20K_cfg.ini  
+https://github.com/harbaum/FPGA-Companion/releases/download/v1.4.3/bl616_fpga_partner_nano20k.bin  
+https://github.com/harbaum/FPGA-Companion/releases/download/v1.4.3/fpga_companion_nano20k.bin  
+
+https://github.com/harbaum/FPGA-Companion/releases/download/v1.4.3/friend_20k_cfg.ini  
+https://github.com/harbaum/FPGA-Companion/releases/download/v1.4.3/friend_20k_bl616.bin  
+
+https://github.com/harbaum/FPGA-Companion/releases/download/v1.4.2/fpga_companion_NANO20K_cfg.ini  
+https://github.com/harbaum/FPGA-Companion/releases/download/v1.4.2/fpga_companion_NANO20K_onboard_bl616.bin  
+https://github.com/harbaum/FPGA-Companion/releases/download/v1.4.2/bl616_fpga_partner_20kNano.bin  
+
+We save the three files in the same folder where we will perform the update.  
+
+Now we download the programmer for the latest version of FPGA Companion:  
+https://github.com/bouffalolab/bouffalo_sdk/archive/refs/tags/V2.0.0.zip  
+
+We save the 2.0 version of bouffalo_sdk in the same folder. Now all that's left is to flash it.  
+
+In the first step, without the Tang20k plugged into the USB port, we will press the update button in the middle of the Tang20k without releasing the button.  
+
+Holding it, we plug the USB port into the computer, wait 4 seconds, and immediately release the update button. Now we will have the Tang20k in DFU mode.  
+If we run lsusb in Linux from the terminal, it will appear as bouffalo cdc demo. Well, we already have it in update mode.  
+We start the Bouffalolab DevCube 1.9.0 programmer and select the corresponding UART port on our PC.  
+If it's Windows, it will mark it as ttyusb, and if it's Linux, you'll have it as ttyacm.  
+We select bl616_fpga_partner_20kNano.bin from the official Sipeed website, choose Open UART, and click Flash in Download.  
+
+Once we've flashed the BL616 to OK, disconnect the USB and plug the tang20k back in without touching anything.  
+
+Run lsusb again in the Linux terminal and see if the ft232h UART port appears. If so, the flashing was successful.  
+If the bouffalo cdc demo appears, the board has been bricked and is an old version without eFuse, so you'll need to restore the factory firmware.  
+
+Once we see the ft232h, disconnect the USB and press the update button on the BL616 again. Now select the Bouffalo SDK 2.0 programmer.  
+Once executed, select the FPGA Companion ini file. Three files will appear, the ones we downloaded from GitHub with their respective memory addresses.  
+Select the UART port and update again.  
+
+Once the flashing is complete, disconnect the USB and reconnect the Tang20k without touching anything.  
+Load the Linux terminal and see if ft232h appears by running an lsusb. If so, your Tang20k is ready to use the internal BL616.  
+If you see Bouffalo CDC Demo, it means it has been bricked and you have an old version. You'll need to restore the firmware again.  
+
+The FPGA Companion works in two stages. In the first, it loads the original Sipeed software, which contains the encryption in the eFuse.  
+In the second stage the TILL loader loads the corresponding BL616 firmware modified with the CherryUSB driver so it can operate the Tang20k's USB-C port.  
+If the first step didn't work for you, it's because your Tang20k doesn't have eFuse built in.  
+This is a small 4KB memory that stores the Tang20k encryption and is what verifies the FPGA companion (modified firmware).  
+
+In that case, to restore your Tang20k, you can do so at the following address:  
+https://github.com/harbaum/MiSTeryNano/tree/main/firmware/friend_20k  
+
+You will be unlocked with the unencrypted version.  
+
+## Tang Nano 20K - MisteryNano
 
 **Linux Debian procedure - Till Harbaum Shield - MiSTERY, NanoMIG. - Stefan Voß - C64, VIC-20...**
 
