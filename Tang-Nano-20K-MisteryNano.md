@@ -10,6 +10,8 @@ The unbrick process is as such harmless but you need to be aware of it.
 
 ## Check USB!!!
 
+### Windows
+
 * First Install usbipd (PowerShell):
 ```sh
 > winget install --interactive --exact dorssel.usbipd-win
@@ -42,6 +44,10 @@ C:\> wsl --system -u root
 C:\> wsl ~ -e bash --norc --noprofile
 bash-5.0$
 ```
+### Linux / Ubuntu
+```sh
+$ lsusb
+```
 
 ## Firmware recovery
 * Use Bouffalo Flash Cube v1.1 and flash friend_20k_cfg.ini (friend_20k_bl616.bin)
@@ -51,8 +57,22 @@ bash-5.0$
 
 ```sh
 $ sudo ./openFPGALoader --detect 
-$ sudo  openFPGAloader --list-boards | grep tang
+$ sudo ./openFPGAloader --list-boards | grep tang
 $ sudo ./openFPGALoader -b tangnano9k -f core.fs
+```
+### NanomIg
+
+NOTE: Keep 4 seconds B2 button pressed when plug!!!
+
+```sh
+$ sudo ./openFPGALoader --detect 
+$ sudo ./openFPGALoader -f nanomig.fs
+$ sudo ./openFPGALoader --external-flash -o 0x400000 kick13.rom
+$ sudo ./openFPGALoader --external-flash -o 0x440000 kick13.rom
+```
+
+```sh
+$ sudo ./openFPGALoader --external-flash -o 0x400000 kick31.rom
 ```
 
 ## How To Flash Fused Firmware
