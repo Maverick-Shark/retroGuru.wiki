@@ -44,6 +44,9 @@ bash-5.0$
 ```
 
 ## Firmware recovery
+* Use Bouffalo Flash Cube v1.1 and flash friend_20k_cfg.ini (friend_20k_bl616.bin)
+
+## How To Flash Fused Firmware
 For the latest version of fpga-companion to work correctly, there are two steps:  
 
 The first thing we'll do is download the original firmware for the BL616 of the Tang Nano20k; it's the first-stage loader.  
