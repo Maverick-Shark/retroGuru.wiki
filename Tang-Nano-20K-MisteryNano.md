@@ -1,5 +1,9 @@
+## Tang Nano 20k Linux Debian procedure - Till Harbaum (ES)
+https://www.reddit.com/r/fpgagaming/comments/1dveezs/tang_nano_20k_linux_debian_procedure_till_harbaum/?tl=es-es
+
 ## TN20k 3921 PCBA NOT fused
 
+[LINK](https://github.com/MiSTle-Dev/.github/wiki/Versions_TangNano20k#tn20k-3921-pcba-not-fused)  
 Basically you do both ROM and FPGA bitstream programming with the TN20k factory firmware [friend_20k_cfg.ini](https://github.com/harbaum/MiSTeryNano/tree/main/firmware/friend_20k) and then as last step overwrite with fpga_companion_NANO20K_unfused_cfg.ini. You will instantly loose bitstream programming capability but have FPGA-Companion running. If you want to flash a new core then first [friend_20k_cfg.ini](https://github.com/harbaum/MiSTeryNano/tree/main/firmware/friend_20k) need to programmed and after that you can start with programming a new core and maybe needed ROM using Gowin/ openFPGAloader. After that once again overwrite friend_20k with fpga_companion_NANO20K_unfused_cfg.ini to get FPGA-Companion again up and running.
 
 **WARNING!!!**  
@@ -60,7 +64,7 @@ $ sudo ./openFPGALoader --detect
 $ sudo ./openFPGAloader --list-boards | grep tang
 $ sudo ./openFPGALoader -b tangnano9k -f core.fs
 ```
-### NanomIg
+### NanoMig
 
 NOTE: Keep 4 seconds B2 button pressed when plug!!!
 
@@ -74,6 +78,12 @@ $ sudo ./openFPGALoader --external-flash -o 0x440000 kick13.rom
 ```sh
 $ sudo ./openFPGALoader --external-flash -o 0x400000 kick31.rom
 ```
+
+## Flash m0s Dock
+[ FPGA companion for the BL616 MCU (M0S Dock)](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/bl616)  
+
+<img width="723" height="302" alt="image" src="https://github.com/user-attachments/assets/d4600b45-97cb-4a37-9210-3f44f9acb61a" />
+
 
 ## How To Flash Fused Firmware
 For the latest version of fpga-companion to work correctly, there are two steps:  
