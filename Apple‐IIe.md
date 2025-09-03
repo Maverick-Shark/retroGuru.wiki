@@ -6,6 +6,9 @@
 - [MiST](https://github.com/gyurco/apple2efpga)
 - [Poseidon](https://github.com/retrocrypta/apple2efpga_poseidon)
 
+* [a2e128 w/Z-80 (by Jesus Arias)](https://www.ele.uva.es/~jesus/a2e128.tgz)
+* [NeoApple2 (PYNQ-Z1 - Xilinx)](https://github.com/zf3/neoapple2)
+
 ### Forums
 * [MiSTer Forum](https://misterfpga.org/viewtopic.php?t=141&start=270)
 * [MiST Forum](https://www.atari-forum.com/viewtopic.php?t=26839)
@@ -16,6 +19,7 @@
   * https://www.ele.uva.es/~jesus/a2.pdf
 
 - Sources (with z80 softcard implemented)
+  - https://www.ele.uva.es/~jesus/a2.pdf
   - https://www.ele.uva.es/~jesus/a2.tgz
   - https://www.ele.uva.es/~jesus/a2e128.tgz
 
