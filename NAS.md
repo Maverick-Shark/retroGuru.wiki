@@ -1,5 +1,7 @@
 ## Dual Quad SATA HAT
 
+<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/50288fd1-07eb-465d-9bde-282deea1e87e" />
+
 ROCK Pi Dual/Quad SATA HAT is an addon HAT designed for Raspberry Pi 4. It utilizes the high-speed USB3 buses on Raspberry Pi 4 and providing a complete NAS solution based on Raspberry Pi 4. It has the following features:
 
 * Up to 4x HDD/SSD, support 2.5inch or 3.5inch SSD
@@ -22,7 +24,6 @@ We provide an install script to help you get the SATA software that works in Ras
  sudo apt install python3-dev
  wget https://github.com/radxa/rockpi-quad/releases/download/0.3.0/rockpi-quad.deb
  sudo apt install -y ./rockpi-quad.deb
-
 ```
 
 Just copy the commands above and paste it into the terminal and press enter. If you want more settings, check out section Software Configuration at the bottom of the page.
@@ -46,9 +47,10 @@ Install: [Installing OMV5 on Raspberry PI's](https://github.com/OpenMediaVault-P
 This is likely because JMicron controllers incorrectly report identical serial numbers and other data which confuses various systems.
 
 You can “fix” this by adding a rule to /lib/udev/rules.d/60-persistent-storage.rules after the entry for “Fall back usb_id for USB devices”:
-
+```sh
    # Fix Quad SATA HAT disk serial number
    KERNEL=="sd*", ATTRS{idVendor}=="1058", ATTRS{idProduct}=="0a10", SUBSYSTEMS=="usb", PROGRAM="/root/serial.sh %k", ENV{ID_SERIAL}="USB-%c", ENV{ID_SERIAL_SHORT}="%c"
+```
 You will also need to create /root/serial.sh containing the following:
 
 ```sh
@@ -72,7 +74,6 @@ This will ensure that unique paths are created based on the serial number of the
 
 **RTC support(optional)**
 In version 1.2, we added RTC functionality. If you want to use the RTC, you will need to install a battery (socket next to the fan). For Raspbian, you can do this to enable RTC:
-
 
 Add **dtoverlay=i2c-rtc,pcf8563** to the **/boot/config.txt** and reboot. Execute _**sudo hwclock -w**_ after reboot.
 
@@ -117,9 +118,8 @@ Since the Raspberry Pi 4 changes the form factor(swapping USB and RJ45), we need
 |QF3	|Quad version for ROCK Pi 4, Raspberry Pi 3/3B+|
 |QF4	|Quad version for Raspberry Pi 4|
 
-
 **PINOUT**
-Pinout for 40PIN GPIO header
+**Pinout for 40PIN GPIO header**
 
 |Description|Function|Pin#|Pin#|Function|Description|
 |-----------|--------|----|----|--------|-----------|
@@ -145,7 +145,6 @@ Pinout for 40PIN GPIO header
 | | |39	|40	|	| |
 
 **Pinout for 2x5 PHD 2.0mm connector**
-
 |Function	|Pin#		|Pin#	|Function|
 |---------------|---------------|-------|--------|
 |I2C_SDA	|1	|2	|VCC3V3_SYS|
@@ -158,13 +157,11 @@ Pinout for 40PIN GPIO header
 Assemble the Kits
 (click image to play or watch on [Youtube](https://www.youtube.com/watch?v=xz-AhmjiTu8&feature=youtu.be))
 
-
-Full Setup Quad Sata Hat for Raspberry Pi 4 NAS Review
+**Full Setup Quad Sata Hat for Raspberry Pi 4 NAS Review**
 (click image to play or watch on [Youtube](https://www.youtube.com/watch?v=Eix0PCB0byQ&feature=youtu.be))
 
-
-Detail of the HAT board
-Quad sata hat ports.jpg
+**Detail of the HAT board**
+<img width="600" height="357" alt="image" src="https://github.com/user-attachments/assets/00f5f7b6-424d-4987-a20d-539635a0998f" />
 
 **Power Options**
 Power consumptions for typical disks:
