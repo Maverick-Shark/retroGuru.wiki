@@ -265,6 +265,7 @@
 * [Open Source Tools (External Link)](https://semiwiki.com/wikis/industry-wikis/eda-open-source-tools-wiki/)
 
 ## Raspberry Pi
+* [RPI Locator](https://rpilocator.com/)
 * [Quad SATA Hat](https://github.com/Maverick-Shark/retroGuru/wiki/NAS)
 
 ## Telegram Links
