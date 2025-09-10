@@ -156,6 +156,10 @@
 * [NeptUNO - Binaries](https://github.com/neptuno-fpga/Binaries)
 * [LED Test](https://github.com/turri21/LED_Test-neptuno)
 
+- [Neptuno (Imaxi9)](https://imax9.narod.ru/publs/Neptuno.html)
+- [F401 Addon (IMaxi9 GitHub)](https://github.com/IMaxi9/AddonF401)
+- [Neptuno2 (Imaxi9)](https://imax9.narod.ru/publs/Neptuno2.html)
+
 ## NeptUNO+
 * [Guía Esencial](https://github.com/Maverick-Shark/retro/wiki/NeptUNOplus)
 
