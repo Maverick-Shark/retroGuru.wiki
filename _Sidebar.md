@@ -272,5 +272,10 @@
 * [RPI Locator](https://rpilocator.com/)
 * [Quad SATA Hat](https://github.com/Maverick-Shark/retroGuru/wiki/NAS)
 
+## 3D
+* [Thingiverse](https://www.thingiverse.com/)
+* [TinkerCAD](https://www.tinkercad.com/)
+* [FreeCAD](https://www.freecad.org/)
+
 ## Telegram Links
 * [On-Telegram (by Xeleh)](https://github.com/xeleh/on-telegram)
