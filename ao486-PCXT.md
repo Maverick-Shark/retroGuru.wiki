@@ -14,7 +14,17 @@
 * Attach cpm86_8Mb.vhd file to IDE 0-0
 * Select pcxt_5160_09MAY86 as PCXT BIOS
 
-### How to play Abadia game
+### Tandy-1000
+
+**Instrucciones rápidas para configurar el core de PC-XT como Tandy 1000 (MiSTer)**
+
+* Descargar las BIOS necesarias y colocarlas en el directorio **game/PCXT** correspondiente.  
+* Entrar en el menú de _System & BIOS_ y elegir _Model Tandy 1000_  
+* En PCXT Bios: **pcxt_pcxt31.rom ** 
+* En Tandy BIOS: **tandy.rom**  
+* En EC00 BIOS: **ide_xtl.rom**  
+
+### How to play Abadia game (Tandy-1000)
 
 * Use pcxt_xtsergey.rom bios
 * Use ide_xtl.rom for hdd support.
@@ -23,7 +33,6 @@
 - Configure CPU Speed to 7MHz.
 - When BIOS starts, pulse ESC to jump checks.
 - And pulse A to boot from HDD.
-
 
 ### Bios
 
