@@ -16,7 +16,7 @@
 
 ### Tandy-1000
 
-**Instrucciones rápidas para configurar el core de PC-XT como Tandy 1000 (MiSTer)**
+**Instrucciones rápidas para configurar el core de PC-XT como Tandy 1000**
 
 * Descargar las BIOS necesarias y colocarlas en el directorio **game/PCXT** correspondiente.  
 * Entrar en el menú de _**System & BIOS**_ y elegir _**Model Tandy 1000**_  
