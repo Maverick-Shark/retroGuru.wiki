@@ -96,6 +96,7 @@
 - [Shaeon](https://github.com/shaeon)
 - [Gyurco](https://github.com/gyurco)
 - [ManuFerHi](https://github.com/ManuFerHi)
+- [Kyp (Ricardo)](https://github.com/kyp069)
 
 ## Other Developers
 * [Spark (Aitor)](https://github.com/spark2k06/)
@@ -201,7 +202,6 @@
 * [De0-Nano w/ PSP Screen](https://telegra.ph/DE0-Nano-PSP-Screen-05-18)
 
 ## Analogue Pocket
-
 * [Pocket Updater](https://github.com/RetroDriven/Pocket_Updater)
 * [Pocket Updater Utility](https://github.com/mattpannella/pocket-updater-utility)
 * [Pocket Sync](https://github.com/neil-morrison44/pocket-sync)
