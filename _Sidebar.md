@@ -84,7 +84,27 @@
 
 ## RW-FPGA-devel-Team
 * [RW-FPGA-devel-Team](https://github.com/RW-FPGA-devel-Team)
-* [Neurorulez](https://github.com/neurorulez)
+* [BigMiST](https://github.com/bigmist)
+
+- [Rampa](https://github.com/rampa069)
+- [RetroCrypta (Ron)](https://github.com/retrocrypta)
+- [Teiram (Manuel)](https://github.com/teiram)
+- [Benitoss (Fer)](https://github.com/benitoss)
+- [Neurorulez](https://github.com/neurorulez)
+- [Ingloriond](https://github.com/ingloriond)
+- [Somhi](https://github.com/somhi)
+- [Shaeon](https://github.com/shaeon)
+- [Gyurco](https://github.com/gyurco)
+- [ManuFerHi](https://github.com/ManuFerHi)
+
+## Other Developers
+* [Spark (Aitor)](https://github.com/spark2k06/)
+
+- [MicroJack (ZXTres)](https://github.com/ZXMicroJack)
+- [Robinson](https://github.com/robinsonb5)
+
+* [Xolod79 (Alexander)](https://github.com/xolod79)
+* [Forth32 (dvk-fpga)](https://github.com/forth32)
 
 ## MiST
 * [Cores](https://github.com/mist-devel/mist-binaries/tree/master/cores)
