@@ -1,4 +1,4 @@
-## 15 KHz
+## 15 kHz Compatible Monitors List
 * [Appiah's comprehensive 15KHz monitors list of caveat emptor](https://eab.abime.net/showthread.php?t=85693)
   * [Amibay list thread](http://www.amibay.com/showthread.php?78792-Amiga-VIDEO-VGA-Adapters-amp-Cables-DELUXE-real-23pin-conns)  
   * [Amiga.org thread](http://www.amiga.org/forums/showthread.php?t=71775)  
