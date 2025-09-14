@@ -17,6 +17,7 @@
 - [MSX](https://github.com/Maverick-Shark/retro/wiki/MSX)
 
 * [Adam-Coleco](https://github.com/Maverick-Shark/retroGuru/wiki/ADAM)
+* [Amiga](https://github.com/Maverick-Shark/retroGuru/wiki/Amiga)
 * [Amstrad CPC](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90CPC)
 * [Amstrad PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
 * [Apple //e](https://github.com/Maverick-Shark/retro/wiki/Apple%E2%80%90IIe)
