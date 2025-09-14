@@ -1,4 +1,12 @@
-##
+## 15 KHz
+* [Appiah's comprehensive 15KHz monitors list of caveat emptor](https://eab.abime.net/showthread.php?t=85693)
+  * [Amibay list thread](http://www.amibay.com/showthread.php?78792-Amiga-VIDEO-VGA-Adapters-amp-Cables-DELUXE-real-23pin-conns)  
+  * [Amiga.org thread](http://www.amiga.org/forums/showthread.php?t=71775)  
+  * [Amigaworld.net thread](http://amigaworld.net/modules/newbb/viewtopic.php?topic_id=35380&forum=25)  
+  * [Atari Wiki (courtesy of demolition)](http://www.atari-wiki.com/index.php/Flat_Panel_Displays)  
+  * [EAB thread](http://eab.abime.net/showthread.php?t=80217)  
+  * [Retropix list](http://www.retropix.com.br/lista-de-monitores-que-aceitam-15khz/)  
+  * [Wikidot list](http://15khz.wikidot.com/)  
 
 ## ADF
 * [UnRenamed Files](https://archive.org/details/unrenamed-files-commodore-amiga)
