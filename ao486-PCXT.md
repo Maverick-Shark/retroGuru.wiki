@@ -81,8 +81,14 @@ https://www.youtube.com/watch?v=ilEZB5pY0VI
 
 ### Commodore PC BIOS
 
+* PC-1
+https://theretroweb.com/motherboards/s/commodore-pc-1-part-380074
+
 * PC-10
-https://www.zimmers.net/anonftp/pub/cbm-pc/firmware/pc10/index.html
+https://oldcomputer.info/pc/commodore20/index.htm  
+
+https://www.zimmers.net/anonftp/pub/cbm-pc/firmware/pc10/index.html  
+https://oldcomputer.info/keep/c/museum/pc/Commodore_PC  
 
 * 64Kb ROM
 ```
@@ -93,6 +99,9 @@ copy /y /b cbm-pc10c-v441.bin+cbm-pc10c-v441.bin cbm-pc10c-v441_64k.rom
 Press Ctrl+Alt+Esc before you get the ‘Starting MS-DOS…’ prompt, but after the memory test (if any).
 
 
-## Commodore PC Sotware
-
+## Commodore PC Software
 https://www.zimmers.net/anonftp/pub/cbm-pc/software/index.html
+
+## 8-bit IDE-XT Hard Drives Demystified (Tandy-1000)
+https://www.youtube.com/watch?v=3rgaJqYOPSg  
+All about the 8-bit IDE-XT (a.k.a. XTA) hard drives and interface cards that are often unknown among vintage computer enthusiasts, or dismissed as rare, proprietary, and unreliable.
