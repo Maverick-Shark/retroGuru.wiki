@@ -75,3 +75,24 @@ https://www.youtube.com/watch?v=ilEZB5pY0VI
 * XTIDE Binaries: https://xtideuniversalbios.org/binaries/
 * XTIDE Wiki: https://www.lo-tech.co.uk/wiki/XTIDE_Universal_BIOS
 * XTIDE Help: https://minuszerodegrees.net/xtide/XUB/XUB.htm
+
+### GlaBIOS
+
+
+### Commodore PC BIOS
+
+* PC-10
+https://www.zimmers.net/anonftp/pub/cbm-pc/firmware/pc10/index.html
+
+* 64Kb ROM
+```
+copy /y /b cbm-pc10c-v441.bin+cbm-pc10c-v441.bin cbm-pc10c-v441_64k.rom
+```
+
+* How to enter BIOS Setup (Commodore PC)
+Press Ctrl+Alt+Esc before you get the ‘Starting MS-DOS…’ prompt, but after the memory test (if any).
+
+
+## Commodore PC Sotware
+
+https://www.zimmers.net/anonftp/pub/cbm-pc/software/index.html
