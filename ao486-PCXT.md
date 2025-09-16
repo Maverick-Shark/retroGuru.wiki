@@ -5,7 +5,8 @@
 * [ao486 MiSTer w/ opl3 by @gtaylormb](https://github.com/gtaylormb/ao486_MiSTer)
 * [ao486 MiSTer w/ GUS by @xolod79](https://github.com/xolod79/ao486_MiSTer)
 
-- [PC-XT](https://github.com/MiSTer-devel/PCXT_MiSTer)
+- [PCXT](https://github.com/MiSTer-devel/PCXT_MiSTer)
+- [PCXT (by @spark2k06)](https://github.com/spark2k06/PCXT_MiSTer)
 
 ## PCXT
 
