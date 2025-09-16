@@ -58,7 +58,7 @@
 
 - [IBM PS1 2011 (ROM patched for XTIDE)](https://ps1stuff.wordpress.com/download/downloads-for-type-2011/)
 
-* [GLaBIOS](https://github.com/640-KB/GLaBIOS)
+* **[GLaBIOS](https://github.com/640-KB/GLaBIOS)**
 
 - [Tandy BIOS (v2 has DOS v2.11 in ROM)](http://retrograde.inf.ua/index2.htm)
 
@@ -78,8 +78,10 @@ https://www.youtube.com/watch?v=ilEZB5pY0VI
 * XTIDE Wiki: https://www.lo-tech.co.uk/wiki/XTIDE_Universal_BIOS
 * XTIDE Help: https://minuszerodegrees.net/xtide/XUB/XUB.htm
 
-### GlaBIOS
+## Commodore PC
 
+* PC 8088 Information
+http://ftp.zimmers.net/anonftp/pub/cbm-pc/documents/PC-8088-Information.txt
 
 ### Commodore PC BIOS
 
@@ -105,5 +107,12 @@ Press Ctrl+Alt+Esc before you get the ‘Starting MS-DOS…’ prompt, but after
 https://www.zimmers.net/anonftp/pub/cbm-pc/software/index.html
 
 ## 8-bit IDE-XT Hard Drives Demystified (Tandy-1000)
-https://www.youtube.com/watch?v=3rgaJqYOPSg  
-All about the 8-bit IDE-XT (a.k.a. XTA) hard drives and interface cards that are often unknown among vintage computer enthusiasts, or dismissed as rare, proprietary, and unreliable.
+
+* [ Commodore PC boot (Youtube)](https://www.youtube.com/watch?v=3rgaJqYOPSg)
+
+* All about the 8-bit IDE-XT (a.k.a. XTA) hard drives and interface cards that are often unknown among vintage computer enthusiasts, or dismissed as rare, proprietary, and unreliable.
+
+## 86Box Emu
+
+* [Support for the Commodore PC 10/20-III line](https://github.com/86Box/86Box/issues/3348#top)
+* [Support for the Commodore PC 10/20-III line (maybe Colt/PC-1 too)](https://github.com/86Box/86Box/discussions/3360)
