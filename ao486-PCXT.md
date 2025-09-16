@@ -7,6 +7,7 @@
 
 - [PCXT](https://github.com/MiSTer-devel/PCXT_MiSTer)
 - [PCXT (by @spark2k06)](https://github.com/spark2k06/PCXT_MiSTer)
+- [PCXT DeMiSTify (by @somhi)](https://github.com/somhi/PCXT_DeMiSTify)
 
 ## PCXT
 
