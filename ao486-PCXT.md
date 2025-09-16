@@ -11,6 +11,9 @@
 
 ## PCXT
 
+### MiSTer PCXT Forum
+* [MiSTer PCXT Forum](https://misterfpga.org/viewtopic.php?p=53751#p53751)
+
 ### CP/M-86 
 
 * Attach cpm86_8Mb.vhd file to IDE 0-0
