@@ -105,7 +105,6 @@ copy /y /b cbm-pc10c-v441.bin+cbm-pc10c-v441.bin cbm-pc10c-v441_64k.rom
 * How to enter BIOS Setup (Commodore PC)
 Press Ctrl+Alt+Esc before you get the ‘Starting MS-DOS…’ prompt, but after the memory test (if any).
 
-
 ## Commodore PC Software
 https://www.zimmers.net/anonftp/pub/cbm-pc/software/index.html
 
@@ -119,3 +118,43 @@ https://www.zimmers.net/anonftp/pub/cbm-pc/software/index.html
 
 * [Support for the Commodore PC 10/20-III line](https://github.com/86Box/86Box/issues/3348#top)
 * [Support for the Commodore PC 10/20-III line (maybe Colt/PC-1 too)](https://github.com/86Box/86Box/discussions/3360)
+
+## Poseidon board
+
+set_location_assignment PIN_AE5 -to RX_UART  
+set_location_assignment PIN_AF4 -to TX_UART  
+
+### Pines Tx y Rx
+
+**Pines correctos para conector 4 pines:**
+```
+Rx PIN_C5
+Tx PIN_B2
+```
+
+**Rampa cores:**
+
+TX1,RX1 -> 4 pines port!!  
+TX,RX y TX2,RX2 -> Expansion port!!  
+
+* UART
+uart_tx -> D1  
+uart_rx -> A3  
+```
+set_location_assignment PIN_D1 -to BUS_TX
+set_location_assignment PIN_A3 -to BUS_RX
+set_location_assignment PIN_B2 -to BUS_TX2
+set_location_assignment PIN_C5 -to BUS_RX2
+```
+
+|BUS|PIN|
+|---|---|
+|BUS_TX|PIN_D1|
+|BUS_RX|PIN_A3|
+|BUS_TX1|PIN_AF4|
+|BUS_RX1|PIN_AE5|
+|BUS_TX2|PIN_B2|
+|BUS_RX2|PIN_C55|
+ 
+<img width="729" height="824" alt="image" src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" />
+
