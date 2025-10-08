@@ -8,4 +8,6 @@
 [Next186 (by @Somhic)](https://github.com/somhi/Next186)  
 [Next186 for DECAfpga](https://github.com/DECAfpga/Next186)  
 
+[Next186lite (by @spark2k06)](https://github.com/spark2k06/next186lite_graphics_gremlin)  
+
 [Next186 (by @Basman74](https://github.com/Basman74/Next186)  
