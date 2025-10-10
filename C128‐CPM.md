@@ -111,7 +111,9 @@ B> turbo
 B> mktris
 ```
 
-LINK: [Forum: Tetris in Turbo Pascal (DE)](https://forum.classic-computing.de/forum/index.php?thread/28442-tetris-in-turbo-pascal/)
+Links:  
+-[Forum: Tetris in Turbo Pascal (DE)](https://forum.classic-computing.de/forum/index.php?thread/28442-tetris-in-turbo-pascal/)  
+-[CPM - Tetris clone in Turbo Pascal 3.0](https://c64retr.blogspot.com/2016/09/cpm-tetris-clone-in-turbo-pascal-30.html)  
 
 #### Running WordStar
 
