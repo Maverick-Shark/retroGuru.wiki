@@ -9,6 +9,20 @@
   <img src="https://github.com/Maverick-Shark/retro/assets/10196716/8cf49a51-aa42-4e98-933a-919d9baf11c5" width="750" title="Keyboard">
 </p>
 
+* <kbd>Print Screen</kbd> - <kbd>Display 40/80</kbd>
+
+### CP/M Disks
+
+[CPMFAST](https://csoren.github.io/c128cpm/releases/CPMFAST.html)  
+[CPMFAST cpmfast.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpmfast.d71)  
+[CPMFAST cpm+128.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpm%2B128.d71)  
+
+[ZPM3 BootDisk V6.2b for 16M REU](https://csdb.dk/release/?id=171699)  
+
+[Running CP/M on the C128 (by Celso M.)](https://celso.io/posts/2024/03/03/c128-cpm/)
+
+[CPMUTools (for Ultimate II+ cartridge)](https://github.com/xahmol/CPMUTools)
+
 ### CP/M
 
 * Copy files, **PIP**.com  
@@ -76,6 +90,10 @@ Now I need CP/M software to play with and I need to build CP/M disk images with 
 
 1. Attach [cpm3.0.622-5002336.d81](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/cpm3.0.622-5002336.d81.gz) as drive 8 (A: on CP/M).  
 2. Attach Turbo Pascal 3.0 (from [TP_301A.ZIP](http://www.retroarchive.org/cpm/lang/TP_301A.ZIP), you will need [ctools](https://github.com/mist64/ctools) to create .d71 file) as drive 9 (B: on CP/M).  
+```sh
+$ ./cformat -2 tp_301a.d71
+$ ./ctools tp_301a.d71 p ~/Downloads/TP_301A/*
+```
 3. And boot CP/M3.0  [cpm3.0.622-5002336.d81](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/cpm3.0.622-5002336.d81.gz) in 80 col mode.  
 4. Download **mktris** source code for Turbo Pascal 3.0 under CP/M (Commodore 128) from https://github.com/makarcz/mktetr_tp3.  
 5. Append the download files (.pas) to .d71 file (where Turbo Pascal 3.0 for CP/M is) using the ctools.  
@@ -92,6 +110,8 @@ B> turbo
 ```sh
 B> mktris
 ```
+
+LINK: [Forum: Tetris in Turbo Pascal (DE)](https://forum.classic-computing.de/forum/index.php?thread/28442-tetris-in-turbo-pascal/)
 
 #### Running WordStar
 
@@ -162,14 +182,13 @@ Copy file to printer: C> PIP LST:=A:LETTER.TXT
 ```
 
 #### CP/M Games
-Even though CP/M was mostly known for productivity and business software, several game titles were also published.
+Even though CP/M was mostly known for productivity and business software, several game titles were also published.  
 
-Here’s MyChess drawing a chess board in ASCII using terminal sequences.
+Here’s MyChess drawing a chess board in ASCII using terminal sequences.  
 
+Of course you could run [Infocom text adventures](https://en.wikipedia.org/wiki/Classic_Text_Adventure_Masterpieces_of_Infocom). Here’s Zork1.  
 
-Of course you could run [Infocom text adventures](https://en.wikipedia.org/wiki/Classic_Text_Adventure_Masterpieces_of_Infocom). Here’s Zork1.
-
-[Blue Bastards from Outer Space](https://csdb.dk/release/?id=172060) is more “recent,” from 1999. It was coded in Turbo Pascal and shows off the C128’s VDC chip and sound capabilities from CP/M.
+[Blue Bastards from Outer Space](https://csdb.dk/release/?id=172060) is more “recent,” from 1999. It was coded in Turbo Pascal and shows off the C128’s VDC chip and sound capabilities from CP/M.  
 
 #### Easter Egg
 The C128 had a [few easter eggs](https://www.c64-wiki.de/wiki/Easteregg#C128). In CP/M you can trigger one where the authors are shown from some hidden data in the Z80 ROM by typing the following sequence and pressing return:
