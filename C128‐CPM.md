@@ -11,17 +11,32 @@
 
 * <kbd>Print Screen</kbd> - <kbd>Display 40/80</kbd>
 
-### CP/M Disks
 
-[CPMFAST](https://csoren.github.io/c128cpm/releases/CPMFAST.html)  
-[CPMFAST cpmfast.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpmfast.d71)  
-[CPMFAST cpm+128.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpm%2B128.d71)  
+### CP/M files (Disks)
 
-[ZPM3 BootDisk V6.2b for 16M REU](https://csdb.dk/release/?id=171699)  
+* **Commodore ZPM System** [Boot image of CP/M 3.0 + ZPM3 for C128](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/Commodore_ZPM_System.d81.gz) (Commodore_ZPM_System.d81)
 
-[Running CP/M on the C128 (by Celso M.)](https://celso.io/posts/2024/03/03/c128-cpm/)
+- https://github.com/csoren/c128cpm/tree/develop/releases
+- [http://www.zimmers.net/anonftp/pub/cbm/demodisks/c128/index.html](http://www.zimmers.net/anonftp/pub/cbm/demodisks/c128/index.html)
+- **A speed-improved and generally-fixed (also Y2K fixed) CP/M distribution for the C128** [Double-Sided version: .d71](http://www.commodore.ca/manuals/funet/cpm/sys/c128/system/cpmfast.zip)
 
-[CPMUTools (for Ultimate II+ cartridge)](https://github.com/xahmol/CPMUTools)
+* **C128 CP/M boot disk version 28 May 87**: [28may87-1.d64.gz](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/28may87-1.d64.gz) & [28may87-2.d64.gz](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/28may87-2.d64.gz)
+
+       Side 1 is the boot disk itself and side 2 has other system utilities.
+       In side 2 there is also a file named ZPM+.SYS which is CPM+.SYS with ZPM3 installed.
+       You have just to rename it to CPM+.SYS and replace the original one.
+       Get the zpm3n10.pma file for knowing more about ZPM3.
+       These disks are quite different from the ones shipped by Commodore.
+
+* [CPMFAST](https://csoren.github.io/c128cpm/releases/CPMFAST.html)  
+* [CPMFAST cpmfast.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpmfast.d71)  
+* [CPMFAST cpm+128.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpm%2B128.d71)  
+
+* [ZPM3 BootDisk V6.2b for 16M REU](https://csdb.dk/release/?id=171699)  
+
+* [Running CP/M on the C128 (by Celso M.)](https://celso.io/posts/2024/03/03/c128-cpm/)
+
+* [CPMUTools (for Ultimate II+ cartridge)](https://github.com/xahmol/CPMUTools)
 
 ### CP/M
 
@@ -40,21 +55,6 @@ Copy files between peripherals whilst performing optional conversion.
 
        ERASE A:FILE.COM
 
-
-### CP/M files
-* **Commodore ZPM System** [Boot image of CP/M 3.0 + ZPM3 for C128](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/Commodore_ZPM_System.d81.gz) (Commodore_ZPM_System.d81)
-
-- https://github.com/csoren/c128cpm/tree/develop/releases
-- [http://www.zimmers.net/anonftp/pub/cbm/demodisks/c128/index.html](http://www.zimmers.net/anonftp/pub/cbm/demodisks/c128/index.html)
-- **A speed-improved and generally-fixed (also Y2K fixed) CP/M distribution for the C128** [Double-Sided version: .d71](http://www.commodore.ca/manuals/funet/cpm/sys/c128/system/cpmfast.zip)
-
-* **C128 CP/M boot disk version 28 May 87**: [28may87-1.d64.gz](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/28may87-1.d64.gz) & [28may87-2.d64.gz](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/28may87-2.d64.gz)
-
-       Side 1 is the boot disk itself and side 2 has other system utilities.
-       In side 2 there is also a file named ZPM+.SYS which is CPM+.SYS with ZPM3 installed.
-       You have just to rename it to CPM+.SYS and replace the original one.
-       Get the zpm3n10.pma file for knowing more about ZPM3.
-       These disks are quite different from the ones shipped by Commodore.
 
 ### Running CP/M on the C128
 **Source:** https://celso.io/posts/2024/03/03/c128-cpm/
