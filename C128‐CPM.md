@@ -32,12 +32,12 @@
 - [Running CP/M on the C128 (by Celso M.)](https://celso.io/posts/2024/03/03/c128-cpm/)
 - [ZPM3 BootDisk V6.2b for 16M REU](https://csdb.dk/release/?id=171699)  
 - **c128cpm (CPMFAST)** [CPMFAST](https://csoren.github.io/c128cpm/releases/CPMFAST.html):  [cpmfast.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpmfast.d71),  [cpm+128.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpm%2B128.d71)  
-```
-src\cformat -1 cpmfast.d71
-src\ctools cpmfast.d71 p src\cpm#.sys
-src\ctools cpmfast.d71 r cpm#.sys cpm+.sys
-src\ctools cpmfast.d71 p src\ccp.com
-```
+
+       src\cformat -1 cpmfast.d71
+       src\ctools cpmfast.d71 p src\cpm#.sys
+       src\ctools cpmfast.d71 r cpm#.sys cpm+.sys
+       src\ctools cpmfast.d71 p src\ccp.com
+
 
 * [CPMUTools (for Ultimate II+ cartridge)](https://github.com/xahmol/CPMUTools)
 
@@ -93,26 +93,26 @@ Now I need CP/M software to play with and I need to build CP/M disk images with 
 
 1. Attach [cpm3.0.622-5002336.d81](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/cpm3.0.622-5002336.d81.gz) as drive 8 (A: on CP/M).  
 2. Attach Turbo Pascal 3.0 (from [TP_301A.ZIP](http://www.retroarchive.org/cpm/lang/TP_301A.ZIP), you will need [ctools](https://github.com/mist64/ctools) to create .d71 file) as drive 9 (B: on CP/M).  
-```sh
-$ ./cformat -2 tp_301a.d71
-$ ./ctools tp_301a.d71 p ~/Downloads/TP_301A/*
-```
+
+       $ ./cformat -2 tp_301a.d71
+       $ ./ctools tp_301a.d71 p ~/Downloads/TP_301A/*
+
 3. And boot CP/M3.0  [cpm3.0.622-5002336.d81](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/cpm3.0.622-5002336.d81.gz) in 80 col mode.  
 4. Download **mktris** source code for Turbo Pascal 3.0 under CP/M (Commodore 128) from https://github.com/makarcz/mktetr_tp3.  
 5. Append the download files (.pas) to .d71 file (where Turbo Pascal 3.0 for CP/M is) using the ctools.  
 6. Run Turbo Pascal:  
-```sh
-A> B:
-B> turbo
-```
-7. In compiler Options, select compile -> Com-file.  
+
+       A> B:  
+       B> turbo
+
+7. In compiler: **Options**, select **compile** -> **Com-file**.  
 8. Add as Main file: MKTRIS.PAS.  
 9. Add as Work file: MKTET01.PAS.  
 10. And Compile it...
-11. Finally, run the game:
-```sh
-B> mktris
-```
+11. Finally, run the game:  
+
+        B> mktris  
+
 
 Links:  
 -[Forum: Tetris in Turbo Pascal (DE)](https://forum.classic-computing.de/forum/index.php?thread/28442-tetris-in-turbo-pascal/)  
@@ -249,8 +249,7 @@ NOTE: Down use v0.4a (it fails under g++ v4.8 and up).
 $ make install
 ```
 
-**CTools
-**
+**CTools**
 
 The file below contains some DOS and LINUX tools that can help you in processing Commodore CP/M disk images, including adding or extracting CP/M files from the CP/M .D64 image file:
 
