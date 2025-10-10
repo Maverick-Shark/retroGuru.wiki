@@ -28,9 +28,7 @@
        Get the zpm3n10.pma file for knowing more about ZPM3.
        These disks are quite different from the ones shipped by Commodore.
 
-* [CPMFAST](https://csoren.github.io/c128cpm/releases/CPMFAST.html)  
-* [CPMFAST cpmfast.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpmfast.d71)  
-* [CPMFAST cpm+128.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpm%2B128.d71)  
+* **CPMFAST** [CPMFAST](https://csoren.github.io/c128cpm/releases/CPMFAST.html):  [cpmfast.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpmfast.d71),  [cpm+128.d71](https://github.com/csoren/c128cpm/blob/develop/releases/cpm%2B128.d71)  
 
 * [ZPM3 BootDisk V6.2b for 16M REU](https://csdb.dk/release/?id=171699)  
 
