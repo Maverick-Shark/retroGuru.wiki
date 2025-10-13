@@ -1,4 +1,9 @@
 
+###
+
+Forum - https://forum.vcfed.org/index.php?forums/pcs-and-clones-xt-and-early-at-class-machines.34/  
+Boot Commodore PC10-III, PC/XT clone - https://www.youtube.com/watch?v=Hxv3HAnXr4k  
+
 ### [Commodore PC-10 Details](https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php)
 
 ### Specifications
