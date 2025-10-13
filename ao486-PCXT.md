@@ -92,10 +92,10 @@ http://ftp.zimmers.net/anonftp/pub/cbm-pc/documents/PC-8088-Information.txt
 https://theretroweb.com/motherboards/s/commodore-pc-1-part-380074
 
 * PC-10
-https://oldcomputer.info/pc/commodore20/index.htm  
+   * https://oldcomputer.info/pc/commodore20/index.htm  
 
-https://www.zimmers.net/anonftp/pub/cbm-pc/firmware/pc10/index.html  
-https://oldcomputer.info/keep/c/museum/pc/Commodore_PC  
+   * https://www.zimmers.net/anonftp/pub/cbm-pc/firmware/pc10/index.html  
+   * https://oldcomputer.info/keep/c/museum/pc/Commodore_PC  
 
 * 64Kb ROM
 ```
@@ -105,16 +105,19 @@ copy /y /b cbm-pc10c-v441.bin+cbm-pc10c-v441.bin cbm-pc10c-v441_64k.rom
 * How to enter BIOS Setup (Commodore PC)
 Press Ctrl+Alt+Esc before you get the ‘Starting MS-DOS…’ prompt, but after the memory test (if any).
 
-## Commodore PC Software
-https://www.zimmers.net/anonftp/pub/cbm-pc/software/index.html
+### Commodore PC Software
+[CBM PC Software (Zimmers)](https://www.zimmers.net/anonftp/pub/cbm-pc/software/index.html)
 
-## 8-bit IDE-XT Hard Drives Demystified (Tandy-1000)
+### Multi-Floppy BIOS - Floppy Disk Controllers (FDCs)
+[Multi-Floppy BIOS](https://github.com/virtualxt/pcxtbios/tree/master/images/floppy)
+
+### 8-bit IDE-XT Hard Drives Demystified (Tandy-1000)
 
 * [ Commodore PC boot (Youtube)](https://www.youtube.com/watch?v=3rgaJqYOPSg)
 
 * All about the 8-bit IDE-XT (a.k.a. XTA) hard drives and interface cards that are often unknown among vintage computer enthusiasts, or dismissed as rare, proprietary, and unreliable.
 
-## 86Box Emu
+### 86Box Emu
 
 * [Support for the Commodore PC 10/20-III line](https://github.com/86Box/86Box/issues/3348#top)
 * [Support for the Commodore PC 10/20-III line (maybe Colt/PC-1 too)](https://github.com/86Box/86Box/discussions/3360)
