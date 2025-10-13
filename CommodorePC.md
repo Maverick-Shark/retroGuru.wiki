@@ -216,3 +216,67 @@ The pinout is as follows, looking down on the motherboard:
 * 4 GROUND  
 * 5 GROUND  
 * 6 +5V  
+
+## Create a hdd image and install MsDOS
+* xt-cf instllation:: https://www.valoroso.it/en/xt-cf-lite-v4-1-installation-test/  
+* Assembler: https://minuszerodegrees.net/ibm_xebec/ibm_xebec_llf_debug.htm  
+* Create large files: https://stackoverflow.com/questions/982659/quickly-create-large-file-on-a-windows-system  
+* int 13h: https://es.wikipedia.org/wiki/Int_13h
+
+**Erase MBR**
+```
+A> debug
+-f cs:1000 1200 00
+-a 100
+xxxx:0100 mov ah,00
+xxxx:0102 mov dl,80
+xxxx:0104 int 13
+xxxx:0106 mov ax,0301
+xxxx:0109 mov bx,1000
+xxxx:010C mov cx,0001
+xxxx:010F mov dx,0080
+xxxx:0112 int 13
+xxxx:0114 int 3
+xxxx:0115              <-------- just press ENTER at this line
+-g=100
+```
+  
+Next, let's check that the MBR has actually been deleted. Staying in DEBUG, type:  
+  
+```
+-a 80
+xxxx:0080 mov ah,02
+xxxx:0082 mov dl,80
+xxxx:0084 mov dh,00
+xxxx:0086 mov cx,0001
+xxxx:0089 mov al,01
+xxxx:008B mov bx,0100
+xxxx:008E int 13
+xxxx:0090 int 3
+xxxx:0091               <-------- just press ENTER at this line
+-g=80
+```
+A copy of the MBR is now present in RAM. The MBR is 512 bytes, so now let's view all these 512 bytes and verify that they are all at 00.  
+  
+Still in DEBUG, at the prompt with the dash, we type:
+```
+-d 0100 01FF
+```
+The system displays the first 256 bytes of the MBR. Let's check that they are all at 00.  
+  
+In DEBUG, at the prompt with the dash, we type:  
+```
+-d 0200 02FF
+```
+The system now displays the next 256 bytes of the MBR. Even now, let's check that they are all at 00.  
+  
+If everything is ok, you should have verified that all 512 bytes of the MBR are now at 0, as you can also see in the video accompanying this article. Now we can press Q to exit DEBUG and return to the MSDOS command prompt.  
+  
+We use the FDISK command to create a new MSDOS partition:  
+```
+A> fdisk
+```
+And after reboot:  
+```
+A> format c: /s
+```
