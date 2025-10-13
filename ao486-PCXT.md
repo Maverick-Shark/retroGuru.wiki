@@ -89,6 +89,8 @@ https://www.youtube.com/watch?v=ilEZB5pY0VI
 * [Multi-Floppy BIOS Extension by Sergey Kiselev](https://github.com/skiselev/floppy_bios)
 * [Multi-Floppy BIOS (v2.2)](https://github.com/virtualxt/pcxtbios/tree/master/images/floppy)
 
+- [Sergey's Projects (8088 BIOS & Multi-Floppy BIOS Extension)](https://www.malinov.com/sergeys-projects/)  
+
 ## Commodore PC
 
 * PC 8088 Information
