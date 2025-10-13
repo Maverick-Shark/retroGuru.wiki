@@ -81,6 +81,10 @@ https://www.youtube.com/watch?v=ilEZB5pY0VI
 * XTIDE Wiki: https://www.lo-tech.co.uk/wiki/XTIDE_Universal_BIOS
 * XTIDE Help: https://minuszerodegrees.net/xtide/XUB/XUB.htm
 
+## Multi-Floppy BIOS - Floppy Disk Controllers (FDCs)
+* [Multi-Floppy BIOS Extension by Sergey Kiselev](https://github.com/skiselev/floppy_bios)
+* [Multi-Floppy BIOS (v2.2)](https://github.com/virtualxt/pcxtbios/tree/master/images/floppy)
+
 ## Commodore PC
 
 * PC 8088 Information
@@ -108,10 +112,7 @@ Press Ctrl+Alt+Esc before you get the ‘Starting MS-DOS…’ prompt, but after
 ### Commodore PC Software
 [CBM PC Software (Zimmers)](https://www.zimmers.net/anonftp/pub/cbm-pc/software/index.html)
 
-### Multi-Floppy BIOS - Floppy Disk Controllers (FDCs)
-[Multi-Floppy BIOS](https://github.com/virtualxt/pcxtbios/tree/master/images/floppy)
-
-### 8-bit IDE-XT Hard Drives Demystified (Tandy-1000)
+## 8-bit IDE-XT Hard Drives Demystified (Tandy-1000)
 
 * [ Commodore PC boot (Youtube)](https://www.youtube.com/watch?v=3rgaJqYOPSg)
 
