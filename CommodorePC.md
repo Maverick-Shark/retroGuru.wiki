@@ -237,7 +237,7 @@ c:\> fsutil file createnew hdd32.img 31940608      <-- or 31885312
 ```
 
 **Boot from DOS321 disk boot system**
-* You could use **cbm_dos321.img** from [Zimmers](https://www.zimmers.net/anonftp/pub/cbm-pc/ALLFILES.html)
+* You could use **cbm_dos321.img** from [Zimmers](https://www.zimmers.net/anonftp/pub/cbm-pc/ALLFILES.html) or [WinWorldPC](https://winworldpc.com/product/ms-dos/321)
 
 **Erase MBR**
 ```
