@@ -5,6 +5,9 @@
 
 * HDD:    hdd32_dos330.vhd  
 
+## PC20-III Emulator
+Link - https://github.com/kobolt/pc20iii  
+
 ## Commodore PC10-III
 
 ### Info
