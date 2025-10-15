@@ -1,10 +1,17 @@
 
-###
+## PC-XT Core (PC10-III)
+- BIOS:    cbm-pc10c-bios-v4.36-wdide_64k.rom  
+- XT-IDE:  ide_xt_v200-b1.rom
+
+* HDD:    hdd32_dos330.vhd  
+
+## Commodore PC10-III
+
+### Info
+Link - https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php  
 
 Forum - https://forum.vcfed.org/index.php?forums/pcs-and-clones-xt-and-early-at-class-machines.34/  
 Boot Commodore PC10-III, PC/XT clone - https://www.youtube.com/watch?v=Hxv3HAnXr4k  
-
-### [Commodore PC-10 Details](https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php)
 
 ### Specifications
 
@@ -217,11 +224,20 @@ The pinout is as follows, looking down on the motherboard:
 * 5 GROUND  
 * 6 +5V  
 
-## Create a hdd image and install MsDOS
+## Create a HDD image and install MsDOS
+
 * xt-cf instllation:: https://www.valoroso.it/en/xt-cf-lite-v4-1-installation-test/  
 * Assembler: https://minuszerodegrees.net/ibm_xebec/ibm_xebec_llf_debug.htm  
 * Create large files: https://stackoverflow.com/questions/982659/quickly-create-large-file-on-a-windows-system  
 * int 13h: https://es.wikipedia.org/wiki/Int_13h
+
+**Create HDD image (Win11 - PowerShell)**
+```sh
+c:\> fsutil file createnew hdd32.img 31940608      <-- or 31885312
+```
+
+**Boot from DOS321 disk boot system**
+* You could use **cbm_dos321.img** from [Zimmers](https://www.zimmers.net/anonftp/pub/cbm-pc/ALLFILES.html)
 
 **Erase MBR**
 ```
