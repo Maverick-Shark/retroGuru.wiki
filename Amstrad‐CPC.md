@@ -10,6 +10,8 @@
 * Amstrad DeMistified - https://github.com/DeMistified/Amstrad_MiST
 * Amstrad Mist (@delgrom) - https://github.com/delgrom/Amstrad_MiST
 
+- [MiSTer Forum (Dandanator)](https://misterfpga.org/viewtopic.php?t=383&start=150)
+
 ### Dandanator
 * [Dandare](http://www.dandare.es/Proyectos_Dandare/Downloads_EN.html)
 * [Repositorio de ROMs](https://auamstrad.es/software/coleccion-de-roms-para-dandanator-y-des/#Repositorio_de_ROMs_para_Dandanator_o_DES)
