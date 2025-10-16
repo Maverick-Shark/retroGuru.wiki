@@ -28,6 +28,10 @@ get_rtc tool (pc-xt core) - https://github.com/MiSTer-devel/PCXT_MiSTer/tree/mai
 
 I/O Port setails - http://www.techhelpmanual.com/893-i_o_port_detail.html  
   
+GitHub Wilco 2009 - https://github.com/wilco2009/RTC_micro8088  
+GitHUb GLaTICK (GLaBIOS) - https://github.com/640-KB/GLaTICK  
+  
+
 ### Specifications
 
 * CPU: Intel 8088-1 running at 4.77MHz (Standard), 7.16Mhz (Turbo), or 9.54MHz (Double)
