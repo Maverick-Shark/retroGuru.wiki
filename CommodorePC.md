@@ -17,6 +17,8 @@ Viric PC10-III Old Software - https://viric.name/oldcomps/old_software.html#Prog
 Forum (PET and CBM) - https://forum.vcfed.org/index.php?forums/pet/  
 Forum - https://forum.vcfed.org/index.php?forums/pcs-and-clones-xt-and-early-at-class-machines.34/  
 Boot Commodore PC10-III, PC/XT clone - https://www.youtube.com/watch?v=Hxv3HAnXr4k  
+
+IBM PC - http://www.baltissen.org/newhtm/ibmpc.htm (Info: BIOS disassembled)
   
 RTC Port (02c0h) - https://viric.name/oldcomps/commodore_pc10-3.html (Viric PC10-III)  
 msm6242b tool - https://www.minuszerodegrees.net/rtc/rtc.htm (RTC chip -  MSM6242, at I/O ports 2C0h through 2CFh)  
