@@ -31,6 +31,7 @@ I/O Port setails - http://www.techhelpmanual.com/893-i_o_port_detail.html
 GitHub Wilco 2009 - https://github.com/wilco2009/RTC_micro8088  
 GitHUb GLaTICK (GLaBIOS) - https://github.com/640-KB/GLaTICK  
   
+IBM PC XT 5160 RTC - https://www.minuszerodegrees.net/5160/ds1216e/ds1216e.htm  
 
 ### Specifications
 
