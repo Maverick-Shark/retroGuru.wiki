@@ -1,4 +1,3 @@
-
 ### Cores
 
 * [ao486 MiSTer](https://github.com/MiSTer-devel/ao486_MiSTer)
@@ -8,6 +7,19 @@
 - [PCXT](https://github.com/MiSTer-devel/PCXT_MiSTer)
 - [PCXT (by @spark2k06)](https://github.com/spark2k06/PCXT_MiSTer)
 - [PCXT DeMiSTify (by @somhi)](https://github.com/somhi/PCXT_DeMiSTify)
+
+## ao486
+
+### Gravis Sound (GUS)
+* [MiSTer FPGA Forum Topic](https://misterfpga.org/viewtopic.php?f=13&p=101544#p101544)
+
+```
+IOport-240h, IRQ1-11, IRQ2-11, DMA1-7, DMA2-7
+SET ULTRASND=240,7,7,11,11
+Memory 1MB
+DMA doesn't work.
+```
+
 
 ## PCXT
 
