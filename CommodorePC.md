@@ -22,6 +22,8 @@ RTC Port (02c0h) - https://viric.name/oldcomps/commodore_pc10-3.html (Viric PC10
 msm6242b tool - https://www.minuszerodegrees.net/rtc/rtc.htm (RTC chip -  MSM6242, at I/O ports 2C0h through 2CFh)  
 Note: PCXT core error - msm6242: time out waiting for RTC (0x2cd)  
 
+I/O Port setails - http://www.techhelpmanual.com/893-i_o_port_detail.html  
+  
 ### Specifications
 
 * CPU: Intel 8088-1 running at 4.77MHz (Standard), 7.16Mhz (Turbo), or 9.54MHz (Double)
