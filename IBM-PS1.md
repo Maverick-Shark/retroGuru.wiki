@@ -44,7 +44,6 @@ If you have an IBM Advanced Diagnostics diskette, you can use it to troubleshoot
 The System menu is accessed by pressing and holding both mouse buttons while powering on the PS/1. This menu allows you to configure various aspects of the system startup and hardware.
 
 
-###Tutorial PCem
-
-[Tutorial PCem](https://www.abandonsocios.org/index.php?topic=15261.msg141768)
+### Tutorial PCem
+* Tutorial PCem](https://www.abandonsocios.org/index.php?topic=15261.msg141768)
 
