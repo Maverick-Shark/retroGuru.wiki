@@ -14,6 +14,7 @@ Link - https://github.com/kobolt/pc20iii
 Link - https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php  
 Viric PC10-III - https://viric.name/oldcomps/commodore_pc10-3.html  -  RTC port at 02C0h  
 Viric PC10-III Old Software - https://viric.name/oldcomps/old_software.html#Programming  
+Forum (PET and CBM) - https://forum.vcfed.org/index.php?forums/pet/  
 Forum - https://forum.vcfed.org/index.php?forums/pcs-and-clones-xt-and-early-at-class-machines.34/  
 Boot Commodore PC10-III, PC/XT clone - https://www.youtube.com/watch?v=Hxv3HAnXr4k  
   
