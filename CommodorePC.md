@@ -16,6 +16,10 @@ Viric PC10-III - https://viric.name/oldcomps/commodore_pc10-3.html  -  RTC port 
 Viric PC10-III Old Software - https://viric.name/oldcomps/old_software.html#Programming  
 Forum - https://forum.vcfed.org/index.php?forums/pcs-and-clones-xt-and-early-at-class-machines.34/  
 Boot Commodore PC10-III, PC/XT clone - https://www.youtube.com/watch?v=Hxv3HAnXr4k  
+  
+RTC Port (02c0h) - https://viric.name/oldcomps/commodore_pc10-3.html (Viric PC10-III)  
+msm6242b tool - https://www.minuszerodegrees.net/rtc/rtc.htm (RTC chip -  MSM6242, at I/O ports 2C0h through 2CFh)  
+Note: PCXT core error - msm6242: time out waiting for RTC (0x2cd)  
 
 ### Specifications
 
