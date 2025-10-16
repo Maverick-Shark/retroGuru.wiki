@@ -24,6 +24,7 @@ IBM PC - http://www.baltissen.org/newhtm/ibmpc.htm (Info: BIOS disassembled)
 RTC Port (02c0h) - https://viric.name/oldcomps/commodore_pc10-3.html (Viric PC10-III)  
 msm6242b tool - https://www.minuszerodegrees.net/rtc/rtc.htm (RTC chip -  MSM6242, at I/O ports 2C0h through 2CFh)  
 Note: PCXT core error - msm6242: time out waiting for RTC (0x2cd)  
+get_rtc tool (pc-xt core) - https://github.com/MiSTer-devel/PCXT_MiSTer/tree/main/hdd  
 
 I/O Port setails - http://www.techhelpmanual.com/893-i_o_port_detail.html  
   
