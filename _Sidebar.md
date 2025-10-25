@@ -222,7 +222,8 @@
 - [Atari Lynx (archive.org)](https://archive.org/download/atari-lynx-champion-collection)
 
 ## Amiga
-* [Comandos CLI](https://github.com/Maverick-Shark/retro/wiki/Comandos)
+* [CLI](https://github.com/Maverick-Shark/retroGuru/wiki/Amiga%E2%80%90CLI)
+* [Comandos](https://github.com/Maverick-Shark/retro/wiki/Comandos)
 * [CompactFlash image](https://github.com/Maverick-Shark/retro/wiki/4GB-CF)
 * [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
 
