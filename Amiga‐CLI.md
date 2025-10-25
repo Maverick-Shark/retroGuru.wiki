@@ -11,7 +11,7 @@ Steps:
      7. Delete PAL and Native icons at Devs/Monitor (only keep minimig icon)
      8. Restart and that's all!!!
 
-* Notes:
+Notes:
 ```sh
      lha x Picasso96-3.6.1-prosac.lha RAM:
      copy #? RAM: ALL CLONE QUIET
