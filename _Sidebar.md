@@ -54,6 +54,7 @@
 * [ZXSpectrum](https://github.com/Maverick-Shark/retroGuru/wiki/ZXSpectrum)
 
 - [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
+- [PCXT BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/PCXT%E2%80%90Bios)
 - [Commodore PC](https://github.com/Maverick-Shark/retroGuru/wiki/CommodorePC)
 - [IBM PS1](https://github.com/Maverick-Shark/retroGuru/wiki/IBM-PS1)
 
