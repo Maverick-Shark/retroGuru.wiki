@@ -1,3 +1,10 @@
+# **Pascal**
+
+[**VAX/VMS Pascal aka Compaq or HP Pascal**](http://pascal.hansotten.com/vaxvms-pascal/)
+
+[**Turbo Pascal on CP/M, MSX-DOS and MS-DOS**](http://pascal.hansotten.com/delphi/turbo-pascal-on-cpm-msx-dos-and-ms-dos/)
+
+
 # **Introducción a la computación**
 
 **Source** (geocities) https://www.oocities.org/v.iniestra/apuntes/tall_prog/
