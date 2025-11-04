@@ -36,6 +36,8 @@ debug < exe2bin
 * [PC BIOS](https://www.dosdays.co.uk/topics/pc_bios.php)  
 * [BIOSDump](https://www.dosdays.co.uk/topics/bios_downloads.php#BIOSDump)  
 
+* [**ROM BASIC on XT clones**](https://www.vogons.org/viewtopic.php?t=45610)  
+
 **Note:** You can use MS-DOS' own _DEBUG_ command to dump any block of memory to a file. Here's an example that saves 32 KB starting at F000 to a file called MYF000.bin:  
 
 ```sh
