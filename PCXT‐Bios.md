@@ -26,6 +26,8 @@ Writing 8000 bytes
 -Q
 ```
 
+* [GETBIOS.COM](https://forum.classic-computing.de/forum/index.php?thread/25112-bios-roms-auslesen/&l=2)
+
 ### Debug
 
 https://forum.vcfed.org/index.php?threads/xt-ide-equipped-pc-xt-will-not-boot-or-recognize-mfm-drive.71080/  
