@@ -1,9 +1,11 @@
 
 ### IBM PCXT BIOS
 
-* [[BIOS ROM's](http://minuszerodegrees.net/rom/misc/ROM%20-%20BIOS%20expansion%20ROM.jpg)]  
+* [BIOS ROM's](http://minuszerodegrees.net/rom/misc/ROM%20-%20BIOS%20expansion%20ROM.jpg)  
 
 **PC BIOS**  
+
+* [Find BIOS](https://theretroweb.com/bios/?chipsetId=942)  
 
 * [PC BIOS](https://www.dosdays.co.uk/topics/pc_bios.php)  
 
