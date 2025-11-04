@@ -1,0 +1,77 @@
+
+### IBM PCXT BIOS
+
+* [[BIOS ROM's](http://minuszerodegrees.net/rom/misc/ROM%20-%20BIOS%20expansion%20ROM.jpg)]  
+
+**PC BIOS**  
+
+* [PC BIOS](https://www.dosdays.co.uk/topics/pc_bios.php)  
+
+* [BIOSDump](https://www.dosdays.co.uk/topics/bios_downloads.php#BIOSDump)  
+
+**Note:** You can use MS-DOS' own _DEBUG_ command to dump any block of memory to a file. Here's an example that saves 32 KB starting at F000 to a file called MYF000.bin:  
+
+```sh
+C:\> DEBUG
+-N MYF000.BIN (resulting file will be named MYF000.BIN)
+-R BX (set BX=0000H/CX=8000H as count of bytes to write, 00008000H = 32K)
+BX 0000
+:0000
+-R CX
+CX 0000
+:8000
+-M F000:0 8000 0100 (copy 32K bytes from F000:0 to offset 0100 in local segment)
+-W 0100 (write from offset 0100 in local segment)
+Writing 8000 bytes
+-Q
+```
+
+### Debug
+
+https://forum.vcfed.org/index.php?threads/xt-ide-equipped-pc-xt-will-not-boot-or-recognize-mfm-drive.71080/  
+
+<img width="800" height="353" alt="image" src="https://github.com/user-attachments/assets/02a651f2-3b46-4ad8-b6e9-5c8b0bd7fcfe" />
+
+
+### RTC
+
+https://github.com/spark2k06/RTC8088  
+
+https://github.com/spark2k06/RTC_MiSTer_PCXT  
+
+
+[dsclock.asm#L513](https://github.com/spark2k06/RTC8088/blob/d079aeb5708618c9863c003e600007ed7e2ec619/software/dsclock.asm#L513)  
+
+```sh
+;=========================================================================
+; rtc_read - Read byte from RTC or CMOS memory
+; Input:
+;	AL - address of byte to read
+; Output:
+;	AL - byte from RTC
+;-------------------------------------------------------------------------
+rtc_read:
+	push	dx
+	mov	dx,cs:[rtc_io_port]
+	cli
+	out	dx,al
+	jmp	$+2			; I/O delay
+	jmp	$+2
+	jmp	$+2
+	jmp	$+2
+	inc	dx			; DX = RTC data register
+	in	al,dx
+	sti
+	pop	dx
+	ret
+```
+
+### Atari PC1
+
+https://www.ataripc.net/biosrom-images/
+
+https://forum.classic-computing.de/forum/index.php?thread/25152-atari-pc1-pc2-pc3-rom-unterschiede/
+
+https://dfarq.homeip.net/atari-pc1-the-atari-ibm-compatible/
+
+https://www.tietokonemuseo.net/tietokoneita/atari-pc1/
