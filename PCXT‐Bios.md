@@ -41,6 +41,7 @@ https://github.com/spark2k06/RTC_MiSTer_PCXT
 
 
 [dsclock.asm#L513](https://github.com/spark2k06/RTC8088/blob/d079aeb5708618c9863c003e600007ed7e2ec619/software/dsclock.asm#L513)  
+[rtc.inc#L87](https://github.com/spark2k06/PCXT_MiSTer/blob/26f185fdf459bc513af083be3f9898f3c0296f0d/SW/8088_bios/src/rtc.inc#L87)  
 
 ```sh
 ;=========================================================================
