@@ -24,6 +24,12 @@ link @xtlink
 debug < exe2bin
 ```
 
+**GitHub**
+* [Super PC/XT Turbo BIOS by @virtualxt](https://github.com/virtualxt/pcxtbios)  
+* [Super PC/XT Turbo BIOS (Downloads)](https://www.phatcode.net/downloads.php?id=101)  
+* [8088 BIOS by @skiselev](https://github.com/skiselev/8088_bios)  
+* [IBM PC BIOS by @gawlas](https://github.com/gawlas/IBM-PC-BIOS)
+
 **PC BIOS**  
 
 * [Find BIOS](https://theretroweb.com/bios/?chipsetId=942)  
