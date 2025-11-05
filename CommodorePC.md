@@ -246,6 +246,31 @@ The pinout is as follows, looking down on the motherboard:
 * 5 GROUND  
 * 6 +5V  
 
+
+## RTC
+
+```sh
+@ECHO OFF
+REM *****************************************
+REM * COMMODORE PC10-III YEAR FIX *
+REM *****************************************
+
+STRINGS /I /Q
+ASET DATE=DATE
+STRINGS YEAR=RIGHT %DATE%,2
+STRINGS YEAR=SUB %YEAR%,68
+STRINGS DATE=LEFT %DATE%,6
+STRINGS TIME=TIME
+STRINGS /U /Q
+SET DATE=%DATE%20%YEAR%
+DATE %DATE%
+ECHO %DATE% %TIME%
+ECHO/
+SET DATE=
+SET YEAR=
+SET TIME=
+```
+
 ## Create a HDD image and install MsDOS
 
 * xt-cf instllation:: https://www.valoroso.it/en/xt-cf-lite-v4-1-installation-test/  
