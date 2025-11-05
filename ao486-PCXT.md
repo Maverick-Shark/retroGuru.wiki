@@ -82,6 +82,14 @@ DMA doesn't work.
   <img src="https://github.com/user-attachments/assets/bff7d4bb-02f2-4b30-a08a-68db78cd13fa" width="650" title="Framework">
 </p>
 
+### IBM 5160  -  Motherboard Switch/Jumper Settings
+
+* [Link](https://www.minuszerodegrees.net/5160/misc/5160_motherboard_switch_settings.htm)
+
+* These settings apply to both versions of the 5160 motherboard, and apply to all three BIOS revisions for the 5160:
+
+<img width="1318" height="393" alt="image" src="https://github.com/user-attachments/assets/846c4304-7156-4c82-879e-475c59d6677e" />
+
 ### XT-IDE Universal BIOS (aka XUB)
 * [XUB versions](https://minuszerodegrees.net/xtide/XUB/XUB%20versions.htm)  
 * [XT-IDE Problems](https://minuszerodegrees.net/xtide/XT-IDE%20-%20Problems.htm)  
