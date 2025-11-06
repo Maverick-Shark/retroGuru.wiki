@@ -1,3 +1,18 @@
+# RTC
+
+*[PCXT rtc.v by @alfikpl](https://github.com/alfikpl/ao486/blob/master/rtl/soc/rtc/rtc.v) **Aleksander Osman**  
+*[PCXT rtc.v by @spark2k06](https://github.com/spark2k06/PCXT_MiSTer/blob/26f185fdf459bc513af083be3f9898f3c0296f0d/rtl/KFPC-XT/HDL/rtc.v)  
+*[PCXT rtc.v by @somhi](https://github.com/somhi/PCXT_DeMiSTify/blob/main/rtl/KFPC-XT/HDL/rtc.v)  
+
+*[KFPC-XT by @kitune-san](https://github.com/kitune-san/KFPC-XT)
+
+* [RTC8088 board by @spark2k06](https://github.com/spark2k06/RTC8088) **dsclock.asm**  
+
+* [RTC MiSTer PCXT by @spark2k06](https://github.com/spark2k06/RTC_MiSTer_PCXT/)  
+* [RTC micro8088 by @wilco2009](https://github.com/wilco2009/RTC_micro8088/)  
+
+---
+
 # 🕒 RTC MSM6242B – Programación en PC XT / DOS
 
 Guía práctica para leer (y mostrar) la fecha y hora desde un **RTC OKI MSM6242B**  
