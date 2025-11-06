@@ -1,4 +1,4 @@
-# RTC
+## Links
 
 * [PCXT rtc.v by @alfikpl](https://github.com/alfikpl/ao486/blob/master/rtl/soc/rtc/rtc.v) **Aleksander Osman**  
 * [PCXT rtc.v by @spark2k06](https://github.com/spark2k06/PCXT_MiSTer/blob/26f185fdf459bc513af083be3f9898f3c0296f0d/rtl/KFPC-XT/HDL/rtc.v)  
