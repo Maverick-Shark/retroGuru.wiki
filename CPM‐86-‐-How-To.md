@@ -183,6 +183,10 @@ vDos
 
 ## Notes
 
+### CP/M-86 on a Thin Client
+
+* [CP/M-86 on a Thin Client (YouTube)](https://www.youtube.com/watch?v=qCTLP2Hu2p0)
+
 ### Retrowiki - CP/M and PCW
 
 * http://retrowiki.es/viewtopic.php?t=200029532
