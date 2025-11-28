@@ -4,6 +4,9 @@
 * [Notes](https://github.com/Maverick-Shark/retroGuru/wiki/Computers-Notes)
 
 ## Computers
+
+* [VAX](https://github.com/Maverick-Shark/retroGuru/wiki/VAX%E2%80%90FPGA)
+
 - [PDP-11](https://github.com/Maverick-Shark/retro/wiki/PDP%E2%80%9011)
 - [PiDP-11](https://github.com/Maverick-Shark/retroGuru/wiki/PiDP%E2%80%9011)
 - [DVK MC1201/MC1260](https://github.com/Maverick-Shark/retro/wiki/DVK-MC1201-MC1260)
