@@ -1,6 +1,7 @@
 ## Cores
 
-* [Minimig 030mmu](https://github.com/apolkosnik/Minimig-AGA_MiSTer/tree/030_mmu)
+* [Minimig-AGA MiSTer](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer)
+* [Minimig-AGA 030mmu](https://github.com/apolkosnik/Minimig-AGA_MiSTer/tree/030_mmu)
 
 
 ## 15 kHz Compatible Monitors List
