@@ -1,10 +1,14 @@
-## Cores
+### Cores
 
 * [Minimig-AGA MiSTer](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer)
 * [Minimig-AGA 030mmu](https://github.com/apolkosnik/Minimig-AGA_MiSTer/tree/030_mmu)
 
+### Setup for MiSTer
 
-## 15 kHz Compatible Monitors List
+* [AmigaVision Setup](https://amiga.vision/docs#setup-for-mister)
+
+### 15 kHz Compatible Monitors List
+
 * [Appiah's comprehensive 15KHz monitors list of caveat emptor](https://eab.abime.net/showthread.php?t=85693)
   * [Amibay list thread](http://www.amibay.com/showthread.php?78792-Amiga-VIDEO-VGA-Adapters-amp-Cables-DELUXE-real-23pin-conns)  
   * [Amiga.org thread](http://www.amiga.org/forums/showthread.php?t=71775)  
@@ -14,7 +18,8 @@
   * [Retropix list](http://www.retropix.com.br/lista-de-monitores-que-aceitam-15khz/)  
   * [Wikidot list](http://15khz.wikidot.com/)  
 
-## ADF
+### ADF
+
 * [UnRenamed Files](https://archive.org/details/unrenamed-files-commodore-amiga)
 * [UnRenamed Files II](https://archive.org/details/unrenamed-files-ii-commodore-amiga)
 * [UnRenamed Files (UNK)](https://archive.org/details/unrenamed-files-ii-commodore-amiga)
