@@ -8,7 +8,7 @@
 - [MiST (by @tdelage26)](https://github.com/tdelage26/Amstrad_MiST)
 
 * Amstrad DeMistified - https://github.com/DeMistified/Amstrad_MiST
-* Amstrad Mist (@delgrom) - https://github.com/delgrom/Amstrad_MiST
+* Amstrad MiST (@delgrom) - https://github.com/delgrom/Amstrad_MiST  *****
 
 - [MiSTer Forum (Dandanator)](https://misterfpga.org/viewtopic.php?t=383&start=150)
 
