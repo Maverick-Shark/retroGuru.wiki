@@ -8,6 +8,7 @@
 ## PC20-III Emulator (Linux)
  - https://github.com/kobolt/pc20iii  
  - https://kobolt.github.io/article-232.html  
+ - https://www.youtube.com/@xetil/videos  
 
 ### HowTo
 ```
