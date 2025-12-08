@@ -19,6 +19,14 @@ make & make install & ./configure
 ./pc20iii -a drives/commodore.img -b drives/utils.img -w drives/xthdc.img -r rom/cbm-pc10c-bios-v4.36-318085-02.bin
 ```
 
+## XTIDE Universal BIOS by Sergey Kiselev
+Link - https://github.com/skiselev/floppy_bios  
+8088 Bios - https://github.com/skiselev/micro_8088/tree/master/BIOS  
+
+## asm Bios
+PC BIOS Code - https://thestarman.pcministry.com/asm/bios/index.html  
+Debug - https://thestarman.pcministry.com/asm/debug/debug2.htm  
+
 ## Commodore PC10-III
 
 * [Commodore-PC10-III PCB Reproduction 312628](https://github.com/Board-Folk/Commodore-PC10-III-Reproduction)
