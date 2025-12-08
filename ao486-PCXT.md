@@ -185,6 +185,7 @@ set_location_assignment PIN_C5 -to BUS_RX2
 |BUS_RX1|PIN_AE5|
 |BUS_TX2|PIN_B2|
 |BUS_RX2|PIN_C55|
- 
-<img width="729" height="824" alt="image" src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" />
 
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" width="350" title="Framework">
+</p>
