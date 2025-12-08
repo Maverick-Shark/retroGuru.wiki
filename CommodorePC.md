@@ -26,7 +26,7 @@ make & make install & ./configure
 Link - https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php  
 Viric PC10-III - https://viric.name/oldcomps/commodore_pc10-3.html  -  RTC port at 02C0h  
 Viric PC10-III Old Software - https://viric.name/oldcomps/old_software.html#Programming  
-Forum COtl - https://www.vogons.org/viewtopic.php?t=69237  
+Forum Colt - https://www.vogons.org/viewtopic.php?t=69237  
 Forum (PET and CBM) - https://forum.vcfed.org/index.php?forums/pet/  
 Forum - https://forum.vcfed.org/index.php?forums/pcs-and-clones-xt-and-early-at-class-machines.34/  
 Forum BIOS Chips - https://forum.vcfed.org/index.php?threads/commodore-pc-bios-chips.69900/   
