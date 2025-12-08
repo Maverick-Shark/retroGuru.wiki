@@ -9,7 +9,18 @@
  - https://github.com/kobolt/pc20iii  
  - https://kobolt.github.io/article-232.html  
 
+### HowTo
+```
+wget https://github.com/kobolt/pc20iii/archive/refs/heads/master.zip | unzip
+make & make install & ./configure
+```
+```
+./pc20iii -a drives/commodore.img -b drives/utils.img -w drives/xthdc.img -r rom/cbm-pc10c-bios-v4.36-318085-02.bin
+```
+
 ## Commodore PC10-III
+
+* [Commodore-PC10-III PCB Reproduction 312628](https://github.com/Board-Folk/Commodore-PC10-III-Reproduction)
 
 ### Info
 Link - https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php  
