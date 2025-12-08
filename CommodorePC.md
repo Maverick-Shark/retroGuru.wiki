@@ -29,6 +29,7 @@ Viric PC10-III - https://viric.name/oldcomps/commodore_pc10-3.html  -  RTC port 
 Viric PC10-III Old Software - https://viric.name/oldcomps/old_software.html#Programming  
 Forum Colt - https://www.vogons.org/viewtopic.php?t=69237  
 Forum (PET and CBM) - https://forum.vcfed.org/index.php?forums/pet/  
+**Forum (PC-10-III)** - https://forum.vcfed.org/index.php?threads/help-fixing-a-commodore-pc-10-iii.47081/ ***** 
 Forum - https://forum.vcfed.org/index.php?forums/pcs-and-clones-xt-and-early-at-class-machines.34/  
 Forum BIOS Chips - https://forum.vcfed.org/index.php?threads/commodore-pc-bios-chips.69900/   
 Boot Commodore PC10-III, PC/XT clone - https://www.youtube.com/watch?v=Hxv3HAnXr4k  
