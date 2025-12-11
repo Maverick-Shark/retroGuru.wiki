@@ -3,7 +3,7 @@
 - BIOS:    cbm-pc10c-bios-v4.36-wdide_64k.rom  
 - XT-IDE:  ide_xt_v200-b1.rom
 
-* HDD:    hdd32_dos330.vhd  
+* HDD:    hdd32_dos330.vhd (boots in E:)
 
 ## PC20-III Emulator (Linux)
  - https://github.com/kobolt/pc20iii  
