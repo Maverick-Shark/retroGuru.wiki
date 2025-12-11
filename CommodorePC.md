@@ -19,6 +19,20 @@ make & make install & ./configure
 ./pc20iii -a drives/commodore.img -b drives/utils.img -w drives/xthdc.img -r rom/cbm-pc10c-bios-v4.36-318085-02.bin
 ```
 
+### BIOS patched
+```
+dd if=ide_xt_v200-b1.rom of=cbm-pc10c-bios-v4.41.bin bs=1 seek=$((0x0000)) conv=notrunc
+```
+```
+$ binwalk -e cbm-pc10c-bios-v4.41-318085-08.bin
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5479          0x1567          Copyright string: "Copyright Western Digital Corp. 1988"
+24608         0x6020          Copyright string: "Copyright 1987,1988 Commodore Electronics Ltd."
+```
+
+
 ## XTIDE Universal BIOS by Sergey Kiselev
 Link - https://github.com/skiselev/floppy_bios  
 8088 Bios - https://github.com/skiselev/micro_8088/tree/master/BIOS  
