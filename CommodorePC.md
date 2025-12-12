@@ -45,6 +45,15 @@ Old Computer (BIOS) - https://oldcomputer.info/keep/c
 ### Timer Counter 8253
 * [Temporizador/Contador Intel 8253](https://keiverbaiksistematico.blogspot.com/2009/07/bus-resumen.html)  
 
+### Drives
+```
+DIP switches 7, 8 / Number of drives
+   ON,  ON        / 1
+   OFF, ON        / 2
+   ON,  OFF       / 3
+   OFF, OFF       / 4
+```
+
 ## Commodore PC10-III
 
 * [Commodore-PC10-III PCB Reproduction PCB 312628](https://github.com/Board-Folk/Commodore-PC10-III-Reproduction)
