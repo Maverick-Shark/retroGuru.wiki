@@ -68,7 +68,7 @@ DMA doesn't work.
 - [IBM 5160 BIOS revisions](https://www.minuszerodegrees.net/5160/bios/5160_bios_revisions.htm)
 - [IBM 5160](https://www.pcjs.org/machines/pcx86/ibm/5160/rom/)
 - [IBM XT - Type 5160](https://theretroweb.com/motherboards/s/ibm-xt-type-5160-64-256kb-6323560,-6323362,#bios)
-- [IBM PC XT 5160 BIOS versions](https://forum.vcfed.org/index.php?threads/ibm-pc-xt-5160-bios-versions.9694/)
+- [IBM PC XT 5160 BIOS versions](https://forum.vcfed.org/index.php?threads/ibm-pc-xt-5160-bios-versions.9694/) *****
 
 * [IBM PC BIOS ASM Sources (GitHub)](https://github.com/philspil66/IBM-PC-BIOS)
 
