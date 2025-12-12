@@ -32,7 +32,6 @@ DECIMAL       HEXADECIMAL     DESCRIPTION
 24608         0x6020          Copyright string: "Copyright 1987,1988 Commodore Electronics Ltd."
 ```
 
-
 ## XTIDE Universal BIOS by Sergey Kiselev
 Link - https://github.com/skiselev/floppy_bios  
 8088 Bios - https://github.com/skiselev/micro_8088/tree/master/BIOS  
@@ -42,6 +41,9 @@ PC BIOS Code - https://thestarman.pcministry.com/asm/bios/index.html
 Debug - https://thestarman.pcministry.com/asm/debug/debug2.htm  
 
 Old Computer (BIOS) - https://oldcomputer.info/keep/c  
+
+### Timer Counter 8253
+* [Temporizador/Contador Intel 8253](https://keiverbaiksistematico.blogspot.com/2009/07/bus-resumen.html)  
 
 ## Commodore PC10-III
 
