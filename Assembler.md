@@ -1,8 +1,15 @@
 
-
-
+## Ensamblador
 https://redelectronica.blogspot.com/2008/01/lenguaje-ensamblador-entrega-1.html
 https://redelectronica.blogspot.com/2008/01/ensamblador-entrega-2.html
+```
+C:\>debug
+-a
+3902:0100 MOV AX,123
+3902:0103
+-g 100
+````
+
 
 ### Debug
 * [A Guide to DEBUG](https://thestarman.pcministry.com/asm/debug/debug.htm)  
