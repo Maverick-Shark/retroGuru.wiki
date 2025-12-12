@@ -1,4 +1,5 @@
-https://www.malinov.com/sergeys-projects/
+https://www.malinov.com/sergeys-projects/  
+https://github.com/skiselev/floppy_bios  
 
 **archive.org**  
 http://www.malinov.com/Home/sergeys-projects/isa-fdc-and-uart
