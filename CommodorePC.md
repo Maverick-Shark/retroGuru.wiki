@@ -42,8 +42,14 @@ Debug - https://thestarman.pcministry.com/asm/debug/debug2.htm
 
 Old Computer (BIOS) - https://oldcomputer.info/keep/c  
 
-### Timer Counter 8253
+### Timer Counter 8253 (Faraday FE2010A controller)
 * [Temporizador/Contador Intel 8253](https://keiverbaiksistematico.blogspot.com/2009/07/bus-resumen.html)  
+* [[8086 Assembler] Reading from an 8253 timer](https://forum.vcfed.org/index.php?threads/8086-assembler-reading-from-an-8253-timer-in-motion.1239307/)
+
+**Faraday FE2010A CPU/Peripheral Controller**
+* CPU speed control (4.77/7.16/9.54 MHz)
+* Floppy controller (FDC9268)
+* Peripherals, essentially managing the system's timing backbone
 
 ### Drives
 ```
