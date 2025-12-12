@@ -41,11 +41,13 @@ Link - https://github.com/skiselev/floppy_bios
 PC BIOS Code - https://thestarman.pcministry.com/asm/bios/index.html  
 Debug - https://thestarman.pcministry.com/asm/debug/debug2.htm  
 
+Old Computer (BIOS) - https://oldcomputer.info/keep/c  
+
 ## Commodore PC10-III
 
 * [Commodore-PC10-III PCB Reproduction PCB 312628](https://github.com/Board-Folk/Commodore-PC10-III-Reproduction)
 * [Especificaciones](https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php)
-* [Infor - Details](http://ftp.zimmers.net/anonftp/pub/cbm-pc/documents/PC-8088-Information.txt)
+* [Info - Details (Zimmers)](http://ftp.zimmers.net/anonftp/pub/cbm-pc/documents/PC-8088-Information.txt)
 
 ### Info
 Link - https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php  
