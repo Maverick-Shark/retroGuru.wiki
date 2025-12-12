@@ -20,7 +20,6 @@ Memory 1MB
 DMA doesn't work.
 ```
 
-
 ## PCXT
 
 ### MiSTer PCXT Forum
@@ -51,6 +50,10 @@ DMA doesn't work.
 - When BIOS starts, pulse ESC to jump checks.
 - And pulse A to boot from HDD.
 
+
+### Windows 386 v2.1
+* [Windows 386 v2.1 (Vintage Computer)](https://www.vintagecomputer.net/ibm/windows_386/)
+
 ### Bios
 
 **[BIOS History](https://thestarman.pcministry.com/asm/bios/index.html)**
@@ -65,6 +68,7 @@ DMA doesn't work.
 * [Super PC/Turbo XT BIOS for Intel 8088 or NEC "V20" Motherboards](https://github.com/virtualxt/pcxtbios)
 
 - [IBM BIOS (5150 & 5160)](https://www.minuszerodegrees.net/bios/bios.htm)
+- [IBM 5150 BIOS Dumps](https://www.vintagecomputer.net/ibm/5150/BIOS_dumps/)
 - [IBM 5160 BIOS revisions](https://www.minuszerodegrees.net/5160/bios/5160_bios_revisions.htm)
 - [IBM 5160](https://www.pcjs.org/machines/pcx86/ibm/5160/rom/)
 - [IBM XT - Type 5160](https://theretroweb.com/motherboards/s/ibm-xt-type-5160-64-256kb-6323560,-6323362,#bios)
