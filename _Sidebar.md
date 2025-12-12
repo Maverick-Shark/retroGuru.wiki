@@ -62,6 +62,7 @@
 - [PCXT BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/PCXT%E2%80%90Bios)
 - [PCXT RTC](https://github.com/Maverick-Shark/retroGuru/wiki/RTC)
 - [Commodore PC](https://github.com/Maverick-Shark/retroGuru/wiki/CommodorePC)
+- [XT-IDE & Floppy BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/XTIDE-Floppy-BIOS)
 - [IBM PS1](https://github.com/Maverick-Shark/retroGuru/wiki/IBM-PS1)
 
 * [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
