@@ -314,3 +314,6 @@
 
 ## Telegram Links
 * [On-Telegram (by Xeleh)](https://github.com/xeleh/on-telegram)
+
+## Off-Topic
+* [Anna's Archive](https://github.com/Maverick-Shark/retroGuru/wiki/Anna's-Archive)
