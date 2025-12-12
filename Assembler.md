@@ -20,7 +20,11 @@ debug < file.scr
 
 ### MASM
 * [Microsoft Macro Assembler 6.0 (archive.org)](https://archive.org/details/disk-5_202306)
-
+```
+C:\> MASM PROG.ASM;
+C:\> LINK PROG.OBJ;
+C:\> EXE2BIN PROG.EXE PROG.COM
+```
 
 ### ASM
 * [ASM Keyboard Input in Batch Files](https://ftp.zx.net.nz/pub/archive/ftp.microsoft.com/MISC/KB/en-us/77/457.HTM)  
