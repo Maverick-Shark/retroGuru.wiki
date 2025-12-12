@@ -50,9 +50,11 @@ DMA doesn't work.
 - When BIOS starts, pulse ESC to jump checks.
 - And pulse A to boot from HDD.
 
+### DOS v1.1
+* [DOS v1.1](https://www.vintagecomputer.net/ibm/dos/)  
 
 ### Windows 386 v2.1
-* [Windows 386 v2.1 (Vintage Computer)](https://www.vintagecomputer.net/ibm/windows_386/)
+* [Windows 386 v2.1 (Vintage Computer)](https://www.vintagecomputer.net/ibm/windows_386/)  
 
 ### Bios
 
