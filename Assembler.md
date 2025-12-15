@@ -69,7 +69,7 @@ Writing 000E bytes
 -q
 ```
 
-* Check number drives:
+* Check drives:
 ```
 -A 100
 INT     11h
@@ -83,4 +83,21 @@ MOV     AH, 02
 INT     21h
 MOV     AX, 4C00
 INT     21h
+```
+```
+.MODEL TINY
+.CODE
+ORG 100h
+MOV     DX, 61h         ; Puerto C del 8255/FE2010A
+IN      AL, DX          ; Leer el puerto
+MOV     CL, 6           ; Preparar para desplazar 6 bits
+SHR     AX, CL          ; Desplazar bits 7-6 a posición 1-0
+AND     AX, 03h         ; Enmascarar solo bits 1-0 (00, 01, 10, 11)
+INC     AX              ; Sumar 1 para obtener 1-4 disqueteras
+ADD     AL, 30h         ; Convertir a ASCII ('1'-'4')
+MOV     DL, AL          ; Preparar para imprimir
+MOV     AH, 02h         ; Función DOS: imprimir carácter
+INT     21h             ; Imprimir número de disqueteras
+MOV     AX, 4C00h       ; Función DOS: terminar programa
+INT     21h             ; Salir
 ```
