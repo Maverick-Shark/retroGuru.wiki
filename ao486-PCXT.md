@@ -194,5 +194,9 @@ set_location_assignment PIN_C5 -to BUS_RX2
 |BUS_RX2|PIN_C55|
 
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" width="350" title="Framework">
+  <img src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" width="300" title="Framework">
 </p>
+
+### Atari PC
+* Microsoft MS-DOS 3.21 and GW-BASIC 3.2 “Revision B”
+https://www.ataripc.net/pc3-8088/media/pc3-system-disks-ms-dos/  
