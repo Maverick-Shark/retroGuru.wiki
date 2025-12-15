@@ -1,5 +1,6 @@
+## HowTo boot on MiSTer
 
-## PC-XT Core (PC10-III)
+### PC-XT Core (PC10-III)
 - BIOS:    cbm-pc10c-bios-v4.36-wdide_64k.rom  
 - XT-IDE:  ide_xt_v200-b1.rom
 
@@ -39,7 +40,7 @@ DECIMAL       HEXADECIMAL     DESCRIPTION
 24608         0x6020          Copyright string: "Copyright 1987,1988 Commodore Electronics Ltd."
 ```
 
-### asm Bios
+### ASM Bios
 PC BIOS Code - https://thestarman.pcministry.com/asm/bios/index.html  
 Debug - https://thestarman.pcministry.com/asm/debug/debug2.htm  
 
@@ -63,11 +64,17 @@ DIP switches 7, 8 / Number of drives
    OFF, OFF       / 4
 ```
 
+## Commodore PC5
+https://www.youtube.com/watch?v=-AN0GkFe4g8  
+
 ## Commodore PC10-III
 
 * [Commodore-PC10-III PCB Reproduction PCB 312628](https://github.com/Board-Folk/Commodore-PC10-III-Reproduction)
 * [Especificaciones](https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php)
 * [Info - Details (Zimmers)](http://ftp.zimmers.net/anonftp/pub/cbm-pc/documents/PC-8088-Information.txt)
+
+**Hardware**
+- https://theretroweb.com/motherboards/s/commodore-pc-10-iii
 
 ### Info
 Link - https://www.retroisle.com/commodore/pcs/Technical/Firmware/pc10_details.php  
