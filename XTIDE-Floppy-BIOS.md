@@ -23,3 +23,6 @@ https://forum.vcfed.org/index.php?threads/xt-fdc-project-level-of-interest.33072
 
 **xt-ide**  
 https://www.xtideuniversalbios.org/
+
+**xt-ide 8-bit pcb**
+https://github.com/glitchwrks/xt_ide
