@@ -68,3 +68,19 @@ CX 0000
 Writing 000E bytes
 -q
 ```
+
+* Check number drives:
+```
+-A 100
+INT     11h
+MOV     CL, 6
+SHR     AX, CL
+AND     AX, 03
+INC     AX
+ADD     AL, 30
+MOV     DL, AL
+MOV     AH, 02
+INT     21h
+MOV     AX, 4C00
+INT     21h
+```
