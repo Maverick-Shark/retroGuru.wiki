@@ -55,6 +55,8 @@ https://www.dosdays.co.uk/topics/faraday_chipset.php
 
 - Sergey micro8088 (Faraday XT Controller)  
 https://github.com/skiselev/micro_8088/blob/master/Documentation/Faraday-XT_Controller-FE2010A.md  
+- Sergey 8088 BIOS  
+https://github.com/skiselev/8088_bios/tree/master/binaries  
 
 **Faraday FE2010A CPU/Peripheral Controller**  
 * CPU speed control (4.77/7.16/9.54 MHz)
