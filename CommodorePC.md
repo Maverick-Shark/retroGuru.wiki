@@ -10,9 +10,6 @@
  * https://kobolt.github.io/article-232.html  
  * https://www.youtube.com/@xetil/videos  
 
- - https://github.com/MichalPleban/cbm2-pc-emulator
-
-
 ### HowTo
 ```
 wget https://github.com/kobolt/pc20iii/archive/refs/heads/master.zip | unzip
@@ -21,6 +18,13 @@ make & make install & ./configure
 ```
 ./pc20iii -a drives/commodore.img -b drives/utils.img -w drives/xthdc.img -r rom/cbm-pc10c-bios-v4.36-318085-02.bin
 ```
+
+### CBM-II PC emulation layer
+ - https://github.com/MichalPleban/cbm2-pc-emulator
+
+## XTIDE Universal BIOS by Sergey Kiselev
+Link - https://github.com/skiselev/floppy_bios  
+8088 Bios - https://github.com/skiselev/micro_8088/tree/master/BIOS  
 
 ### BIOS patched
 ```
@@ -35,11 +39,7 @@ DECIMAL       HEXADECIMAL     DESCRIPTION
 24608         0x6020          Copyright string: "Copyright 1987,1988 Commodore Electronics Ltd."
 ```
 
-## XTIDE Universal BIOS by Sergey Kiselev
-Link - https://github.com/skiselev/floppy_bios  
-8088 Bios - https://github.com/skiselev/micro_8088/tree/master/BIOS  
-
-## asm Bios
+### asm Bios
 PC BIOS Code - https://thestarman.pcministry.com/asm/bios/index.html  
 Debug - https://thestarman.pcministry.com/asm/debug/debug2.htm  
 
