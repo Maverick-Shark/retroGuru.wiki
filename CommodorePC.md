@@ -50,6 +50,9 @@ Old Computer (BIOS) - https://oldcomputer.info/keep/c
 * [Temporizador/Contador Intel 8253](https://keiverbaiksistematico.blogspot.com/2009/07/bus-resumen.html)  
 * [[8086 Assembler] Reading from an 8253 timer](https://forum.vcfed.org/index.php?threads/8086-assembler-reading-from-an-8253-timer-in-motion.1239307/)
 
+- Sergey micro8088 (Faraday XT Controller)  
+https://github.com/skiselev/micro_8088/blob/master/Documentation/Faraday-XT_Controller-FE2010A.md
+
 **Faraday FE2010A CPU/Peripheral Controller**
 * CPU speed control (4.77/7.16/9.54 MHz)
 * Floppy controller (FDC9268)
