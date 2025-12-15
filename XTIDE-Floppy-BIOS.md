@@ -1,3 +1,6 @@
+XUB XTIDE Universal BIOS   
+https://www.minuszerodegrees.net/xtide/XUB/XUB%20versions.htm
+
 https://www.malinov.com/sergeys-projects/  
 https://github.com/skiselev/floppy_bios  
 
