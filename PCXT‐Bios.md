@@ -32,6 +32,10 @@ debug < exe2bin
 
 **PC BIOS**  
 
+* [XT Clone Bios](https://www.minuszerodegrees.net/xt_clone_bios/xt_clone_bios.htm)  
+
+* [ALL ROMs (WD BIOS included)](https://www.minuszerodegrees.net/rom/rom.htm)  
+
 * [Find BIOS](https://theretroweb.com/bios/?chipsetId=942)  
 * [PC BIOS](https://www.dosdays.co.uk/topics/pc_bios.php)  
 * [BIOSDump](https://www.dosdays.co.uk/topics/bios_downloads.php#BIOSDump)  
@@ -70,9 +74,7 @@ https://forum.vcfed.org/index.php?threads/xt-ide-equipped-pc-xt-will-not-boot-or
 ### RTC
 
 https://github.com/spark2k06/RTC8088  
-
 https://github.com/spark2k06/RTC_MiSTer_PCXT  
-
 
 [dsclock.asm#L513](https://github.com/spark2k06/RTC8088/blob/d079aeb5708618c9863c003e600007ed7e2ec619/software/dsclock.asm#L513)  
 [rtc.inc#L87](https://github.com/spark2k06/PCXT_MiSTer/blob/26f185fdf459bc513af083be3f9898f3c0296f0d/SW/8088_bios/src/rtc.inc#L87)  
@@ -102,11 +104,7 @@ rtc_read:
 ```
 
 ### Atari PC1
-
-https://www.ataripc.net/biosrom-images/
-
-https://forum.classic-computing.de/forum/index.php?thread/25152-atari-pc1-pc2-pc3-rom-unterschiede/
-
-https://dfarq.homeip.net/atari-pc1-the-atari-ibm-compatible/
-
-https://www.tietokonemuseo.net/tietokoneita/atari-pc1/
+https://www.ataripc.net/biosrom-images/  
+https://forum.classic-computing.de/forum/index.php?thread/25152-atari-pc1-pc2-pc3-rom-unterschiede/  
+https://dfarq.homeip.net/atari-pc1-the-atari-ibm-compatible/  
+https://www.tietokonemuseo.net/tietokoneita/atari-pc1/  
