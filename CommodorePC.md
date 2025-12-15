@@ -6,9 +6,12 @@
 * HDD:    hdd32_dos330.vhd (boots in E:)
 
 ## PC20-III Emulator (Linux)
- - https://github.com/kobolt/pc20iii  
- - https://kobolt.github.io/article-232.html  
- - https://www.youtube.com/@xetil/videos  
+ * https://github.com/kobolt/pc20iii  
+ * https://kobolt.github.io/article-232.html  
+ * https://www.youtube.com/@xetil/videos  
+
+ - https://github.com/MichalPleban/cbm2-pc-emulator
+
 
 ### HowTo
 ```
