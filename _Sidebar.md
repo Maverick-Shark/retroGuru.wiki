@@ -218,18 +218,20 @@
 * [Pocket Updater Utility](https://github.com/mattpannella/pocket-updater-utility)
 * [Pocket Sync](https://github.com/neil-morrison44/pocket-sync)
 
-- [Cores Inventory](https://openfpga-cores-inventory.github.io/analogue-pocket/)
-- [All Cores (List)](https://www.timeextension.com/guides/all-analogue-pocket-openfpga-cores-and-where-to-download-them)
-- [Cores](https://github.com/spiritualized1997)
-- [Other cores](https://github.com/nullobject/openfpga-tecmo/releases/)
+- [Analogizer](https://github.com/Maverick-Shark/retroGuru/wiki/Analogizer)
 
-* [Supervisión](https://github.com/opengateware/console-supervision)
-* [GnW](https://github.com/agg23/fpga-gameandwatch/)
-* [HowTo](https://youtu.be/s7Wcoos7n4s)
-* [Pocket Cores – Strt-Slct](https://strt-slct.com/openfpga/)
+* [Cores Inventory](https://openfpga-cores-inventory.github.io/analogue-pocket/)
+* [All Cores (List)](https://www.timeextension.com/guides/all-analogue-pocket-openfpga-cores-and-where-to-download-them)
+* [Cores](https://github.com/spiritualized1997)
+* [Other cores](https://github.com/nullobject/openfpga-tecmo/releases/)
 
-- [GamePacks](https://archive.org/download/htgdb-gamepacks)
-- [Atari Lynx (archive.org)](https://archive.org/download/atari-lynx-champion-collection)
+- [Supervisión](https://github.com/opengateware/console-supervision)
+- [GnW](https://github.com/agg23/fpga-gameandwatch/)
+- [HowTo](https://youtu.be/s7Wcoos7n4s)
+- [Pocket Cores – Strt-Slct](https://strt-slct.com/openfpga/)
+
+* [GamePacks](https://archive.org/download/htgdb-gamepacks)
+* [Atari Lynx (archive.org)](https://archive.org/download/atari-lynx-champion-collection)
 
 ## Amiga
 * [CLI](https://github.com/Maverick-Shark/retroGuru/wiki/Amiga%E2%80%90CLI)
