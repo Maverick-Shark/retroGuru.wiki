@@ -1,8 +1,12 @@
-
- 
-
 ### Link
 https://github.com/RndMnkIII/Analogizer/tree/main
+
+### Hardware
+* Based on the **ADV7123 RGB DAC**. It uses 6 bits per color component. It can output video signal with SOG. Supports video frequencies up to 140MHz.
+* RGBS, RGsB, YPbPr, Y/C, RGBHV video output via VGA connector.
+* USB 3 connector for SNAC7 adapters that allows you to connect native game controllers. * Connects to the Analogue Pocket using the cartridge port.
+* External 5V power using USB3 C port. Necessary for powering the active Y/C adapter, activating RGB mode on TV with SCART and powering native game controllers.
+* A/B switch to alternate signal layout for SNAC devices. u* SOG (Analogizer R2) switch to activate Sync On Green functionality.
 
 ### Analogizer R.2 Adapter
 This module encapsulates all Analogizer adapter signals  
