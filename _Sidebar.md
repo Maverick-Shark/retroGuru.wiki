@@ -59,6 +59,7 @@
 
 - [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
 - [ao486 GUS](https://github.com/Maverick-Shark/retroGuru/wiki/ao486-GUS)
+- [PCXT Hardware](https://github.com/Maverick-Shark/retroGuru/wiki/PCXT-Hardware)
 - [PCXT BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/PCXT%E2%80%90Bios)
 - [PCXT RTC](https://github.com/Maverick-Shark/retroGuru/wiki/RTC)
 - [Commodore PC](https://github.com/Maverick-Shark/retroGuru/wiki/CommodorePC)
