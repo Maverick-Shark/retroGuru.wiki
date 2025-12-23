@@ -37,14 +37,14 @@ DMA doesn't work.
 * Descargar las BIOS necesarias y colocarlas en el directorio **game/PCXT** correspondiente.  
 * Entrar en el menú de _**System & BIOS**_ y elegir _**Model Tandy 1000**_  
 * En PCXT Bios: **pcxt_pcxt31.rom**  
-* En Tandy BIOS: **tandy.rom**  
+* En Tandy BIOS: **tandy.rom** -> **TANDY1T13.ROM**  
 * En EC00 BIOS: **ide_xtl.rom**  
 
 ### How to play Abadia game (Tandy-1000)
 
 * Use pcxt_xtsergey.rom bios
 * Use ide_xtl.rom for hdd support.
-* Use common Tandy bios (tandy1t1.rom).
+* Use common Tandy bios (tandy1t1.rom or tandy1t13.rom).
 
 - Configure CPU Speed to 7MHz.
 - When BIOS starts, pulse ESC to jump checks.
