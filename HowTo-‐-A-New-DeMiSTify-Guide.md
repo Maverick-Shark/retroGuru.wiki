@@ -461,6 +461,22 @@ $ git commit -am "Pulled down update to submodule_dir"
 $ git submodule update --remote --merge
 ```
 
+## Update Submodules
+```
+$ git clone --recurse-submodules --remote-submodules <SSH-repo-URL>
+$ git status
+$ git diff
+$ git add .
+$ git commit -am "Update Submodules"
+$ git remote -v
+```
+
+If origin remote doesn't exist, add it and finally push it:  
+```
+$ git remote add origin <SSH-repo-URL>
+$ git push --set-upstream origin
+```
+
 ## Remove a submodule
 
 1. Delete the relevant section from the `.gitmodules` file.
