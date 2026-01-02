@@ -109,6 +109,12 @@ DMA doesn't work.
 
 - [Tandy BIOS (v2 has DOS v2.11 in ROM)](http://retrograde.inf.ua/index2.htm)
 
+* [SeaBIOS ao486](https://github.com/user7182/seabios_ao486)
+* [SeaBIOS](https://github.com/copy/v86/tree/master/bios)
+* [SeaBIOS Downloads](https://www.seabios.org/downloads/)
+
+- [ao486 BIOS (and Drivers)](https://github.com/Kreeblah/ao486_Drivers/tree/master)
+
 <p align="left">
   <img src="https://github.com/user-attachments/assets/28511761-a94f-4e97-aa71-f49c712ae34b" width="650" title="Framework">
   <img src="https://github.com/user-attachments/assets/bff7d4bb-02f2-4b30-a08a-68db78cd13fa" width="650" title="Framework">
