@@ -52,9 +52,27 @@ DMA doesn't work.
 - When BIOS starts, pulse ESC to jump checks.
 - And pulse A to boot from HDD.
 
-#### With MRA & MGL files:
-
+**With MRA(rom) & MGL(games) files:**  
 ```
+<misterromdescription>
+    <name>Tandy1000</name>
+    <rbf>pcxt</rbf>
+    <setname>Tandy1000</setname>
+    <rom index="1" zip="t1k_0103.zip">
+        <part name="TANDY1T1.rom"/>
+    </rom>
+    <rom index="2" zip="xtide_200b3.zip">
+        <part name="ide_xtl.rom"/>
+    </rom>
+</misterromdescription>
+```
+```
+<mistergamedescription>
+    <rbf>_Computer/PCXT</rbf>
+    <setname same_dir="1">Tandy1000-Abadia</setname>
+    <file delay="1" type="f" index="0" path="Tandy-Abadia/AbadiaDelCrimen.img"/>
+    <file delay="1" type="s" index="2" path="Tandy-1000/hdd_tandy.vhd"/>
+</mistergamedescription>
 ```
 
 ### DOS v1.1
