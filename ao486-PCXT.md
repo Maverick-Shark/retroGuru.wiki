@@ -42,13 +42,20 @@ DMA doesn't work.
 
 ### How to play Abadia game (Tandy-1000)
 
-* Use pcxt_xtsergey.rom bios
 * Use ide_xtl.rom for hdd support.
 * Use common Tandy bios (tandy1t1.rom or tandy1t13.rom).
+* Not necessary to mount pcxt_xtsergey.rom bios (it's a Tandy 1000 not a PC XT)
 
+- Mount AbadiaDelCrimen.img or hdd_tandy.vhd
 - Configure CPU Speed to 7MHz.
+- Reset & apply settings
 - When BIOS starts, pulse ESC to jump checks.
 - And pulse A to boot from HDD.
+
+#### With MRA & MGL files:
+
+```
+```
 
 ### DOS v1.1
 * [DOS v1.1](https://www.vintagecomputer.net/ibm/dos/)  
