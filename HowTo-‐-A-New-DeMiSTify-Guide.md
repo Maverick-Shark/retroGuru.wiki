@@ -326,6 +326,7 @@ $ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```sh
 git log -n 2 --oneline
 ```
+* Identify the header
 ```sh
 git log --oneline --all --graph --decorate
 ```
@@ -355,7 +356,23 @@ git commit -C HEAD@{1}
 ```
 
 ## Remove last commit from GitHub
-* First way
+* Identify the header:
+```sh
+$ git log --oneline --all --graph --decorate
+```
+* Reset the header to the correct pointer (98955a6)
+```sh
+$ git reset --hard 98955a6
+```
+* And push
+```sh
+$ git push origin master --force
+```
+* Check it
+```
+$ git log --oneline
+```
+* Different way to do it (but the first one it works)
 ```sh
 git reset --hard HEAD^
 git push origin -f
