@@ -47,6 +47,7 @@
 * [Jupiter ACE](https://github.com/Maverick-Shark/retro/wiki/JupiterACE)
 * [Memotech MTX512](https://github.com/Maverick-Shark/retro/wiki/Memotech-MTX)
 * [MultiComp CP/M](https://github.com/Maverick-Shark/retroGuru/wiki/MultiComp)
+* [Oric Atmos 48K](https://github.com/Maverick-Shark/retroGuru/wiki/Oric)
 * [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Sinclair-QL) [QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
 * [Sord M5](https://github.com/Maverick-Shark/retroGuru/wiki/Sord-M5)
 * [Soyuz Neon](https://github.com/Maverick-Shark/retroGuru/wiki/Soyuz%E2%80%90Neon)
