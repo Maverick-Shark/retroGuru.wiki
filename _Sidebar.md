@@ -289,6 +289,9 @@
 - [PiDP-8 Troubleshooting](https://obsolescence.wixsite.com/obsolescence/pidp-8-troubleshooting)
 - [PiDP-8 LED panel](https://groups.google.com/g/pidp-8/c/XceExhq7a6E/m/yC54BUiwAgAJ)
 
+## ESPectrum
+* [ESPectrum](https://github.com/Maverick-Shark/retroGuru/wiki/ESPectrum)
+
 ## HP48
 * [HP48](https://github.com/Maverick-Shark/retro/wiki/HP48)
 
