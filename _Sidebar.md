@@ -130,6 +130,8 @@
 * [Somhic](https://github.com/somhi)
 * [Sorgelig](https://github.com/sorgelig)
 
+- [Firmware SPI](https://github.com/Maverick-Shark/retroGuru/wiki/Firmware-MiST)
+
 ## MiSTer
 * [MiSTer](https://github.com/mister-devel/)
 * [MiSTer-unstable-nightlies](https://github.com/MiSTer-unstable-nightlies)
