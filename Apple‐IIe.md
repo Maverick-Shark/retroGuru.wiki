@@ -9,6 +9,8 @@
 * [a2e128 w/Z-80 (by Jesus Arias)](https://www.ele.uva.es/~jesus/a2e128.tgz)
 * [NeoApple2 (PYNQ-Z1 - Xilinx)](https://github.com/zf3/neoapple2)
 
+- [OpenCores Project](https://opencores.org/projects/cpu6502_true_cycle)
+
 ### Forums
 * [MiSTer Forum](https://misterfpga.org/viewtopic.php?t=141&start=270)
 * [MiST Forum](https://www.atari-forum.com/viewtopic.php?t=26839)
@@ -23,8 +25,24 @@
   - https://www.ele.uva.es/~jesus/a2.tgz
   - https://www.ele.uva.es/~jesus/a2e128.tgz
 
-* Project
-  * https://opencores.org/projects/cpu6502_true_cycle
+#### Create CP/M disk files
+
+* Install cpmtools (WSL - Ubuntu):
+```
+$ sudo apt install cpmtools
+```
+
+* Copy, list and remove (Ubuntu):
+```
+$ cpmcp -f apple-do CPM-tetris.dsk TETRIS.PAS 0:TETRIS.PAS
+$ cpmls -f apple-do -l CPM-tetris.dsk
+$ cpmrm -f apple-do CPM-tetris.dsk *.PAS
+```
+* [cpmtools](https://www.cpm8680.com/cpmtools/cpmcp.htm)
+
+#### CP/M Commands
+```
+```
 
 ### CFFA board
 * [CFFA3000_CFv1.5.zip](https://web.archive.org/web/20230916003336/https://dreher.net/projects/CFforAppleII/downloads/CFFA3000/CFFA3000_CFv1.5.zip)
