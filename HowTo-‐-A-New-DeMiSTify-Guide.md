@@ -383,12 +383,14 @@ git reset --hard HEAD~1
 git push --force
 ```
 
-## Edit last commit message from GitHub
-* Open Editor :  
+## Edit/Modify last commit message from GitHub
+* Displays a list of the last 3 commits on the current branch for Edit  
+* and Replace pick with reword before each commit message you want to change:  
 ```
 git rebase -i HEAD~3
 ```
-* Push changes :  
+* Save and close the commit list file.  
+* Force push over the old commit:  
 ```
 git push --force origin master
 ```
