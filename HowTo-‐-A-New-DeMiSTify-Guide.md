@@ -383,6 +383,16 @@ git reset --hard HEAD~1
 git push --force
 ```
 
+## Edit last commit message from GitHub
+* Open Editor :  
+```
+git rebase -i HEAD~3
+```
+* Push changes :  
+```
+git push --force origin master
+```
+
 ## Recover the deleted commits
 ```sh
 git reflog
