@@ -492,6 +492,37 @@ $ git submodule update --remote --merge
 
 ## Update Submodules
 ```
+$ git submodule init
+$ git submodule update
+$ git submodule sync
+
+$ git submodule foreach --recursive git pull origin master.
+$ git submodule update --remote --merge
+```
+```
+# Get the submodule initially
+git submodule add ssh://bla submodule_dir
+git submodule init
+
+# Time passes, submodule upstream is updated
+# and you now want to update
+
+# Change to the submodule directory
+cd submodule_dir
+
+# Checkout desired branch
+git checkout master
+
+# Update
+git pull
+
+# Get back to your project root
+cd ..
+
+# Now the submodules are in the state you want, so
+git commit -am "Pulled down update to submodule_dir
+```
+```
 $ git clone --recurse-submodules --remote-submodules <SSH-repo-URL>
 $ git status
 $ git diff
