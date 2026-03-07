@@ -534,7 +534,7 @@ $ git remote -v
 If origin remote doesn't exist, add it and finally push it:  
 ```
 $ git remote add origin <SSH-repo-URL>
-$ git push --set-upstream origin
+$ git push --set-upstream origin <branch>
 ```
 
 ## Remove a submodule
