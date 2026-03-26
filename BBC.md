@@ -169,3 +169,54 @@ CHAIN""
 - [Acorn CP/M Filesystem Structure](https://mdfs.net/Docs/Comp/Disk/Format/AcornCPM)
 
 * [CP/M for Acorn Z80 CoProcessor](https://mdfs.net/Software/CPM/Acorn/)
+
+- [Torch z80 schematics (z80card.gif)](https://acorn.huininga.nl/pub/docs/circuit%20diagrams/Torch/z80card.gif)
+- [Acorn z80 schematics (Z80 Co-Processor.tif)](https://acorn.huininga.nl/pub/docs/circuit%20diagrams/Acorn/Z80%20Second%20Processor/Z80%20Co-Processor.tif)
+
+* [Disk Tools (SSDtoDSD)](https://mdfs.net/Apps/DiskTools/)
+
+```
+## I/O Map:
+
+&00 - Port A Data I/O, page ROM in
+&01 - Port B Data I/O, page ROM in
+&02 - Port C Data I/O, page ROM in
+&03 - READ(82c55): Control WRITE: Control, page ROM in 
+
+&04 - Port A Data I/O, page ROM out
+&05 - Port B Data I/O, page ROM out
+&06 - Port C Data I/O, page ROM out
+ on reading b7=TxRDY for PortA, b1=RxRDY for PortB
+&07 - READ(82c55): Control WRITE: Control, page ROM in
+
+&10+n - Z80 SIO
+&18+n - Baud rate selection
+
+
+### At the hardware level,
+
+* On the BBC host:
+
+6522 VIA is use for the I/O
+Port A is set for input, PortB is set for output
+CA1 active signals that data is present in PortA
+CB1 active signals that data can be written to PortB
+CA1 and CB1 go active on negative edge
+
+* On the CoPro side:
+
+Z80 PIO used for I/O
+PortA is output, writing to 6522's PortA
+PortB is input, reading from 6522's PortB
+PortC reads 6522's CA1 and CB1 handshake lines
+```
+
+
+#### CP/M
+
+```
+$ bbcbasic
+PDP11 BBC BASIC IV Version 0.45
+(C) Copyright J.G.Harston 1989,2005-2024
+>_
+```
