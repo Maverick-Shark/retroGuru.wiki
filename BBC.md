@@ -175,7 +175,9 @@ CHAIN""
 
 * [Disk Tools (SSDtoDSD)](https://mdfs.net/Apps/DiskTools/)
 
-* [**Forum** - z80 2nd processor](https://stardot.org.uk/forums/viewtopic.php?t=11491)
+- [**Forum** - z80 2nd processor](https://stardot.org.uk/forums/viewtopic.php?t=11491)
+
+* [JG Harston PD Catalogue (8bs.com)](https://8bs.com/catalogue/jgh.htm)
 
 ```
 ## I/O Map:
