@@ -62,7 +62,7 @@
      Ctrl + F10 to quit
 ```
 
-* ROMs
+* ROMs (Master)
 ```sh
 # Ver el contenido de los 16 slots de roms
 >*ROMS
