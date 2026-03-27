@@ -12,7 +12,7 @@
 
 - [Beeb (MiST) by @gyurco](https://github.com/mist-devel/beeb)
 
-### Comandos
+## Comandos
 
 * Discos .vhd (son de lectura)
 ```sh
