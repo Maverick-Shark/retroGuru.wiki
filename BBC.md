@@ -3,8 +3,9 @@
 * [BBC Micro (MiSTer)](https://github.com/MiSTer-devel/BBCMicro_MiSTer)
 * [BBC Micro (MiSTer) by @rampa069](https://github.com/rampa069/BBCMicro_MiSTer)
 
-- [BeepFPGA (MiSTer) by @sharpie7](https://github.com/sharpie7/BeebFpga_MiSTer)
-- [BeepFPGA (MiSTer) by @MacroFPGA](https://github.com/MacroFPGA/BeebFpga_MiSTer)
+- [BeepFpga (MiSTer) by @sharpie7](https://github.com/sharpie7/BeebFpga_MiSTer)
+- [BeepFpga (MiSTer) by @MacroFPGA](https://github.com/MacroFPGA/BeebFpga_MiSTer)
+- [BeepFpga (MiSTer) by @hoglet67](https://github.com/hoglet67/BeebFpga)
 
 * [BBC DeMiSTify by @rampa069](https://github.com/rampa069/BBC_DemiSTify)
 * [BBC DeMiST by @rampa069](https://github.com/rampa069/BBC_Demist)
