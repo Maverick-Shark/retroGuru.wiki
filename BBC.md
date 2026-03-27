@@ -30,6 +30,9 @@
  80000-DFFFF ROMs
 ```
 
+* [BBC Memory Map Part 1](https://8bs.nerdoftheherd.com/8BS32/content/2-b-osmap-1/)
+* [BBC Memory Map Part 2](https://8bs.nerdoftheherd.com/8BS32/content/2-b-osmap-2/)
+
 ### ROM Structure (MiST core)
 
 ```
