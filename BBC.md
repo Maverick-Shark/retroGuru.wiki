@@ -13,9 +13,17 @@
 
 - [Beeb (MiST) by @gyurco](https://github.com/mist-devel/beeb)
 
-## MiST core
+## RAM (SDRAM) map
+```
+ 00000-07FFF Main RAM
+ 08000-08FFF MOS private RAM (Master)
+ 0A000-0BFFF Filing system RAM (Master)
+ 13000-17FFF Shadow RAM (Master)
+ 40000-7FFFF sideways ram access
+ 80000-DFFFF ROMs
+```
 
-### ROM Structure
+### ROM Structure (MiST core)
 
 ```
 -Model B:
