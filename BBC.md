@@ -18,6 +18,8 @@
 * [Acorn MOS ROMs](https://mdfs.net/System/ROMs/AcornMOS/)
 * [BBC ROMs (loaded into a BBC emulator like BeebEm)](https://www.flaxcottage.com/BBC_ROMS/Default.asp)
 
+- [BBC Computer 32K - BBC Microcomputer OS (MOS) 1.20](https://tobylobster.github.io/mos/mos/index.html)
+
 ## RAM (SDRAM) map
 ```
  00000-07FFF Main RAM
