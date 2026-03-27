@@ -13,6 +13,27 @@
 
 - [Beeb (MiST) by @gyurco](https://github.com/mist-devel/beeb)
 
+## MiST core
+
+### ROM Structure
+
+```
+-Model B:
+ 00000 - 03FFF OS12 (Model B)  
+ 04000 - 07FFF MOS  (Master)  
+ 08000 - 0FFFF empty  
+ 10000 - 1FFFF Pages C-D-E-F (or 0-1-2-3)  
+    BASIC, empty, MMFS, empty  
+
+-Master:
+ 20000 - 2FFFF Pages 0-1-2-3  
+    empty, empty, ADFS1-57, MAMMFS  
+ 30000 - 3FFFF empty (RAM area)  
+ 40000 - 5FFFF Pages 8-9-A-B-C-D-E-F  
+    empty, DFS, VIEWSHT, EDIT, BASIC4, ADFS, VIEW, TERMINAL  
+```
+
+
 ## Comandos
 
 * Discos .vhd (son de lectura)
