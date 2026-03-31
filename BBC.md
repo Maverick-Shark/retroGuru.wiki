@@ -10,8 +10,10 @@
 * [BBC DeMiSTify by @rampa069](https://github.com/rampa069/BBC_DemiSTify)
 * [BBC DeMiST by @rampa069](https://github.com/rampa069/BBC_Demist)
 * [BBC DeMiST by @neurorulez](https://github.com/neurorulez/BBC_Demist)
+* [BBC Poseidon DeMiST port by @retrocyrpta](https://github.com/retrocrypta/BBC-Micro-poseidon)
 
 - [Beeb (MiST) by @gyurco](https://github.com/mist-devel/beeb)
+
 
 ## ROMs
 
