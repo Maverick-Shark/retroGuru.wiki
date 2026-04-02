@@ -27,6 +27,30 @@
 
 * [BBC MICRO ROMS](https://www.stairwaytohell.com/roms/index.html?page=homepage)
 
+* [Forum - BBC Model B installed ROM not recognised](https://stardot.org.uk/forums/viewtopic.php?t=30345)
+* **[The BBC Micro ROM Library]**(https://tobylobster.github.io/rom_library/)
+
+- [BBC Model B ROMs](https://www.bbcmicrogames.com/roms.html)
+
+**ROM Copyright Warning:**  
+All of the ROMs on these pages are still copyrighted to their respective owners.
+
+**Model B ROMS**
+- os12.zip - This is the base Operating System for a BBC Model B.
+- basic.zip - This ROMS contains the BBC BASIC Programming language.
+- BBC ROMS.zip - Both of the above ROMS in one ZIP file.
+
+**Master 128 ROMS**
+- master128-ROM.zip - All of the Master 128 ROMS including: DFS, ADFS, MOS, View, Viewsheet, and Terminal.
+
+**6502 Tube ROM**
+- 6502tube-ROM.zip - The 6502 Tube ROM required for Tube Emulation.
+
+**Disk Filing System ROMS**
+- watford-dfs.zip - Watford Electronics DFS 1.44. This is a good ROM for loading all of the games in this web site.
+- acorn-1770-dfs.zip - Acorn 1770 DFS.
+- ADFS.zip - Acorn ADFS. Acorn's Advanced Disk Filing System. Offers many more features than normal DFS, but uses a different format.
+
 ### RAM (SDRAM) map
 ```
  00000-07FFF Main RAM
@@ -177,6 +201,13 @@ BASIC
 
 - NOTE: bbc.vhd contains Prince of Persia game for BBC Master and Bad Apple for BBC Micro too.
 
+
+### Games
+
+* https://www.bbcmicrogames.com/other.html
+* https://www.bbcmicrogames.com/GettingStarted.html
+
+* https://bbcmicro.co.uk/index.php
 
 ### SSD Games
 - https://bbcmicro.co.uk/game.php?id=20  - Arcadians
