@@ -135,6 +135,8 @@
 * [MiST WiKi](https://github.com/mist-devel/mist-board/wiki
 * [MiST How To Develod](https://github.com/mist-devel/mist-board/wiki/HowToDevelopForTheMist)
 
+- [MiST Info](https://joco.homeserver.hu/fpga/mist_en.html)
+
 ## MiSTer
 * [MiSTer](https://github.com/mister-devel/)
 * [MiSTer-unstable-nightlies](https://github.com/MiSTer-unstable-nightlies)
