@@ -1,4 +1,4 @@
-## Cores
+### Cores
 
 * [BBC Micro (MiSTer)](https://github.com/MiSTer-devel/BBCMicro_MiSTer)
 * [BBC Micro (MiSTer) by @rampa069](https://github.com/rampa069/BBCMicro_MiSTer)
@@ -15,7 +15,10 @@
 - [Beeb (MiST) by @gyurco](https://github.com/mist-devel/beeb)
 
 
-## ROMs
+### MiSTer
+* [BBC Micro on MiSTer](https://lushprojects.com/blog/2021/01/bbc-micro-on-mister/)
+
+### ROMs
 
 * [Acorn MOS ROMs](https://mdfs.net/System/ROMs/AcornMOS/)
 * [BBC ROMs (loaded into a BBC emulator like BeebEm)](https://www.flaxcottage.com/BBC_ROMS/Default.asp)
@@ -24,7 +27,7 @@
 
 * [BBC MICRO ROMS](https://www.stairwaytohell.com/roms/index.html?page=homepage)
 
-## RAM (SDRAM) map
+### RAM (SDRAM) map
 ```
  00000-07FFF Main RAM
  08000-08FFF MOS private RAM (Master)
@@ -60,11 +63,11 @@
 * [Memory Mapped IO](https://tobylobster.github.io/mos/mos/S-s3.html#SP4)
 * [Sheila](https://tobylobster.github.io/mos/mos/S-s3.html#SP4)
 
-## DIP Switch (Keyboard)
+### DIP Switch (Keyboard)
 
 * [BBCB DIP Switch configuration](https://www.beebmaster.co.uk/BeebHelp/ConfigBBCB.html)
 
-## Comandos
+### Comandos
 
 * Discos .vhd (son de lectura)
 ```sh
@@ -197,7 +200,7 @@ BASIC
 3: *Exec $.!BOOT
 ```
 
-## UEF Games (Cassette)
+### UEF Games (Cassette)
 
 * [BBC Tapes](https://www.stairwaytohell.com/bbc/tapeimages.html)
 
@@ -216,8 +219,6 @@ CHAIN "ARCADIANS"
 PAGE=&0E00
 CHAIN""
 ```
-### MiSTer
-* [BBC Micro on MiSTer](https://lushprojects.com/blog/2021/01/bbc-micro-on-mister/)
 
 ### Torch z80 / Acorn z80 Co-Processors
 
@@ -242,7 +243,6 @@ CHAIN""
 - [**Forum** - z80 2nd processor](https://stardot.org.uk/forums/viewtopic.php?t=11491)
 
 * [JG Harston PD Catalogue (8bs.com)](https://8bs.com/catalogue/jgh.htm)
-
 
 ### I/O Map:
 ```
