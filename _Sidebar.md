@@ -132,6 +132,9 @@
 
 - [Firmware SPI](https://github.com/Maverick-Shark/retroGuru/wiki/Firmware-MiST)
 
+* [MiST WiKi](https://github.com/mist-devel/mist-board/wiki
+* [MiST How To Develod](https://github.com/mist-devel/mist-board/wiki/HowToDevelopForTheMist)
+
 ## MiSTer
 * [MiSTer](https://github.com/mister-devel/)
 * [MiSTer-unstable-nightlies](https://github.com/MiSTer-unstable-nightlies)
