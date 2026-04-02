@@ -126,7 +126,6 @@ NAME=BBCMASTE
 # and this started ELITE game (in the MMB I found elite was 99)
 ```
 
-
 ### Create a Disk Image
 ```sh
 # This creates a 256MB empty image
@@ -189,7 +188,6 @@ BASIC
 - http://bbcmicro.co.uk/game.php?id=2629 - Circus
 - http://bbcmicro.co.uk/game.php?id=1912 - Carnival
 
-
 **Arcadians**
 * Disc002-Arcadians.ssd
 * Disc Title: ARC
@@ -218,7 +216,8 @@ CHAIN "ARCADIANS"
 PAGE=&0E00
 CHAIN""
 ```
-
+### MiSTer
+* [BBC Micro on MiSTer](https://lushprojects.com/blog/2021/01/bbc-micro-on-mister/)
 
 ### Torch z80 / Acorn z80 Co-Processors
 
@@ -244,9 +243,9 @@ CHAIN""
 
 * [JG Harston PD Catalogue (8bs.com)](https://8bs.com/catalogue/jgh.htm)
 
-```
-## I/O Map:
 
+### I/O Map:
+```
 &00 - Port A Data I/O, page ROM in
 &01 - Port B Data I/O, page ROM in
 &02 - Port C Data I/O, page ROM in
@@ -260,29 +259,26 @@ CHAIN""
 
 &10+n - Z80 SIO
 &18+n - Baud rate selection
-
+```
 
 ### At the hardware level,
-
 * On the BBC host:
-
+```
 6522 VIA is use for the I/O
 Port A is set for input, PortB is set for output
 CA1 active signals that data is present in PortA
 CB1 active signals that data can be written to PortB
 CA1 and CB1 go active on negative edge
-
+```
 * On the CoPro side:
-
+```
 Z80 PIO used for I/O
 PortA is output, writing to 6522's PortA
 PortB is input, reading from 6522's PortB
 PortC reads 6522's CA1 and CB1 handshake lines
 ```
 
-
 #### CP/M
-
 ```
 $ bbcbasic
 PDP11 BBC BASIC IV Version 0.45
