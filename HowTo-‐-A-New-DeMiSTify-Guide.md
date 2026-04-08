@@ -16,6 +16,12 @@ $ git clone --recursive git@github.com:Maverick-Shark/VIC20_MiST.git
 $ cd VIC20_MiST/
 ```
 
+* Clone a branch
+
+```sh
+git clone --branch <branchname> --recursove <remote-repo-url>
+```
+
 * Create a new branch
 
 ```sh
