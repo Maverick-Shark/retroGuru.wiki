@@ -93,6 +93,21 @@ All of the ROMs on these pages are still copyrighted to their respective owners.
 
 ### Comandos
 
+* Useful commands
+```
+*ROMS
+
+*HELP
+*HELP DFS
+
+*CAT
+*DIR
+
+*RUN !BOOT
+*RUN [FILENAME]
+```
+**Shift + Break**(Shift+F12): Executes the default !BOOT file on a dis
+
 * Discos .vhd (son de lectura)
 ```sh
 # Ayuda (Info)
