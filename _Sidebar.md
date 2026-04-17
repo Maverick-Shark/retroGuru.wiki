@@ -72,7 +72,7 @@
 
 - [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
 - [FMTOWNS](https://github.com/Maverick-Shark/retro/wiki/FMTOWNS)
-- [x68000](https://github.com/Maverick-Shark/retro/wiki/x68000)
+- [X68000](https://github.com/Maverick-Shark/retro/wiki/X68000)
 
 ## DeMiSTify
 * [HowTo - A New DeMiSTify Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-%E2%80%90-A-New-DeMiSTify-Guide)
