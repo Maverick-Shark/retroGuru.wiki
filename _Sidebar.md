@@ -26,6 +26,7 @@
 * [Amstrad PCW](https://github.com/Maverick-Shark/retro/wiki/Amstrad%E2%80%90PCW)
 * [Apple //e](https://github.com/Maverick-Shark/retro/wiki/Apple%E2%80%90IIe)
 * [Apple IIgs](https://github.com/Maverick-Shark/retroGuru/wiki/IIgs)
+* [Apple MacPlus](https://github.com/Maverick-Shark/retroGuru/wiki/MacPlus)
 * [Aquarius](https://github.com/Maverick-Shark/retro/wiki/Aquarius)
 * [Atari 800XL](https://github.com/Maverick-Shark/retro/wiki/Atari-800XL)
 * [Atari ST](https://github.com/Maverick-Shark/retro/wiki/Atari-ST)
