@@ -330,7 +330,7 @@ NOTE: Down use v0.4a (it fails under g++ v4.8 and up).
 $ make install
 ```
 
-**CTools**
+**CTools**  
 
 The file below contains some DOS and LINUX tools that can help you in processing Commodore CP/M disk images, including adding or extracting CP/M files from the CP/M .D64 image file:
 
@@ -350,9 +350,63 @@ Some examples of use on the command-line are:
 
         C:\CPMFILES>ctools example.d64 p *.com
 
-How to
+**How to**  
+
+* Create .d71 file  
 ```sh
-```
+$ cformat -2 cpm3.d71
+```  
+
+* Copy CP/M files (CPM+.SYS and CCP.COM) with put option, **p**
+```sh
+$ ctools cpm3.d71 p cpm+.sys ccp.com deice.com
+```  
+```sh
+A>DEVICE CONOUT=80COL
+```  
+
+* Or go to CPM3 dir and put all CPM files as foollow:
+```sh
+$ ctools /c128/d71/cpm3.d71 p *
+```  
+
+```sh
+$ ctools nomedisco.d71 d
+
+  Name         Bytes  Recs    Attributes
+-------------- ----- ------- ------------
+A:CPM+    .SYS    26k    196 Dir RW      
+A:CCP     .COM     4k     25 Dir RW      
+-------------- ----- ------- ------------
+   2 file(s)     306k free
+```  
+
+You can used **d** for listing, **g** (get) or **e** (erase).  
+```sh
+$ ctools --help
+
+ctools V0.4  manipulate c64/c128 CP/M disk images
+Copyright (c) 1995-1997  Jochen Metzinger
+
+Usage: ctools [--help] [-i] [-u user-array] image command [options]
+
+-i --initdir           remove SFCB, XFCB and dir labels
+-u --user user-array   set default user array (a-p)
+image                  disk image
+command                tool:
+  c                      check directory (correct with -i)
+  d [file]               show directory
+  e file                 erase file
+  g file                 get file from image
+  h,?                    show this display this help and exit
+  m file                 output dump of file
+  p files                put files onto image
+  r old new              rename old to new
+  t file                 output file
+  u                      unerase files
+
+-h --help              print this help, then exit
+```  
 
 Links:  
 * [Creazione di dischi CP/M per Commodore 128](https://www.sblendorio.eu/Misc/CPM128)
