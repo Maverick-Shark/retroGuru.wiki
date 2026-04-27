@@ -226,6 +226,7 @@ You should be able to be get programs like Turbo PASCAL V3.01A to work in the C1
 ### Links
 * [Running CP/M on the C128](https://celso.io/posts/2024/03/03/c128-cpm/)
 * [Transferring CP/M Programs on the C128](https://retrocomputerman.weebly.com/transferring-cpm-programs-to-the-c128.html#)
+* [CP/M su Commodore 128: non solo “DIR”](https://web.archive.org/web/20170808082123/http://www.retroacademy.it/2015/12/03/8-bit/cpm-commodore-128/1764/)
 
 - [Retroarchive (CP/M Tools)](http://www.retroarchive.org/cpm/)
 - [Retroarchive (CP/M, WordStar)](http://www.retroarchive.org/cpm/text/text.htm)
@@ -237,6 +238,7 @@ You should be able to be get programs like Turbo PASCAL V3.01A to work in the C1
 - [CPMUTools](https://github.com/xahmol/CPMUTools) - Toolset for using the Ultimate II+ cartridge for C128 CP/M
 - [CPMUlt2Tools-v091 (Zimmers)](https://www.zimmers.net/anonftp/pub/cpm/sys/c128/system/CPMUlt2Tools-v091-20231030-1632_d64.zip)
 
+* [Creazione di dischi CP/M per Commodore 128 - ctools](https://www.sblendorio.eu/Misc/CPM128)
 * [ctools (github)](https://github.com/mist64/ctools) ctools - Tools for editing d64 files
 * [ctools (for Windows)](https://www.retroisle.com/commodore/c64128/Articles/c128_cpm.php)
 
