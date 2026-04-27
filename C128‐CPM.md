@@ -371,7 +371,7 @@ $ ctools /c128/d71/cpm3.d71 p *
 ```  
 
 ```sh
-$ ctools nomedisco.d71 d
+$ ctools cpm3.d71 d
 
   Name         Bytes  Recs    Attributes
 -------------- ----- ------- ------------
