@@ -118,6 +118,85 @@ Links:
 -[Forum: Tetris in Turbo Pascal (DE)](https://forum.classic-computing.de/forum/index.php?thread/28442-tetris-in-turbo-pascal/)  
 -[CPM - Tetris clone in Turbo Pascal 3.0](https://c64retr.blogspot.com/2016/09/cpm-tetris-clone-in-turbo-pascal-30.html)  
 
+#### How to Install Turbo Pascal
+
+First download [Turbo Pascal 3.01a](http://www.retroarchive.org/cpm/lang/TP_301A.ZIP) for CP/M-80 and unzip the archive.  
+
+Put at least TINST.* and TURBO.* files onto a disk. The real advantage of not copying all the files is seen if you only have a single drive. The extra room will allow you to edit, compile and run your programs all from the same disk. For instructions on how to create a virtual disk for z80pack look at: [Emulating a CP/M System With z80pack](https://techtinkering.com/articles/emulating-a-cpm-system-with-z80pack/).  
+
+Boot up your CP/M system, put in the disk with TP on it and change to this drive if necessary. In my examples I am using **B:**  
+
+Run the **TINST** program to set up the screen:  
+
+```sh
+B> tinst
+```
+Press **S** for Screen Installation and select the appropriate terminal for your set up. I'm using z80pack, so I select ANSI. You probably don't want to alter this definition so say No to altering it. Then enter the speed in Mhz of your machine. If a suitable terminal isn't listed consult the TP manual for advice.
+
+If you want to configure additional editor commands, you can do this via the Command Installation option. At the very least, if you have them, you'll probably want to configure the page-up, page-down keys as well as the cursor keys to represent character-left, character-right, line-up and line-down. If not press **Q** to quit.  
+
+To start the IDE run:  
+```sh
+B> turbo
+```
+You should now be looking at the Turbo Pascal splash screen, showing the version, copyright message and which terminal is configured. At the bottom you are asked whether to 'Include error messages'. For the moment press **Y**.  
+
+Now you will be presented with the main screen. You have a number of commands on this screen, which are accessed by a single letter.  
+
+To work with a pascal source file, first press **W** and then enter a filename. This is the file that the editor will open and it is also the file that the compiler will compile if you haven't selected a main file.  
+
+To edit the work file, press **E**. The editor uses Wordstar key combinations which you can read more about in the manual. For now the following keys will be useful to know:  
+
+Key command | Action
+-- | --
+CTRL-s | Character Left
+CTRL-d | Character Right
+CTRL-e | Character Up
+CTRL-x | Character Down
+CTRL-k s | Save Document
+CTRL-k d | Quit
+
+You can also use any keys that you configured above with the Command Installation option in **tinst**.  
+
+Files are edited in memory so to save them to disk you press **S** from the main menu.  
+
+To compile and run the work file, or main file if selected, press **R**. Depending on what is set in the compiler options, this will either compile to a **com** file or will compile to memory.  
+
+To try this with the traditional 'Hello, world!' program, set the work file to **hello.pas**, edit the file and enter the following, then quit the editor.  
+
+```sh
+program helloworld;
+begin
+  writeln('Hello, world!');
+end.
+```
+
+Compile and run it by pressing **R** from the main menu. You should see it compile and then say hello to the world.  
+
+The source code for **fizzbuzz.pas** used in this [video](https://youtu.be/acYu0sL9Ol0?si=q24evt8W7DZSggk0) is as follows:  
+
+```sh
+program fizzbuzz(output);
+var
+  i: integer;
+begin
+  for i := 1 to 100 do
+  begin
+    if i mod 15 = 0 then
+      write('FizzBuzz ')
+    else if i mod 3 = 0 then
+      write('Fizz ')
+    else if i mod 5 = 0 then
+      write('Buzz ')
+    else
+      write(i, ' ');
+  end
+end.
+```  
+
+Links:  
+-[Turbo Pascal - A Great Choice for Programming under CPM](https://web.archive.org/web/20170808082123/http://techtinkering.com/2013/03/05/turbo-pascal-a-great-choice-for-programming-under-cpm/)  
+
 #### Running WordStar
 
 [WordStar](https://en.wikipedia.org/wiki/WordStar) was one of the first word processors I used on any computer, so I had to start with it. The illustration above is from the [WordStar Reference Manual](http://www.bitsavers.org/pdf/microPro/Wordstar_3.3/Wordstar_3.3_Reference_Manual_1983.pdf).
