@@ -54,6 +54,7 @@
 * [Soyuz Neon](https://github.com/Maverick-Shark/retroGuru/wiki/Soyuz%E2%80%90Neon)
 * [Tatung Einstein](https://github.com/Maverick-Shark/retro/wiki/Tatung-Einstein)
 * [Timex Sinclair 2068](https://github.com/Maverick-Shark/retroGuru/wiki/TS2068)
+* [TK2000](https://github.com/Maverick-Shark/retroGuru/wiki/TK2000)
 * [TSConf](https://github.com/Maverick-Shark/retro/wiki/TSConf)
 * [Zemmix Neo](https://github.com/Maverick-Shark/retro/wiki/Zemmix%E2%80%90Neo)
 * [ZX81](https://github.com/Maverick-Shark/retro/wiki/ZX81)
