@@ -133,7 +133,7 @@
 
 - [Firmware SPI](https://github.com/Maverick-Shark/retroGuru/wiki/Firmware-MiST)
 
-* [MiST WiKi](https://github.com/mist-devel/mist-board/wiki
+* [MiST WiKi](https://github.com/mist-devel/mist-board/wiki)
 * [MiST How To Develod](https://github.com/mist-devel/mist-board/wiki/HowToDevelopForTheMist)
 
 - [MiST Info](https://joco.homeserver.hu/fpga/mist_en.html)
