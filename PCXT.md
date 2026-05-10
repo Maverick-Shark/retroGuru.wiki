@@ -200,19 +200,19 @@ set_location_assignment PIN_A3 -to BUS_RX
 set_location_assignment PIN_B2 -to BUS_TX2
 set_location_assignment PIN_C5 -to BUS_RX2
 ```
-
-|BUS|PIN|
-|---|---|
-|BUS_TX|PIN_D1|
-|BUS_RX|PIN_A3|
-|BUS_TX1|PIN_AF4|
-|BUS_RX1|PIN_AE5|
-|BUS_TX2|PIN_B2|
-|BUS_RX2|PIN_C55|
-
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" width="250" title="Framework">
-</p>
+<table>
+  <tr><th>BUS</th><th>PIN</th>
+    <th colspan="2" rowspan="7" align="center">
+      <img src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" width="225" title="Board">
+    </th>
+  </tr>
+  <tr><td>BUS_TX</td><td>PIN_D1</td></tr>
+  <tr><td>BUS_RX</td><td>PIN_A3</td></tr>
+  <tr><td>BUS_TX1</td><td>PIN_AF4</td></tr>
+  <tr><td>BUS_RX1</td><td>PIN_AE5</td></tr>
+  <tr><td>BUS_TX2</td><td>PIN_B2</td></tr>
+  <tr><td>BUS_RX2</td><td>PIN_C55</td></tr>
+</table>
 
 ### Atari PC
 * Microsoft MS-DOS 3.21 and GW-BASIC 3.2 “Revision B”
