@@ -191,9 +191,9 @@ Tx PIN_B2
 TX1,RX1 -> 4 pines port!!  
 TX,RX y TX2,RX2 -> Expansion port!!  
 
-* UART
-uart_tx -> D1  
-uart_rx -> A3  
+* UART  
+      uart_tx -> D1  
+      uart_rx -> A3  
 ```
 set_location_assignment PIN_D1 -to BUS_TX
 set_location_assignment PIN_A3 -to BUS_RX
