@@ -61,8 +61,8 @@
 * [ZXNext](https://github.com/Maverick-Shark/retro/wiki/ZXNext)
 * [ZXSpectrum](https://github.com/Maverick-Shark/retroGuru/wiki/ZXSpectrum)
 
-- [PCXT & ao486](https://github.com/Maverick-Shark/retro/wiki/ao486-PCXT)
-- [ao486 GUS](https://github.com/Maverick-Shark/retroGuru/wiki/ao486-GUS)
+- [ao486 (GUS)](https://github.com/Maverick-Shark/retroGuru/wiki/ao486)
+- [PCXT](https://github.com/Maverick-Shark/retro/wiki/PCXT)
 - [PCXT Hardware](https://github.com/Maverick-Shark/retroGuru/wiki/PCXT-Hardware)
 - [PCXT BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/PCXT%E2%80%90Bios)
 - [PCXT RTC](https://github.com/Maverick-Shark/retroGuru/wiki/RTC)
