@@ -1,24 +1,8 @@
 ### Cores
 
-* [ao486 MiSTer](https://github.com/MiSTer-devel/ao486_MiSTer)
-* [ao486 MiSTer w/ opl3 by @gtaylormb](https://github.com/gtaylormb/ao486_MiSTer)
-* [ao486 MiSTer w/ GUS by @xolod79](https://github.com/xolod79/ao486_MiSTer)
-
 - [PCXT](https://github.com/MiSTer-devel/PCXT_MiSTer)
 - [PCXT (by @spark2k06)](https://github.com/spark2k06/PCXT_MiSTer)
 - [PCXT DeMiSTify (by @somhi)](https://github.com/somhi/PCXT_DeMiSTify)
-
-## ao486
-
-### Gravis Sound (GUS)
-* [MiSTer FPGA Forum Topic](https://misterfpga.org/viewtopic.php?f=13&p=101544#p101544)
-
-```
-IOport-240h, IRQ1-11, IRQ2-11, DMA1-7, DMA2-7
-SET ULTRASND=240,7,7,11,11
-Memory 1MB
-DMA doesn't work.
-```
 
 ## PCXT
 
@@ -227,9 +211,52 @@ set_location_assignment PIN_C5 -to BUS_RX2
 |BUS_RX2|PIN_C55|
 
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" width="300" title="Framework">
+  <img src="https://github.com/user-attachments/assets/9bdc95f8-6d8f-44eb-97d6-18c08afa922a" width="250" title="Framework">
 </p>
 
 ### Atari PC
 * Microsoft MS-DOS 3.21 and GW-BASIC 3.2 “Revision B”
 https://www.ataripc.net/pc3-8088/media/pc3-system-disks-ms-dos/  
+
+## Docker
+
+1. Clonas el repositorio:  
+```
+cd ~
+mkdir pcxt
+cd pcxt
+git clone https://github.com/spark2k06/PCXT_MiSTer
+cd PCXT_MiSTer
+```
+2. Te cambias a la rama ega-test:  
+```
+git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/ega-test
+  remotes/origin/main
+``` 
+```
+git switch -c ega-test origin/ega-test
+branch 'ega-test' set up to track 'origin/ega-test'.
+Switched to a new branch 'ega-test'
+```
+```
+git branch
+* ega-test
+  main
+```
+3. Cambias HGC en config.tcl a HGC = 0  
+4. Instalas docker:  
+```
+sudo apt update
+sudo apt install docker.io -y
+```
+5. Arrancas el servicio de docker si no lo está ya:  
+```
+sudo systemctl enable --now docker
+```
+6. Y, por último, ya sintetizas el core siempre que quieras con este comando:    
+```
+docker run --rm -v $(pwd):/build -w /build raetro/quartus:mister quartus_sh --flow compile PCXT.qsf
+```
