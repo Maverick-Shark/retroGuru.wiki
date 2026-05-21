@@ -23,11 +23,16 @@
 * Saltad a los diferentes sistemas
 ```sh
         :help
+
         :exdos
         :basic
         :wp
         :isdos
 ```
+:help, muestra las versines de los sistemas cargados
+
+:isdos, es el cp/m
+:basic, salta al is-basic
 
 * Cambio de unidad
 ```sh
@@ -46,6 +51,17 @@
         HOME   ->  Pause/Hold
         END    ->  Hold
 ```
+
+* Carga de Taps (.tzx) - Core de Kyp para Poseidon
+```sh
+ok
+:load tape: 
+```
+Una vez lanzado el omando de carga del device tape:, se pone en modo SEARCHING y procedemos a cargar el .tzx desde el OSD.
+
+<p align="left">
+  <img width="450" src="https://github.com/user-attachments/assets/aa173cc3-28ff-4bef-ac07-9b203e0c7728" title=":help">
+</p>
 
 ### Links
 * [Elan Enterprise Experience - RW](http://retrowiki.es/viewtopic.php?f=20&t=200039909)
