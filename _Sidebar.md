@@ -46,6 +46,7 @@
 * [EACA EG-2000 Colour Genie](https://github.com/Maverick-Shark/retroGuru/wiki/Colour-Genie)
 * [Elan Enterprise](https://github.com/Maverick-Shark/retro/wiki/ELAN-Enterprise)
 * [Fujitsu FM7](https://github.com/Maverick-Shark/retro/wiki/Fujitsu-FM7)
+* [imsai8080](https://github.com/Maverick-Shark/retroGuru/wiki/imsai8080)
 * [Jupiter ACE](https://github.com/Maverick-Shark/retro/wiki/JupiterACE)
 * [Memotech MTX512](https://github.com/Maverick-Shark/retro/wiki/Memotech-MTX)
 * [MultiComp CP/M](https://github.com/Maverick-Shark/retroGuru/wiki/MultiComp)
