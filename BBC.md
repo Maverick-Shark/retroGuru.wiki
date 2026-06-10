@@ -337,3 +337,11 @@ PDP11 BBC BASIC IV Version 0.45
 (C) Copyright J.G.Harston 1989,2005-2024
 >_
 ```
+
+### Circuits Diagrams
+
+* [Acorn Design Diagrams](https://www.4corn.co.uk/articles/diagrams/)
+
+### BBC Micro Tape games
+
+* [Stream tape games to your BBC micro](https://www.8bitkick.cc/playuef---bbc-micro.html)
