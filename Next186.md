@@ -11,7 +11,7 @@
 * [Next186 DeMiST (by @Somhic)](https://github.com/somhi/Next186)  
 * [Next186 DeMiST (by @robinsonb5)](https://github.com/robinsonb5/Next186_DeMiSTify)  
 
-- [Next186lite (by @spark2k06)](https://github.com/spark2k06/next186lite_graphics_gremlin)  
+- [Next186lite for ZXUno (by @spark2k06)](https://github.com/spark2k06/next186lite_graphics_gremlin)  
 
 * [Next186 for Atlas (CyC1000)](https://github.com/AtlasFPGA/Next186_SoC)  
 
