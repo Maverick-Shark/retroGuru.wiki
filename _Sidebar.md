@@ -68,6 +68,7 @@
 - [PCXT Hardware](https://github.com/Maverick-Shark/retroGuru/wiki/PCXT-Hardware)
 - [PCXT BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/PCXT%E2%80%90Bios)
 - [PCXT RTC](https://github.com/Maverick-Shark/retroGuru/wiki/RTC)
+- [Next186](https://github.com/Maverick-Shark/retroGuru/wiki/Next186)
 - [Commodore PC](https://github.com/Maverick-Shark/retroGuru/wiki/CommodorePC)
 - [XT-IDE & Floppy BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/XTIDE-Floppy-BIOS)
 - [IBM PS1](https://github.com/Maverick-Shark/retroGuru/wiki/IBM-PS1)
