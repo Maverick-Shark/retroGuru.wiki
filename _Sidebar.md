@@ -88,6 +88,8 @@
 
 - [Fast DeMiSTify Guide (by Somhic)](https://github.com/Maverick-Shark/retroGuru/wiki/Fast%E2%80%90DeMiSTify%E2%80%90Guide)
 
+* [MiSTer to MiST procedure](https://github.com/Maverick-Shark/retroGuru/wiki/MiSTer2MiST)  
+
 ## DeMiSTify ports
 * [Core ports](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-ports)
 * [DeMiSTify Links](https://github.com/Maverick-Shark/retro/wiki/DeMiSTify-Links)
