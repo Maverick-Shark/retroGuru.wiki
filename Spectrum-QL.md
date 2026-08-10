@@ -61,7 +61,7 @@ Primer arranque: F1 -> Monitor
 </p>
 
 * Pantalla color Blanco (canal #2): Ejecución de los comandos
-* Pantalla color Rojo (canal #1): Canal por defecto dl resultado de la ejecución de los comandos
+* Pantalla color Rojo (canal #1): Canal por defecto del resultado de la ejecución de los comandos
 * Pantalla color negro (canal #0): Introducción de los comandos (cursor)
 
 ```sh
