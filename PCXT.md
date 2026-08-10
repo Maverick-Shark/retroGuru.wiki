@@ -63,6 +63,12 @@
 </mistergamedescription>
 ```
 
+### FreeDOS
+
+* Freedos_HD.img to .vhd
+* ROMs: ide_xtl.rom, pcxt_micro8088.rom
+* CPU speed: PC/AT 3.5MHz  
+
 ### DOS v1.1
 * [DOS v1.1](https://www.vintagecomputer.net/ibm/dos/)  
 
