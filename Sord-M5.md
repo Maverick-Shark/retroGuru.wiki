@@ -1,13 +1,18 @@
 ### Boot with Basic
 
-* Select **Cartridge: Basic-I** on OSD menu
+* Select **Cartridge: Basic-I** on OSD menu  
+
+### 
+
+* Memory extension: EM-64  
+* Load to ROM: *.rom (i.e. supercobra.bin) ROM: Rename to .bin!!!  
 
 ### Tapuino (with .tzx files, thanks to Rafa Molina) 
 
-* Select **Tape Sound: On** from OSD menu
-* Connect Tapuino to Audio-In
-* Select a .tzx game on Tapuino
-* Put tape command on Basic-I
+* Select **Tape Sound: On** from OSD menu  
+* Connect Tapuino to Audio-In  
+* Select a .tzx game on Tapuino  
+* Put tape command on Basic-I  
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/98e94502-5805-451e-831c-aa9da7afc31b" width=450" title="Tapuino tape">
