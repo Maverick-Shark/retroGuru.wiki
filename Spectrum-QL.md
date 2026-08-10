@@ -73,13 +73,13 @@ dir #0
 ```
 NOTA: canal por defecto #1
 
-* Ejemplos de tramado
+* Ejemplos de tramado:
 ```sh
-paper #1 2,0          (#1: indica el canal; 2: rojo; 0: negro)
+paper #1 2,0          (#1: indica el canal; 2: rojo, 0: negro - Trama de negro y rojo)
 cls
-paper 2,0,1
+paper 2,0,1           (trama horizontal)
 cls
-paper 2,0,2
+paper 2,0,2           (trama vertical)
 cls
 paper 2,0,0
 cls
@@ -100,7 +100,10 @@ ed
 new
 
 # Pasa al modo TV de 8 colores
-wtv mode 8
+wtv mode 8            (wtv 8)
+
+# Salir del programa en ejecución
+CTRL + ESPACIO
 ```
 
 ```sh
