@@ -11,8 +11,9 @@
 
 ### CP/M-86 
 
-* Attach cpm86_8Mb.vhd file to IDE 0-0
-* Select pcxt_5160_09MAY86 as PCXT BIOS
+* Select IBM PCXT model
+* Attach cpm86_8Mb.vhd (rename .img to .vhd) file to IDE 0-0
+* Select pcxt_5160_09MAY86 as PCXT BIOS (or pcxt_ibm.rom bios)
 
 ### Tandy-1000
 
@@ -21,8 +22,11 @@
 * Descargar las BIOS necesarias y colocarlas en el directorio **game/PCXT** correspondiente.  
 * Entrar en el menú de _**System & BIOS**_ y elegir _**Model Tandy 1000**_  
 * En PCXT Bios: **pcxt_pcxt31.rom**  
-* En Tandy BIOS: **tandy.rom** -> **TANDY1T13.ROM**  
+* En Tandy BIOS: **tandy.rom** -> **TANDY1T13.ROM**  (Tandy rom v.01.01.00)
 * En EC00 BIOS: **ide_xtl.rom**  
+* Select CPU Speed: 4.77 MHz  
+
+- ROMs Tandy: [retrograde.inf.ua - Tandy Roms](http://retrograde.inf.ua/tandyroms.htm)  
 
 ### How to play Abadia game (Tandy-1000)
 
