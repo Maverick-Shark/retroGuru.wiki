@@ -6,11 +6,15 @@
 - [PDP2011 by DavidJRichards for OmdazZ FPGA](https://github.com/DavidJRichards/pdp2011)
 
 #### Core (by Rampa)
-* https://github.com/MiSTer-Enhanced/PDP2011_MiSTer
+* [MiSTer-Enhanced by @avillena](https://github.com/MiSTer-Enhanced/PDP2011_MiSTer)
+* [Calypso port by @teiram](https://github.com/teiram/calypso-ports/tree/master/pdp11)
 
 #### PDP2011 (CYC1000)
-* https://pdp2011.sytse.net/wordpress/download/
-* https://github.com/DavidJRichards/pdp2011
+* https://pdp2011.sytse.net/wordpress/download/  
+* https://github.com/DavidJRichards/pdp2011  
+
+- [Atlas FPGA](https://github.com/AtlasFPGA/VT105_PDP2011_CYC1000_ATLAS)  
+- [vt105](https://github.com/AtlasFPGA/vt105_2023_PDP11)  
 
 ### Disk image
 For convenience, I’m putting up my base image of 2.11BSD here. It’s installed according to the page under the HOWTO section, and patches have been applied up to #469.
