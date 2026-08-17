@@ -26,6 +26,6 @@ Tested on VAX and Alpha VMS 7.3 with VT420 terminal and in DecTerm Windows.
 
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/d97dcff1-d9d0-4f5e-bebd-dde5e83e497f" />
 
-### VAX games
+### VAX games (DECUS)
 
 * [VAX Games in PASCAL](https://github.com/mtklr/decus-vax-games)
