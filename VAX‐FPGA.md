@@ -19,6 +19,8 @@
 
 ### Tetris game on OpenVMS 7.3 with PASCAL and VT420 terminal
 
+Tested on VAX and Alpha VMS 7.3 with VT420 terminal and in DecTerm Windows.  
+
 * [Link Facebook - OpenVMS Group](https://www.facebook.com/groups/308062552560462/posts/7894254757274499/)
 * [Source](https://github.com/royedmund/VMS-Tetris)
 
