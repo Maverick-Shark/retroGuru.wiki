@@ -59,6 +59,7 @@
 2. Arrancar el core ZXTRES
 3. Saltamos al modo BASIC pulsando la tecla ESC
 4. Ejecutar: .mbupd rp2mapp.bin
+5. Ejecutar: .mbupd rp2uapp.bin
 ```
 
 ### Legacy mode (no OSD menu)
@@ -97,6 +98,9 @@
 ```
 
 ## Test cores
+
+### Menu MiST
+[MENU MiST](https://github.com/ZXMicroJack/mist-ports/releases)
 
 ### Display Port Carta de Ajuste
 * [DP Test](https://github.com/zxtres/cores/tree/main/test_carta_ajuste)
