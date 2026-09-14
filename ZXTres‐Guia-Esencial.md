@@ -150,6 +150,7 @@
 
 * [Manual](https://zxtres.github.io/wiki/manual_es.html)
 * [ZXUNO](https://github.com/zxdos/zxuno/tree/master/doc)
-* [Manual desUBIKado](http://desubikado.sytes.net/zx-uno-faq-version-desubikado/)
+* [Manual ZXUno by @desUBIKado](http://desubikado.sytes.net/zx-uno-faq-version-desubikado/)
+* [Manual ZXUno by @desUBIKado (archive.org)](https://web.archive.org/web/20240716030028/https://desubikado.sytes.net/zx-uno-faq-version-desubikado/)
 
 - [How To Unbrick ZXTRES](https://github.com/zxtres/wiki/wiki/How-to-Unbrick-ZXTRES-or-Programming-the-Artix7-Xilinx#use-openfpgaloader-program)
