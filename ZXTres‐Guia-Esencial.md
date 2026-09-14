@@ -97,6 +97,9 @@
 > python ZX3_Downloader.py -k a200t -m mist
 ```
 
+## ZXTRES Cores (.zx3 y .bit)
+* [Cores](https://github.com/zxtres/cores/tree/main)
+
 ## MiST Cores
 * [MiST ports](https://github.com/ZXMicroJack/mist-ports/)  
 
