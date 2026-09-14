@@ -5,9 +5,9 @@
 
 ## Modo ZXTRES
 * BIOS - Desde el modo MiST, seleccionar el core ZXTRES y seguidamente mantener apretado la tecla F2
-* Menu ESXDOS - Desde el modo MiST, seleccionar el core ZXTRES y una vez arrancado el core por defecto, apretar la tecla F5
+* Menu ESXDOS - Desde el modo MiST, seleccionar el core ZXTRES y una vez arrancado el core por defecto, apretar la tecla F5. Aparecera el navegador del ESXDOS.
 
-- NOTA: Para arrancar cores .zx3 y .bit, lanzarlos desde el menu ESXDOS
+- NOTA: Para arrancar cores .zx3 y .bit, lanzarlos desde el navegador del ESXDOS seleccionando el fichero .zx3 o .bit y Enter.
 
 * Teclas de función:
 
@@ -57,7 +57,7 @@
 ```sh
 1. Copiar RP2MAPP.BIN y RP2UAPP.BIN (mist-zx3-fw-only-mb2-0203.zip) en la raiz de la SD
 2. Arrancar el core ZXTRES
-3. Saltamos al modo BASIC pulsando la tecla ESC
+3. Saltamos al modo BASIC pulsando la tecla ESC (este paso puede que no sea necesario)
 4. Ejecutar: .mbupd rp2mapp.bin
 5. Ejecutar: .mbupd rp2uapp.bin
 ```
