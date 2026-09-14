@@ -98,7 +98,12 @@
 ```
 
 ## MiST Cores
-* [MiST ports](https://github.com/ZXMicroJack/mist-ports/)
+* [MiST ports](https://github.com/ZXMicroJack/mist-ports/)  
+
+   - Menu  
+   - QL  
+   - Spectrum
+   - ZXTRES  
 
 ### Menu MiST
 * [MENU MiST](https://github.com/ZXMicroJack/mist-ports/releases)
