@@ -97,10 +97,13 @@
 > python ZX3_Downloader.py -k a200t -m mist
 ```
 
-## Test cores
+## MiST Cores
+* [MiST ports](https://github.com/ZXMicroJack/mist-ports/)
 
 ### Menu MiST
-[MENU MiST](https://github.com/ZXMicroJack/mist-ports/releases)
+* [MENU MiST](https://github.com/ZXMicroJack/mist-ports/releases)
+
+## Test cores
 
 ### Display Port Carta de Ajuste
 * [DP Test](https://github.com/zxtres/cores/tree/main/test_carta_ajuste)
