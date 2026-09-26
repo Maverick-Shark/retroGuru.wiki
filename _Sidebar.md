@@ -255,9 +255,10 @@
 * [Comandos](https://github.com/Maverick-Shark/retro/wiki/Comandos)
 * [CompactFlash image](https://github.com/Maverick-Shark/retro/wiki/4GB-CF)
 * [PiStorm](https://github.com/Maverick-Shark/retro/wiki/PiStorm32-y-Emu68)
+* [xSysInfo](https://github.com/reinauer/xSysInfo)  
 
 ## 6502
-* [6502](https://github.com/Maverick-Shark/retroGuru/wiki/6502)
+- [6502](https://github.com/Maverick-Shark/retroGuru/wiki/6502)
 
 ## VGA & 15 KHz
 * [VGA](https://github.com/Maverick-Shark/retro/wiki/VGA)
@@ -274,6 +275,9 @@
 
 ## MAC
 * [MAC](https://github.com/Maverick-Shark/retro/wiki/Mac)
+
+## MT32-Pi
+* [MT32-Pi](https://github.com/metaneutrons/mt32-pi)  
 
 ## DOS
 * [Instalar PC-DOS 7.1](https://github.com/Maverick-Shark/retro/wiki/PC%E2%80%90DOS-7.1)
