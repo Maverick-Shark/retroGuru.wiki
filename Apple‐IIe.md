@@ -1,7 +1,8 @@
 ### Cores
-* [MiSTer](https://github.com/MiSTer-devel/Apple-II_MiSTer)
-* [MiSTer Unstable](https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer)
-* [MiSTer - newsdee](https://github.com/Newsdee/Apple-II_MiSTer)
+* [MiSTer](https://github.com/MiSTer-devel/Apple-II_MiSTer)  
+* [MiSTer Unstable](https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer)  
+* [MiSTer by @newsdee](https://github.com/Newsdee/Apple-II_MiSTer)  
+* [MiSTer w/ SoftDisk by @jsmolina](https://github.com/jsmolina/Apple-II_MiSTer/tree/feat-Softdisk)  
 
 - [MiST](https://github.com/gyurco/apple2efpga)
 - [Poseidon](https://github.com/retrocrypta/apple2efpga_poseidon)
