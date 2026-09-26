@@ -35,3 +35,7 @@
 - [UnRenamed Files (Docs)](https://archive.org/details/unrenamed-files-commodore-amiga-docs-books-codes)
 
 * [Amiga Museum](https://amigamuseum.emu-france.info/Fichiers/ADF/)
+
+### Soft
+
+* [xSysInfo](https://github.com/reinauer/xSysInfo/releases)
