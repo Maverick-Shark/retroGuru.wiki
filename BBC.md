@@ -352,6 +352,7 @@ PDP11 BBC BASIC IV Version 0.45
 * [BBC MMFS - Higgy’s MMBEEB](https://www.richud.com/wiki/BBC_MMFS)
 
 - [Beeb-MMB tool](https://github.com/ch570512/Beeb-MMB)
+- [MMBExplorer v1.3.1 (RetroTools)](https://github.com/robcfg/retrotools/releases/)
 
 * [BBC Docs and Files (RetroClinic)](http://www.retroclinic.com/docs/index.htm)
 * [BEEB.MMB File v1.02 for MicroSPI.](http://www.retroclinic.com/docs/BEEBMMB.zip)
