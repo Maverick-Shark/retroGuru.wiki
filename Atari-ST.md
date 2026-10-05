@@ -7,7 +7,7 @@
 
 ### HowTo
 1. Copy releases/**Falcon_< date >.rbf** to _Computer/ on the SD card.
-2. Copy MiSTer_falcon_updated.bin to /media/fat/MiSTer_falcon and put it on at MiSTer.ini
+2. Copy MiSTer_falcon_updated.bin to **/media/fat/MiSTer_falcon** and put it on at **MiSTer.ini**
 3. TOS: put a 512 KB **TOS 4.0x** or EmuTOS image in **games/Falcon/boot.rom**
    (loaded at every start), or load one from the OSD ("Load TOS").  EmuTOS
    (etos512*.img) is free and boots from IDE and SCSI without a driver.
