@@ -30,7 +30,7 @@
 * [Apple MacLC](https://github.com/Maverick-Shark/retroGuru/wiki/MacLC)
 * [Aquarius](https://github.com/Maverick-Shark/retro/wiki/Aquarius)
 * [Atari 800XL](https://github.com/Maverick-Shark/retro/wiki/Atari-800XL)
-* [Atari ST](https://github.com/Maverick-Shark/retro/wiki/Atari-ST)
+* [Atari ST/E & Falcon](https://github.com/Maverick-Shark/retro/wiki/Atari-ST)
 * [BBC](https://github.com/Maverick-Shark/retro/wiki/BBC)
 * [BK0011M](https://github.com/Maverick-Shark/retro/wiki/BK0011M)
 * [C16](https://github.com/Maverick-Shark/retro/wiki/C16)
