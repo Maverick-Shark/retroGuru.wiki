@@ -1,3 +1,18 @@
+## Atari Falcon (68030)
+
+* [Falcon Core for MiSTer by @apolkosnik](https://misterfpga.org/viewtopic.php?t=10916&start=30)
+
+- [TOS 4.06+](https://blogatari.blogspot.com/2026/01/tos-406-falcon-030.html)
+- [Atari 68k TOS](https://warpclassic68k.blogspot.com/p/dl_30.html)
+
+### HowTo
+1. Copy releases/**Falcon_<date>.rbf** to _Computer/ on the SD card.
+2. TOS: put a 512 KB **TOS 4.0x** or EmuTOS image in **games/Falcon/boot.rom**
+   (loaded at every start), or load one from the OSD ("Load TOS").  EmuTOS
+   (etos512*.img) is free and boots from IDE and SCSI without a driver.
+3. Disks from the OSD: floppy A/B (.ST), IDE master/slave and SCSI 0/1
+   (.vhd, .img, .hdf), SCSI 2 CD-ROM (.iso, .cue/.bin).
+4. Monitor: OSD "Monitor" (VGA, RGB, TV, mono) is what TOS sees in $FF8006.
 
 ## Spectre - Mac Emulation
 
