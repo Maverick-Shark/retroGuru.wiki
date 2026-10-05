@@ -6,7 +6,7 @@
 - [Atari 68k TOS](https://warpclassic68k.blogspot.com/p/dl_30.html)
 
 ### HowTo
-1. Copy releases/**Falcon_<date>.rbf** to _Computer/ on the SD card.
+1. Copy releases/**Falcon_< date >.rbf** to _Computer/ on the SD card.
 2. TOS: put a 512 KB **TOS 4.0x** or EmuTOS image in **games/Falcon/boot.rom**
    (loaded at every start), or load one from the OSD ("Load TOS").  EmuTOS
    (etos512*.img) is free and boots from IDE and SCSI without a driver.
