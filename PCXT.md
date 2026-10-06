@@ -1,8 +1,10 @@
 ### Cores
 
-- [PCXT](https://github.com/MiSTer-devel/PCXT_MiSTer)
-- [PCXT (by @spark2k06)](https://github.com/spark2k06/PCXT_MiSTer)
-- [PCXT DeMiSTify (by @somhi)](https://github.com/somhi/PCXT_DeMiSTify)
+* [PCXT](https://github.com/MiSTer-devel/PCXT_MiSTer)
+* [PCXT (by @spark2k06)](https://github.com/spark2k06/PCXT_MiSTer)
+* [PCXT DeMiSTify (by @somhi)](https://github.com/somhi/PCXT_DeMiSTify)
+
+- [XT Core - Math Coprocessors, 8087 -> 80387 (same Pentium ISA) and new cores](https://misterfpga.org/viewtopic.php?t=10938&sid=e4eb3d0c0c638c1bb5313ffa52f078d9)
 
 ## PCXT
 
