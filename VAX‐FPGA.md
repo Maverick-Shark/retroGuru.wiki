@@ -7,7 +7,8 @@
 
 * An Implementation of a Dual-Processor System on FPGA: [Nios-II](https://www.researchgate.net/figure/A-Typical-Nios-II-Processor-Block-Diagram-14_fig1_368572645)
 
-- [Simple VAX Kernel (SVK) by @javimunhoz](https://github.com/javimunhoz/vax-kernel/tree/master)
+- [Simple VAX Kernel (SVK) by @javimunhoz](https://github.com/javimunhoz/vax-kernel/tree/master)  
+- [VAX virtual baremetal programming](http://javiermunhoz.com/blog/2013/09/10/vax-virtual-bare-metal-programming.html)  
 
 ### Forums
 
