@@ -34,6 +34,17 @@ Input breakpoint: 000000001
 >
 ```
 
+* To run .EXE programs:
+```
+>FR00000000 200
+>G
+```
+* To run .BIN programs:
+```
+>FR00000000 1000
+>G
+```
+
 ### Install OpenVMS v7.1 on VAX simh (vax8600)
 
 * [Build VAX Simulator & Install OpenVMS](https://www.openvmshobby.com/vax-vms/openvms-on-vax-simh/)
