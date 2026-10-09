@@ -1,13 +1,38 @@
 ### VAX-11/780 FPGA Implementation
 
 * SOURCE: https://github.com/glennswest/vax
-
 * DEC VAX-11/750 CPU RTL Model: https://github.com/peterbjornx/comet-rtl  
-
 * An Implementation of a Dual-Processor System on FPGA: [Nios-II](https://www.researchgate.net/figure/A-Typical-Nios-II-Processor-Block-Diagram-14_fig1_368572645)
 
 ### MiSTer Forum
+
 * https://misterfpga.org/viewtopic.php?t=9769
+
+### DEC-VAX (by Anders "ragge" Magnusson)
+
+* [First new vax in ...30 years? :-) - NetBSD Forum](https://mail-index.netbsd.org/port-vax/2021/07/03/msg003899.html)  
+* Photo of the "vax": https://www.ludd.ltu.se/~ragge/pics/IMG_0837.jpg  
+
+- [EVKAA.EXE (v8.0)](https://github.com/simh/simh/raw/master/VAX/tests/evkaa.exe)
+```
+>FR00000000 200
+>G
+EVKAA V10.4 Hardcore Instruction Test
+
+Hit any key to continue
+EVKAA   V10.4 pass # 1(X) done!
+EVKAA   V10.4 pass # 19(X) done!
+EVKAA   V10.4 pass # 32(X) done!
+EVKAA   V10.4 pass # 4B(X) done!
+EVKAA   V10.4 pass # 64(X) done!
+EVKAA   V10.4 pass # 7D(X) done!
+EVKAA   V10.4 pass # 96(X) done!
+EVKAA   V10.4 pass # AF(X) done!
+EVKAA   V10.4 pass # C8(X) done!
+EVKAA   V10.4 pass # E1(X) done!^C
+Input breakpoint: 000000001
+>
+```
 
 ### Terminal VT-100
 
