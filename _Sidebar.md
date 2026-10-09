@@ -54,6 +54,7 @@
 * [Sinclair QL](https://github.com/Maverick-Shark/retro/wiki/Sinclair-QL) [QL](https://github.com/Maverick-Shark/retro/wiki/Spectrum-QL)
 * [Sord M5](https://github.com/Maverick-Shark/retroGuru/wiki/Sord-M5)
 * [Soyuz Neon](https://github.com/Maverick-Shark/retroGuru/wiki/Soyuz%E2%80%90Neon)
+* [SS - SunSolaris](https://github.com/Maverick-Shark/retroGuru/wiki/SS)
 * [Tatung Einstein](https://github.com/Maverick-Shark/retro/wiki/Tatung-Einstein)
 * [Timex Sinclair 2068](https://github.com/Maverick-Shark/retroGuru/wiki/TS2068)
 * [TK2000](https://github.com/Maverick-Shark/retroGuru/wiki/TK2000)
