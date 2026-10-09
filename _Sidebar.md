@@ -73,7 +73,7 @@
 - [Commodore PC](https://github.com/Maverick-Shark/retroGuru/wiki/CommodorePC)
 - [XT-IDE & Floppy BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/XTIDE-Floppy-BIOS)
 
-* [PCAT(]https://github.com/Maverick-Shark/retroGuru/wiki/PCAT)
+* [PCAT](https://github.com/Maverick-Shark/retroGuru/wiki/PCAT)
 * [IBM PS1](https://github.com/Maverick-Shark/retroGuru/wiki/IBM-PS1)
 
 - [Assembler (Debug)](https://github.com/Maverick-Shark/retroGuru/wiki/Assembler)
