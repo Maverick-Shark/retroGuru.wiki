@@ -72,13 +72,15 @@
 - [Next186](https://github.com/Maverick-Shark/retroGuru/wiki/Next186)
 - [Commodore PC](https://github.com/Maverick-Shark/retroGuru/wiki/CommodorePC)
 - [XT-IDE & Floppy BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/XTIDE-Floppy-BIOS)
-- [IBM PS1](https://github.com/Maverick-Shark/retroGuru/wiki/IBM-PS1)
 
-* [Assembler (Debug)](https://github.com/Maverick-Shark/retroGuru/wiki/Assembler)
+* [PCAT(]https://github.com/Maverick-Shark/retroGuru/wiki/PCAT)
+* [IBM PS1](https://github.com/Maverick-Shark/retroGuru/wiki/IBM-PS1)
 
-- [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
-- [FMTOWNS](https://github.com/Maverick-Shark/retro/wiki/FMTOWNS)
-- [X68000](https://github.com/Maverick-Shark/retro/wiki/X68000)
+- [Assembler (Debug)](https://github.com/Maverick-Shark/retroGuru/wiki/Assembler)
+
+* [Nec PC-8801](https://github.com/Maverick-Shark/retro/wiki/PC8801)
+* [FMTOWNS](https://github.com/Maverick-Shark/retro/wiki/FMTOWNS)
+* [X68000](https://github.com/Maverick-Shark/retro/wiki/X68000)
 
 ## DeMiSTify
 * [HowTo - A New DeMiSTify Guide](https://github.com/Maverick-Shark/retro/wiki/HowTo-%E2%80%90-A-New-DeMiSTify-Guide)
