@@ -34,6 +34,10 @@ Input breakpoint: 000000001
 >
 ```
 
+### Install OpenVMS v7.1 on VAX simh (vax8600)
+
+* [Build VAX Simulator & Install OpenVMS](https://www.openvmshobby.com/vax-vms/openvms-on-vax-simh/)
+
 ### Terminal VT-100
 
 * [FPGA VT-100](https://github.com/aap/fpga-vt)  
