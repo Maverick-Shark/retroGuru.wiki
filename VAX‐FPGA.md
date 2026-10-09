@@ -14,14 +14,13 @@
 
 * [MiSTer FPGA forum](https://misterfpga.org/viewtopic.php?t=9769)
 * [VCFED Forum](https://forum.vcfed.org/index.php?threads/vax-in-an-fpga.1215827/)
-* []()
 
-### DEC-VAX (by Anders "ragge" Magnusson)
+#### DEC-VAX (by Anders "ragge" Magnusson)
+- [First new vax in ...30 years? :-)](https://mail-index.netbsd.org/port-vax/2021/07/03/msg003899.html)
+- Photo of the "vax": https://www.ludd.ltu.se/~ragge/pics/IMG_0837.jpg 
+- [New vax - implementation :-)](https://mail-index.netbsd.org/port-vax/2021/07/03/msg003900.html)
 
-* [First new vax in ...30 years? :-) - NetBSD Forum](https://mail-index.netbsd.org/port-vax/2021/07/03/msg003899.html)  
-* Photo of the "vax": https://www.ludd.ltu.se/~ragge/pics/IMG_0837.jpg  
-
-- [EVKAA.EXE (v8.0)](https://github.com/simh/simh/raw/master/VAX/tests/evkaa.exe)
+* [EVKAA.EXE (v8.0)](https://github.com/simh/simh/raw/master/VAX/tests/evkaa.exe)
 ```
 >FR00000000 200
 >G
