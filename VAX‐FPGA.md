@@ -1,12 +1,17 @@
 ### VAX-11/780 FPGA Implementation
 
-* SOURCE: https://github.com/glennswest/vax
-* DEC VAX-11/750 CPU RTL Model: https://github.com/peterbjornx/comet-rtl  
+* [DEC-VAX by @ragge0](https://github.com/ragge0/dec_vax)  
+
+- SOURCE: https://github.com/glennswest/vax
+- DEC VAX-11/750 CPU RTL Model: https://github.com/peterbjornx/comet-rtl  
+
 * An Implementation of a Dual-Processor System on FPGA: [Nios-II](https://www.researchgate.net/figure/A-Typical-Nios-II-Processor-Block-Diagram-14_fig1_368572645)
 
-### MiSTer Forum
+### Forums
 
-* https://misterfpga.org/viewtopic.php?t=9769
+* [MiSTer FPGA forum](https://misterfpga.org/viewtopic.php?t=9769)
+* [VCFED Forum](https://forum.vcfed.org/index.php?threads/vax-in-an-fpga.1215827/)
+* []()
 
 ### DEC-VAX (by Anders "ragge" Magnusson)
 
@@ -44,6 +49,10 @@ Input breakpoint: 000000001
 >FR00000000 1000
 >G
 ```
+
+### VAX/VMS v4.7 "Turnkey"
+
+* [VAX/VMS v4.7 “Turnkey” Distribution](https://cmg.telegraphics.net/classiccmp/vms/vms_tk.html)
 
 ### Install OpenVMS v7.1 on VAX simh (vax8600)
 
