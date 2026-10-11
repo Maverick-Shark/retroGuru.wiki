@@ -118,7 +118,7 @@
 - [Neurorulez](https://github.com/neurorulez)
 - [Ingloriond](https://github.com/ingloriond)
 - [Somhi](https://github.com/somhi)
-- [Shaeon](https://github.com/shaeon)
+- [Shaeon (cpalm)](https://github.com/shaeon)
 - [Gyurco](https://github.com/gyurco)
 - [ManuFerHi](https://github.com/ManuFerHi)
 - [Kyp (Ricardo)](https://github.com/kyp069)
@@ -138,16 +138,17 @@
 * [Cores](https://github.com/mist-devel/mist-binaries/tree/master/cores)
 * [Firmware](https://github.com/mist-devel/mist-binaries/tree/master/firmware)
 * [MiST-Devel](https://github.com/orgs/mist-devel)
-* [Gyurco](https://github.com/gyurco)
-* [Somhic](https://github.com/somhi)
-* [Sorgelig](https://github.com/sorgelig)
 
-- [Firmware SPI](https://github.com/Maverick-Shark/retroGuru/wiki/Firmware-MiST)
+- [Gyurco](https://github.com/gyurco)
+- [Somhic](https://github.com/somhi)
+- [Sorgelig](https://github.com/sorgelig)
 
-* [MiST WiKi](https://github.com/mist-devel/mist-board/wiki)
-* [MiST How To Develod](https://github.com/mist-devel/mist-board/wiki/HowToDevelopForTheMist)
+* [Firmware SPI](https://github.com/Maverick-Shark/retroGuru/wiki/Firmware-MiST)
 
-- [MiST Info](https://joco.homeserver.hu/fpga/mist_en.html)
+- [MiST WiKi](https://github.com/mist-devel/mist-board/wiki)
+- [MiST How To Develod](https://github.com/mist-devel/mist-board/wiki/HowToDevelopForTheMist)
+
+* [MiST Info](https://joco.homeserver.hu/fpga/mist_en.html)
 
 ## MiSTer
 * [MiSTer](https://github.com/mister-devel/)
@@ -198,10 +199,11 @@
 
 - [Cores ported to ZXTres](https://github.com/zxtres/cores)
 - Mist Cores ported to ZXTRES: (soon)
-- [GitHub MicroJack](https://github.com/ZXMicroJack)
-- [GitHub Ingloriond](https://github.com/ingloriond)
 
-* [ZX3 Downloader](https://github.com/kounch/ZX3_Downloader/blob/main/ZX3_Downloader.py)
+* [GitHub MicroJack](https://github.com/ZXMicroJack)
+* [GitHub Ingloriond](https://github.com/ingloriond)
+
+- [ZX3 Downloader](https://github.com/kounch/ZX3_Downloader/blob/main/ZX3_Downloader.py)
 
 ## SiDi
 * [SiDi-PFGA ManuFerHi](https://github.com/ManuFerHi/SiDi-FPGA)
