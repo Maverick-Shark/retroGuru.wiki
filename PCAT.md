@@ -10,7 +10,7 @@
 - [BIOS](http://chukaev.ru54.com/bios_en.htm)
 - [RetroBIOS](https://github.com/Abdess/retrobios/tree/main/bios/IBM/PC)
 
-- [AMI386 BIOS](https://github.com/Abdess/retrobios/blob/main/bios/PC/PCem/roms/ami386) 
+* [AMI386 BIOS](https://github.com/Abdess/retrobios/blob/main/bios/PC/PCem/roms/ami386) 
 
 ## z386
 * [z386 (by @jsmolina)](https://github.com/jsmolina/z486_MiSTer)  
