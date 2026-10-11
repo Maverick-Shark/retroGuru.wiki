@@ -74,6 +74,7 @@
 - [XT-IDE & Floppy BIOS](https://github.com/Maverick-Shark/retroGuru/wiki/XTIDE-Floppy-BIOS)
 
 * [PCAT](https://github.com/Maverick-Shark/retroGuru/wiki/PCAT)
+* [z486 (by @jsmolina)](https://github.com/jsmolina/z486_MiSTer)
 * [IBM PS1](https://github.com/Maverick-Shark/retroGuru/wiki/IBM-PS1)
 
 - [Assembler (Debug)](https://github.com/Maverick-Shark/retroGuru/wiki/Assembler)
