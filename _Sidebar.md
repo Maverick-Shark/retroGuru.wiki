@@ -123,6 +123,8 @@
 - [ManuFerHi](https://github.com/ManuFerHi)
 - [Kyp (Ricardo)](https://github.com/kyp069)
 
+* [Turri21](https://github.com/turri21)
+
 ## Other Developers
 * [Spark (Aitor)](https://github.com/spark2k06/)
 
