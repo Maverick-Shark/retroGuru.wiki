@@ -1,7 +1,7 @@
 ## Sun Solaris MiSTer Core
 
-* [Sun-2 by MiSTer](https://github.com/MiSTer-devel/Sun-2_MiSTer)
-* [Sun-3 by MiSTer](https://github.com/MiSTer-devel/Sun-3_MiSTer)
+* [Sun-2 for MiSTer](https://github.com/MiSTer-devel/Sun-2_MiSTer)
+* [Sun-3 for MiSTer](https://github.com/MiSTer-devel/Sun-3_MiSTer)
 
 - [NewSunSparcStation20 for MiSTer](https://github.com/danifunker/NewSunSparcStation20_MiSTer)
 
