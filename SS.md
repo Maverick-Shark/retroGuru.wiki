@@ -11,7 +11,9 @@
 ### Images
 
 * [archive MiSTer Sun](https://archive.org/download/MiSTer_Sun/)
-* [https://forum.vcfed.org/index.php?threads/sun-3-60-3-80-sunos-4-1-1u1-zuluscsi-images.1248445/](Sun 3/60, 3/80 SunOS 4.1.1U1 ZuluSCSI images)  
+
+- [Sun 3/60, 3/80 SunOS 4.1.1U1 ZuluSCSI images](https://forum.vcfed.org/index.php?threads/sun-3-60-3-80-sunos-4-1-1u1-zuluscsi-images.1248445/)  
+- [HP-UX 10.20 (archive.org)](https://archive.org/details/hpux_20200510)  
 
 ### Commands
 
