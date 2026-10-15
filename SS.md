@@ -5,6 +5,9 @@
 
 - [NewSunSparcStation20 for MiSTer](https://github.com/danifunker/NewSunSparcStation20_MiSTer)
 
+### Forums
+* [Sun-2 for MiSTer](https://misterfpga.org/viewtopic.php?t=10937)
+
 ### Images
 
 * [archive MiSTer Sun](https://archive.org/download/MiSTer_Sun/)
