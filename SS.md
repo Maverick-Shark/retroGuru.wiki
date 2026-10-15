@@ -1,5 +1,26 @@
 ## Sun Solaris MiSTer Core
 
+* [Sun-2 MiSTer](https://github.com/MiSTer-devel/Sun-2_MiSTer)
+* [Sun-3 MiSTer](https://github.com/MiSTer-devel/Sun-3_MiSTer)
+
+### Images
+
+* [archive MiSTer Sun](https://archive.org/download/MiSTer_Sun/)
+
+### Commands
+
+```
+login: root
+# fsck
+# stty erase ^H
+# date; logname
+# shutdown now
+```
+
+* [Basic SunOS Commands](https://docs.oracle.com/cd/E19455-01/806-2902/6jc3b36ct/index.html)  
+
+### TEMLIB
+
 * [TEMLIB MiSTer](https://temlib.org/pub/mister/)  
 * [TEMLIB SS MiSTer core](https://temlib.org/pub/mister/SS/)  
 
