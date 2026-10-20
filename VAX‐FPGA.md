@@ -2,8 +2,8 @@
 
 * [DEC-VAX by @ragge0](https://github.com/ragge0/dec_vax)  
 
-- SOURCE: https://github.com/glennswest/vax
-- DEC VAX-11/750 CPU RTL Model: https://github.com/peterbjornx/comet-rtl  
+- [VAX by @glennwest](https://github.com/glennswest/vax)
+- [Comet-trl - DEC VAX-11/750 CPU RTL Model by @peterbjornx](https://github.com/peterbjornx/comet-rtl  )
 
 * An Implementation of a Dual-Processor System on FPGA: [Nios-II](https://www.researchgate.net/figure/A-Typical-Nios-II-Processor-Block-Diagram-14_fig1_368572645)
 
