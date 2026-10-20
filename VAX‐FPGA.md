@@ -19,6 +19,8 @@
 - [First new vax in ...30 years? :-)](https://mail-index.netbsd.org/port-vax/2021/07/03/msg003899.html)
 - Photo of the "vax": https://www.ludd.ltu.se/~ragge/pics/IMG_0837.jpg 
 - [New vax - implementation :-)](https://mail-index.netbsd.org/port-vax/2021/07/03/msg003900.html)
+- [New Vax - future directions](https://mail-index.netbsd.org/port-vax/2021/11/24/msg004077.html)
+- [Thoughts about IEEE floating point (-ish) on vax](https://mail-index.netbsd.org/port-vax/2026/06/13/msg005465.html)
 
 * [EVKAA.EXE (v8.0)](https://github.com/simh/simh/raw/master/VAX/tests/evkaa.exe)
 ```
