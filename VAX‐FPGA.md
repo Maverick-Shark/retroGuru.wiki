@@ -51,6 +51,30 @@ Input breakpoint: 000000001
 >FR00000000 1000
 >G
 ```
+### Diagnostics
+
+* mmutest.bin, bench.bin (Load 0x1000, Start: Load Address)
+
+* evkaa_v8.0.exe (Load 0x0, Start 0x200)
+
+* evkae_ds.bin (Load 0x0, Start 0x200)
+```
+DS> START/TEST:1:2
+DS> START/TEST:4
+DS> START/TEST:4:11
+DS> START
+```
+
+* evkab_ds.bin (Load 0x0, Start 0x200)
+```
+DS> SET FLAGS TRACE
+DS> START
+```
+* evkac_ds.bin (Load 0x0, Start 0x200)
+```
+DS> SET FLAGS TRACE,QUICK
+DS> START
+```
 
 ### VAX/VMS v4.7 "Turnkey"
 
