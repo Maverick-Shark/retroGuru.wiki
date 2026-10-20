@@ -82,9 +82,10 @@ DS> START
 
 * [VAX/VMS v4.7 “Turnkey” Distribution](https://cmg.telegraphics.net/classiccmp/vms/vms_tk.html)
 
-### Install OpenVMS v7.1 on VAX simh (vax8600)
+### Install OpenVMS v7.1 on VAX simh (vax8600) ***
 
 * [Build VAX Simulator & Install OpenVMS](https://www.openvmshobby.com/vax-vms/openvms-on-vax-simh/)
+* [OpenVMS on VAx - simh (archive.org)](https://web.archive.org/web/20260622180117/https://www.openvmshobby.com/vax-vms/openvms-on-vax-simh/)
 
 ### Simh
 * [Simh Simulator](https://www.9track.net/simh/)
