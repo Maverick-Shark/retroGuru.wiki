@@ -82,6 +82,10 @@ DS> START
 ```
 ### Hardware Documentation
 * [VAX Hardware Documentation (vaxhaven.com](https://www.vaxhaven.com/EK-)  
+ 
+- [VAX DS - Diagnostic Supewrvisor](https://gunkies.org/wiki/VAX_Diagnostic_Supervisor)  
+- [UNIBUS](https://gunkies.org/wiki/UNIBUS)  
+- [MASSBUS](https://gunkies.org/wiki/MASSBUS)  
 
 ### VAX/VMS v4.7 "Turnkey"
 
