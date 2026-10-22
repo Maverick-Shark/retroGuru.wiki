@@ -107,10 +107,16 @@ DS> RUN <diagnostic-name>/PASSES=1
 ### Simh
 * [Simh Simulator](https://www.9track.net/simh/)
 
-### Downlaods
+### Downloads
 
 * [RetroLIB](https://retrolib.info/)
 * [OS VMS](https://tenox.pdp-11.net/os/vms/)
+
+- [VAX SW (FTP)](ftp://ftp.informatik.uni-stuttgart.de/pub/cm/dec/vax/sw/) ** **magtapes** **  
+  VAX/VMS 5.3 is listed there as AQ-JP22E-BE and AQ-NH24B-BE  
+  VAX PASCAL V3.8 is listed there as BB-Z912M-BE  
+
+* [CD Image Archive](https://vaxhaven.com/CD_Image_Archive)  
 
 ### Terminal VT-100
 
