@@ -80,6 +80,8 @@ DS> START
 DS> SET FLAGS TRACE,QUICK
 DS> START
 ```
+### Hardware Documentation
+* [VAX Hardware Documentation (vaxhaven.com](https://www.vaxhaven.com/EK-)  
 
 ### VAX/VMS v4.7 "Turnkey"
 
