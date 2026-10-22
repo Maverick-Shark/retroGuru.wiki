@@ -82,10 +82,18 @@ DS> START
 ```
 ### Hardware Documentation
 * [VAX Hardware Documentation (vaxhaven.com](https://www.vaxhaven.com/EK-)  
+* [UNIBUS](https://gunkies.org/wiki/UNIBUS)  
+* [MASSBUS](https://gunkies.org/wiki/MASSBUS)  
  
 - [VAX DS - Diagnostic Supewrvisor](https://gunkies.org/wiki/VAX_Diagnostic_Supervisor)  
-- [UNIBUS](https://gunkies.org/wiki/UNIBUS)  
-- [MASSBUS](https://gunkies.org/wiki/MASSBUS)  
+```
+DS> LOAD EVSBA
+DS> START/SECTION=MANUAL
+
+DS> LOAD <diagnostic-name>
+DS> SHOW TESTS
+DS> RUN <diagnostic-name>/PASSES=1
+``` 
 
 ### VAX/VMS v4.7 "Turnkey"
 
