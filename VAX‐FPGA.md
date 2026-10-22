@@ -53,9 +53,12 @@ Input breakpoint: 000000001
 >FR00000000 1000
 >G
 ```
+
 ### Diagnostics
 
 * mmutest.bin, bench.bin (Load 0x1000, Start: Load Address)
+
+* fptest.bin (Load 0x1000, Start: Load Address)
 
 * evkaa_v8.0.exe (Load 0x0, Start 0x200)
 
