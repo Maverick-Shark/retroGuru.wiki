@@ -85,7 +85,7 @@ DS> START
 * [UNIBUS](https://gunkies.org/wiki/UNIBUS)  
 * [MASSBUS](https://gunkies.org/wiki/MASSBUS)  
  
-- [VAX DS - Diagnostic Supewrvisor](https://gunkies.org/wiki/VAX_Diagnostic_Supervisor)  
+- [VAX DS - Diagnostic Supervisor](https://gunkies.org/wiki/VAX_Diagnostic_Supervisor)  
 ```
 DS> LOAD EVSBA
 DS> START/SECTION=MANUAL
@@ -99,10 +99,15 @@ DS> RUN <diagnostic-name>/PASSES=1
 
 * [VAX/VMS v4.7 “Turnkey” Distribution](https://cmg.telegraphics.net/classiccmp/vms/vms_tk.html)
 
+### Install VMS 4.4 on an emulated VAX (simh)
+* [Running VMS 4.4 on an emulated VAX 11/780](https://write.as/nonspecialist/running-vms-4-4-on-an-emulated-vax-11-780)  
+
+NOTE: Select MS0: as DDCU  
+
 ### Install OpenVMS v7.1 on VAX simh (vax8600) ***
 
 * [Build VAX Simulator & Install OpenVMS](https://www.openvmshobby.com/vax-vms/openvms-on-vax-simh/)
-* [OpenVMS on VAx - simh (archive.org)](https://web.archive.org/web/20260622180117/https://www.openvmshobby.com/vax-vms/openvms-on-vax-simh/)
+* [OpenVMS on VAX - simh (archive.org)](https://web.archive.org/web/20260622180117/https://www.openvmshobby.com/vax-vms/openvms-on-vax-simh/)
 
 ### Simh
 * [Simh Simulator](https://www.9track.net/simh/)
