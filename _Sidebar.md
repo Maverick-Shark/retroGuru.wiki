@@ -231,7 +231,7 @@
 * [QL](https://github.com/rampa069/QL_MiSTer/tree/demistify)
 
 ## Chameleon96
-* [Chameleon96](https://github.com/Maverick-Shark/retroGuru/wiki/Chameleon969)
+* [Chameleon96](https://github.com/Maverick-Shark/retroGuru/wiki/Chameleon96)
 
 ## Tang Nano 20k
 * [BL616 µC](https://github.com/Maverick-Shark/retroGuru/wiki/Tang-Nano-20K-BL616)
