@@ -1,11 +1,11 @@
 
-## Cores
+### Cores
 * [@teiram GitHub](https://github.com/teiram)
 
-## Links
+### Links
 * [SoCFPGA-learning Chameleon96 by @somhi](https://github.com/SoCFPGA-learning/Chameleon96)
 
-## How To backup a2 partition and copy sfp file
+### How To backup a2 partition and copy sfp file
 
 ```
 # Identify partition 3 as 'a2' type
