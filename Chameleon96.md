@@ -1,5 +1,9 @@
 
-##
+## Cores
+* [@teiram GitHub](https://github.com/teiram)
+
+## Links
+* [SoCFPGA-learning Chameleon96 by @somhi](https://github.com/SoCFPGA-learning/Chameleon96)
 
 ## How To backup a2 partition and copy sfp file
 
