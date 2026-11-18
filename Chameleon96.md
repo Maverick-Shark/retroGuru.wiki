@@ -25,3 +25,25 @@ sudo cmp $A2 $BK && echo "backup OK"
 sudo dd if=/dev/zero of=$A2 bs=64k      # Will show "No space left on device" as expected
 sudo dd if=$SFP of=$A2 bs=64k conv=fsync && sync
 ```
+
+### Ports
+
+https://github.com/teiram
+
+https://github.com/shaeon/chameleon96-psram
+
+https://github.com/shaeon/TS2068_MiSTer  
+https://github.com/Kyp069/ts2068  
+
+https://github.com/aitorgomez-net/PCAT-286_MiSTer  
+https://github.com/MiSTer-devel/PCAT-286_MiSTer  
+https://github.com/zxtres/PCAT-286_ZXTres  
+https://misterfpga.org/viewtopic.php?p=117945&hilit=pcat#p117945  
+
+https://github.com/raparici/BigMig-Emu68A9  
+
+https://github.com/rampa069/MinimigAGA-MiST-TC64/tree/m68k-apollo  
+
+https://github.com/danifunker/DECAlphaStation200_MiSTer  
+
+https://github.com/meathax/Mistery  
