@@ -5,10 +5,14 @@
 ### Links
 * [SoCFPGA-learning Chameleon96 by @somhi](https://github.com/SoCFPGA-learning/Chameleon96)
 
-### Chameleon96 Workbench
+### Chameleon96 Workbench (WSL2)
 ```
-# WSL2
+sudo mkdir -p /ch96
+sudo mount --bind "/mnt/c/Warehouse/fpga/chameleon96" /ch96
+```  
+```
 export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+cd /ch96
 git clone Maverick-Shark/chameleon96-workbench
 cd chameleon96-workbench
 git clone https://gitlab.com/buildroot.org/buildroot.git
@@ -16,7 +20,6 @@ sudo build.sh
 ```
 
 ### How To backup a2 partition and copy sfp file
-
 ```
 # Identify partition 3 as 'a2' type
 lsblk -o NAME,SIZE,TYPE,PARTTYPE,FSTYPE,MOUNTPOINT
