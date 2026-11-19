@@ -31,6 +31,11 @@ RAM: FF8F
 ```
 A> stat dsk:
 ```
+```
+A>MBASIC
+Ok
+RUN "MYPROG.BAS"
+```
 
 ### Links
 
