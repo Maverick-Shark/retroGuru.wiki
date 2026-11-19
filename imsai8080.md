@@ -26,13 +26,16 @@ Nemon/80 3.06 by M.Eberhard
 RAM: FF8F
 >
 ```
+
+Luego cambias al PROMPT con CTRL+F1
+
 ### CP/M Commands
 
 ```
-A> stat dsk:
+A> STAR DSK:
 ```
 ```
-A>MBASIC
+A> MBASIC
 Ok
 RUN "MYPROG.BAS"
 ```
