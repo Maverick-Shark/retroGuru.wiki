@@ -95,6 +95,29 @@ DS> SHOW TESTS
 DS> RUN <diagnostic-name>/PASSES=1
 ``` 
 
+#### Mount DIAGS disk
+
+- Mount VAX_MINIMUM_DIAGS.dsk at RP07 Unit 0  
+- On the OSD, select:  
+    "RP07 Unit 0" -> VAX_MINIMUM_DIAGS.dsk  
+    "Boot Device" -> DBA0  
+    "Boot Flags"  -> 10 Diagnostics  
+    "VMB Memory Test" -> Off (fast load, no mem test)  
+    "Boot (VMB.EXE)" -> vmb.exe  
+- On the screen should display the R0–R5, SP and PC registers, the letter ‘G’ and, after a 5 seconds or more, the Diagnostic Supervisor banner and prompt ‘DS>’. Then put the following commands:
+```
+   ATTACH KA86 ABUS KA0 yes yes 0 0
+   ATTACH RH780 ABUS RH0 8 5
+   ATTACH RP07 RH0 DRA0
+   SET LOAD DRA0:[SYSMAINT]
+   SELECT KA0
+   LOAD EVKAE
+   START/TEST:1:2
+   START/TEST:4:11
+```
+
+**NOTE:** Now EVKAE cloads from disk, not from a memory image.
+
 ### VAX/VMS v4.7 "Turnkey"  
 
 * [VAX/VMS v4.7 “Turnkey” Distribution](https://cmg.telegraphics.net/classiccmp/vms/vms_tk.html)
