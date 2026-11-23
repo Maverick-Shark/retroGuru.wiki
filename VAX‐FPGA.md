@@ -104,7 +104,7 @@ DS> RUN <diagnostic-name>/PASSES=1
     "Boot Flags"  -> 10 Diagnostics  
     "VMB Memory Test" -> Off (fast load, no mem test)  
     "Boot (VMB.EXE)" -> vmb.exe  
-- On the screen should display the R0–R5, SP and PC registers, the letter ‘G’ and, after a 5 seconds or more, the Diagnostic Supervisor banner and prompt ‘DS>’. Then put the following commands:
+- On the screen should display the R0–R5, SP and PC registers, the letter ‘G’ and, after about 10 seconds, the Diagnostic Supervisor banner and prompt ‘DS>’. Then put the following commands:
 ```
    ATTACH KA86 ABUS KA0 yes yes 0 0
    ATTACH RH780 ABUS RH0 8 5
