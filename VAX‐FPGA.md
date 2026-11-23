@@ -116,7 +116,17 @@ DS> RUN <diagnostic-name>/PASSES=1
    START/TEST:4:11
 ```
 
-**NOTE:** Now EVKAE cloads from disk, not from a memory image.
+**NOTE:** Now EVKAE loads from disk, not from a memory image.
+
+```
+LOAD EVKAE
+START/TEST:1:2
+START/TEST:4:11
+LOAD EVKAB
+START
+LOAD EVKAC
+START
+```
 
 ### VAX/VMS v4.7 "Turnkey"  
 
