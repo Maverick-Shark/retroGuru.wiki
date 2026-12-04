@@ -150,9 +150,9 @@ OSD select:
 1. RP07 Unit 0 = 43bsd-rp07.dsk  
 2. Terminal = 7 bits  
 3. Load Address = 0x00010000, Start Address = Load address, Autostart = Yes  
-4. Load Program -> boot43.bin (multiuser). boot43_single.bin a(monouser boot) or boot43_ask.bin ask about the file (hp(0,0)vmunix) and root (hp0).
+4. Load Program -> boot43.bin (multiuser), boot43_single.bin (monouser) or boot43_ask.bin (ask about the file (hp(0,0)vmunix) and root (hp0)).
 5. User root no password.  
-To shutdown: /etc/halt (or shutdown -h now). It finishes with "halting (in tight loop); hit ^P HALT" (Ctrl+P)  
+To shutdown: /etc/halt (or shutdown -h now). It finishes with "halting (in tight loop); hit ^P HALT", then Ctrl+P.  
 
 ### Boot VAX/VMS 4.6
 
@@ -164,8 +164,8 @@ OSD select:
 5. Boot (VMB.EXE)  
 6. When finish boot, press Enter and put username SYSTEM and password VAXMISTER.  
 
-To shutodwn:             @SYS$SYSTEM:SHUTDOWN  
-To shot ethernet device: SHOW DEVICE XE and should show "XEA0: Online".  
+To shutdown:             @SYS$SYSTEM:SHUTDOWN  
+To show ethernet device: SHOW DEVICE XE and should show "XEA0: Online".  
 
 ### Simh
 
