@@ -24,6 +24,12 @@
    run "disc
 ```
 
+### Run Tapes
+
+1. Load CDT file from OSD  
+2. Type |TAPE  
+3.Type RUN"  
+
 ### CP/M
 
 * MicroPro WordStar v3.00 [boot]
