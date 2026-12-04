@@ -4,7 +4,10 @@
 - [MEGA65](https://github.com/MEGA65/mega65-core)
 - [Mega65 by @benitoss](https://github.com/benitoss/mega65-core)
 
-* [Yo_Me repo (naeloob)](https://github.com/naeloob?tab=repositories)
+* [MEGA65 for MiSTer by @shaeon](https://github.com/shaeon/MEGA65_MiSTer_ch96)
+* [MEGA65 for Chameleon96 by @shaeon](https://github.com/shaeon/MEGA65_MiSTer_ch96) 
+
+- [Yo_Me repo (naeloob)](https://github.com/naeloob?tab=repositories)
 
 
 ### ZXTress++ - Primer arranque
