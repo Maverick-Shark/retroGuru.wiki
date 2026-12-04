@@ -28,7 +28,7 @@
 
 1. Load CDT file from OSD  
 2. Type |TAPE  
-3.Type RUN"  
+3. Type RUN"  
 
 ### CP/M
 
