@@ -203,3 +203,96 @@ Tested on VAX and Alpha VMS 7.3 with VT420 terminal and in DecTerm Windows.
 ### VAX games (DECUS)
 
 * [VAX Games in PASCAL](https://github.com/mtklr/decus-vax-games)
+
+### VAXPAX Diagnostics
+
+* VAXBARN Folder  
+https://vaxbarn.com/pub/bits/digital/vax  
+
+VAXBARN DEC Field Service tapes:  
+
+1. Field Service Update Tape 44 – 1991 (9.9 MB)
+   [Download BB-FI20Y-YE](https://vaxbarn.com/pub/bits/digital/vax/bb-fi20y-ye_me176755_fld_svc_upd_tape_44_prt_1_2_1991.tap)  
+
+2. Field Service Update Tape 32 – Part 1 (1988, 13.7 MB)
+   [Download BB-FI20J-YE](https://vaxbarn.com/pub/bits/digital/vax/bb-fi20j-ye_me6676_fld_svc_upd_tape_32_prt_1_3_1988.tap)  
+
+3. Field Service Update Tape 32 – Part 3 (1988, 4.5 MB)
+   [Download BB-FJ56D-YE](https://vaxbarn.com/pub/bits/digital/vax/bb-fj56d-ye_me6677_fld_svc_upd_tape_32_prt_3_3_1988.tap)  
+
+4. Field Service Update Tape 32 – Part 2 (11.5 MB)
+   [Download BB-T988K-YE](https://vaxbarn.com/pub/bits/digital/vax/bb-t988k-ye_me6682_fld_svc_update_tape_32_2_3.tap)  
+
+## EDSAA v10.11
+* BB-T988K-YE - VAXPAX Field Service Update Tape 32 – Part 2 (1988)  
+EDSAA.EXE	10.11  
+```
+Property		Value  
+Version			10.11  
+Release date		21 March 1988  
+Size			162,816 bytes  
+Tape file sequence	360  
+Format			DECFILE11A  
+SHA-256			f67047b24093fd506b10a0538290b9a81097d3c9ff7addda459cd1cc39d18d17  
+```
+
+## EVKAA.EXE v10.4
+* BB-FI20J-YE – Field Service Update Tape 32, Part 1 (1988)  
+```
+Property		Value  
+Source			VAXPAX Tape 32, Part 1  
+Tape file sequence	273  
+Original file		EVKAA.EXE  
+File date field		1987, day 049  
+Extracted size		60,928 bytes  
+Internal version	10.4  
+```
+
+## EVKAA.EXE v11.1
+* BB-FI20Y-YE - Field Service Update Tape 44 (1991)  
+```
+Field			Extracted information  
+Volume label		VAXPAX  
+Tape			Field Service Update Tape 44  
+Archive date		1991  
+Filesystem		DECFILE11A  
+EVKAA file		EVKAA.EXE  
+VMS generation		;8  
+File date		3 January 1991  
+Description		VAX HARDCORE INST TEST  
+```
+EVKAA.EXE  
+VAX/VMS executable · 60 KB  
+```
+Extraction details  
+- Source: VAXPAX Field Service Update Tape 44  
+- File date: 3 January 1991  
+- Tape file sequence: 107  
+- Extracted size: 61,440 bytes  
+- SHA-256: 7da5a6b86966c6eb727b2260967a094a32c61060fb3325ed757ed7a26f181301  
+```
+
+* [HECnet] Looking for VAX 8600 Diagnostic Supervisor (EDSAA.EXE)  
+https://lists.dfupdate.se/hyperkitty/list/hecnet%40lists.dfupdate.se/message/WPSKOV5I6RMSIADYGPIQUS5Z5C5D4STT/
+
+* First new vax in ...30 years? :-) by @ragge
+https://mail-index.netbsd.org/port-vax/2021/07/03/msg003899.html
+```
+>FR00000000 200
+>G
+EVKAA V10.4 Hardcore Instruction Test
+
+Hit any key to continue
+EVKAA   V10.4 pass # 1(X) done!
+EVKAA   V10.4 pass # 19(X) done!
+EVKAA   V10.4 pass # 32(X) done!
+EVKAA   V10.4 pass # 4B(X) done!
+EVKAA   V10.4 pass # 64(X) done!
+EVKAA   V10.4 pass # 7D(X) done!
+EVKAA   V10.4 pass # 96(X) done!
+EVKAA   V10.4 pass # AF(X) done!
+EVKAA   V10.4 pass # C8(X) done!
+EVKAA   V10.4 pass # E1(X) done!^C
+Input breakpoint: 000000001
+>
+```
