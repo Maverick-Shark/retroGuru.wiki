@@ -129,6 +129,48 @@ LOAD EVKAC
 START
 ```
 
+#### Run EDSAA supervisor (vax8600)
+* edsaa_ds.bin (Load 0x0, Start 0x200)
+
+- Mount VAX_MINIMUM_DIAGS.dsk at RP07 Unit 0 following Mount DIAGS disk steps
+
+```
+DS> DIRECTORY
+DS> LOAD EVKAE
+DS> SET FLAGS TRACE
+DS> START
+```
+
+```
+DS> SHOW DEVICE
+_CSA0   console HUB     00000000    
+DS> SHOW MEMORY
+DS> EXIT
+```
+
+Other commands:  
+```
+1. EXIT  
+   In on-line mode, this command will execute a VMS $EXIT system  
+   service to terminate the VDS image. In standalone, it will do a  
+   HALT after re-initializing the machine (a console CONTINUE will  
+   return to VDS command mode, however).  
+2. SHOW BASE  
+   Displays the current base value. (as in "SET BASE").  
+3. SHOW DEFAULT  
+   Displays the current default radix and data size.  
+4. SHOW SECTIONS  
+   Lists the SECTION names supported by the current diagnostic. An  
+   error results if no diagnostic is loaded.  
+5. SHOW STATUS  
+   Prints the name, revision, current time, error count, section,  
+   pass count, test, subtest, and PC for a CNTRL/C'd diagnostic. If  
+   there is not a running diagnostic, an error is typed.  
+6. SHOW SUPPORT  
+   Prints the list of devices supported by the current diagnostic.  
+   An error results if no diagnostic is loaded.  
+```
+
 ### VAX/VMS v4.7 "Turnkey"  
 
 * [VAX/VMS v4.7 “Turnkey” Distribution](https://cmg.telegraphics.net/classiccmp/vms/vms_tk.html)
