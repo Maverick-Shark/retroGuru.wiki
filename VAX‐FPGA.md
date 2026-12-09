@@ -22,7 +22,8 @@
 - [New Vax - future directions](https://mail-index.netbsd.org/port-vax/2021/11/24/msg004077.html)
 - [Thoughts about IEEE floating point (-ish) on vax](https://mail-index.netbsd.org/port-vax/2026/06/13/msg005465.html)
 
-* [EVKAA.EXE (v8.0)](https://github.com/simh/simh/raw/master/VAX/tests/evkaa.exe)
+* [EVKAA.EXE v8.0 (@simh)](https://github.com/simh/simh/raw/master/VAX/tests/evkaa.exe)  
+* [EVKAA.EXE v10.4 (@ragge0 repo)](http://ludd.ltu.se/~ragge/diags/evkaa.exe)  
 ```
 >FR00000000 200
 >G
