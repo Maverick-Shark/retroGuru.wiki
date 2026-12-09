@@ -5,10 +5,13 @@
 - [VAX by @glennwest](https://github.com/glennswest/vax)
 - [Comet-trl - DEC VAX-11/750 CPU RTL Model by @peterbjornx](https://github.com/peterbjornx/comet-rtl  )
 
-* An Implementation of a Dual-Processor System on FPGA: [Nios-II](https://www.researchgate.net/figure/A-Typical-Nios-II-Processor-Block-Diagram-14_fig1_368572645)
+* [ DEC-VAX port to Arty-s7 by @ito5588](https://github.com/itoh5588/dec_vax)
+* [ branch fix-brv-wait](https://github.com/itoh5588/dec_vax/tree/fix-brv-wait)
 
-- [Simple VAX Kernel (SVK) by @javimunhoz](https://github.com/javimunhoz/vax-kernel/tree/master)  
-- [VAX virtual baremetal programming](http://javiermunhoz.com/blog/2013/09/10/vax-virtual-bare-metal-programming.html)  
+- An Implementation of a Dual-Processor System on FPGA: [Nios-II](https://www.researchgate.net/figure/A-Typical-Nios-II-Processor-Block-Diagram-14_fig1_368572645)
+
+* [Simple VAX Kernel (SVK) by @javimunhoz](https://github.com/javimunhoz/vax-kernel/tree/master)  
+* [VAX virtual baremetal programming](http://javiermunhoz.com/blog/2013/09/10/vax-virtual-bare-metal-programming.html)  
 
 ### Forums
 
