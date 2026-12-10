@@ -123,13 +123,13 @@ DS> RUN <diagnostic-name>/PASSES=1
 **NOTE:** Now EVKAE loads from disk, not from a memory image.
 
 ```
-LOAD EVKAE
-START/TEST:1:2
-START/TEST:4:11
-LOAD EVKAB
-START
-LOAD EVKAC
-START
+   LOAD EVKAE
+   START/TEST:1:2
+   START/TEST:4:11
+   LOAD EVKAB
+   START
+   LOAD EVKAC
+   START
 ```
 
 #### Run EDSAA supervisor (vax8600)
@@ -137,7 +137,7 @@ START
 
 - Mount VAX_MINIMUM_DIAGS.dsk at RP07 Unit 0 and attach it:
 ```
- ATTACH KA86 ABUS KA0 yes yes 0 0
+   ATTACH KA86 ABUS KA0 yes yes 0 0
    ATTACH RH780 ABUS RH0 8 5
    ATTACH RP07 RH0 DRA0
    SET LOAD DRA0:[SYSMAINT]
