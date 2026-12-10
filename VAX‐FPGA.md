@@ -133,9 +133,16 @@ START
 ```
 
 #### Run EDSAA supervisor (vax8600)
-* edsaa_ds.bin (Load 0x0, Start 0x200)
+* edsaa_ds.bin (Load Address 0x0, Start Address 0x200 and Autostart Yes)  
 
-- Mount VAX_MINIMUM_DIAGS.dsk at RP07 Unit 0 following Mount DIAGS disk steps
+- Mount VAX_MINIMUM_DIAGS.dsk at RP07 Unit 0 and attach it:
+```
+ ATTACH KA86 ABUS KA0 yes yes 0 0
+   ATTACH RH780 ABUS RH0 8 5
+   ATTACH RP07 RH0 DRA0
+   SET LOAD DRA0:[SYSMAINT]
+   SELECT KA0
+```
 
 ```
 DS> DIRECTORY
@@ -143,7 +150,9 @@ DS> LOAD EVKAE
 DS> SET FLAGS TRACE
 DS> START
 ```
-
+```
+DS> SET FLAGS QUICK
+```
 ```
 DS> SHOW DEVICE
 _CSA0   console HUB     00000000    
