@@ -14,7 +14,6 @@
 
 If the Mega-Cart is used, then managing the RAM expansion configuration is done in its menu.
 
-
 ## ROM
 
 * A VIC20.ROM file is mandatory at the root of the SD Card.
@@ -48,6 +47,31 @@ If the Mega-Cart is used, then managing the RAM expansion configuration is done 
 * F10 - Reset
 * RShift + F10 - Reset with cart unload
 * F11 - Restore
+
+## How To play games
+
+**NOTE:** `Left Ctrl` + `Left Alt` + `Right Alt` will reboot the VIC-20.  
+
+* .PRG files (program files that will just be directly injected into memory)  
+```
+Select/load via OSD 
+Type RUN from BASIC to execute 
+```
+*.TAP files (cassette tapes)  
+```
+From BASIC type LOAD 
+Select the .TAP file to load from the OSD 
+```
+* .DSK files (disk images)  
+```
+Select .DSK file from the OSD  
+From BASIC type LOAD “*”,8,1 
+```
+*.CRT/CTx files (cartridges)  
+```
+Select .CRT file from the OSD 
+Then, press CTRL+F11
+```
 
 ## Games
 
