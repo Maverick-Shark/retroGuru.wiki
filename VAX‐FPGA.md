@@ -196,26 +196,26 @@ DS> SHOW DEVICE
 ```
 SHOW DEVICE must return (RH0 and DW0 hanging from _SI0):  
 ```
-  _CSA0   console HUB     00000000
-  _KA0    KA86    HUB     00000000  G-floating instructions=Yes ...
-  _SI0    SBIA    HUB     60080000
-  _RH0    RH780   _SI0    60010000  TR=8. BR=5.
-  _DRA0   RP07    _RH0    60010400
-  _DW0    DW780   _SI0    60006000  TR=3. BR=4.
+_CSA0   console HUB     00000000
+_KA0    KA86    HUB     00000000  G-floating instructions=Yes ...
+_SI0    SBIA    HUB     60080000
+_RH0    RH780   _SI0    60010000  TR=8. BR=5.
+_DRA0   RP07    _RH0    60010400
+_DW0    DW780   _SI0    60006000  TR=3. BR=4.
 ```
 And then:  
 ```
-  DS> SELECT KA0
-  DS> SELECT SI0
-  DS> LOAD EDKAX
-  DS> START/TEST:16:16   -> "Testing: _KA0 _SI0" and "0 errors detected"
+DS> SELECT KA0
+DS> SELECT SI0
+DS> LOAD EDKAX
+DS> START/TEST:16:16   -> "Testing: _KA0 _SI0" and "0 errors detected"
 ```
 ```
 DS> SELECT ALL
 DS> LOAD EDCLA
-DS> START                -> "Testing: _RH0 _DW0" and "0 errors detected"
-                            (If you use SET FLAGS TRACE before START,
-                            you'll see the 8 tests for each adapter)
+DS> START              -> "Testing: _RH0 _DW0" and "0 errors detected"
+                          (If you use SET FLAGS TRACE before START,
+                          you'll see the 8 tests for each adapter)
 ```
 
 ### VAX/VMS v4.7 "Turnkey"  
