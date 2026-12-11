@@ -57,7 +57,7 @@ If the Mega-Cart is used, then managing the RAM expansion configuration is done 
 Select/load via OSD 
 Type RUN from BASIC to execute 
 ```
-*.TAP files (cassette tapes)  
+* .TAP files (cassette tapes)  
 ```
 From BASIC type LOAD 
 Select the .TAP file to load from the OSD 
@@ -67,7 +67,7 @@ Select the .TAP file to load from the OSD
 Select .DSK file from the OSD  
 From BASIC type LOAD “*”,8,1 
 ```
-*.CRT/CTx files (cartridges)  
+* .CRT/CTx files (cartridges)  
 ```
 Select .CRT file from the OSD 
 Then, press CTRL+F11
