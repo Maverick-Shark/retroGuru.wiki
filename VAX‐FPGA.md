@@ -257,6 +257,58 @@ OSD select:
 To shutdown:             @SYS$SYSTEM:SHUTDOWN  
 To show ethernet device: SHOW DEVICE XE and should show "XEA0: Online".  
 
+#### VMS V4.6 with CSA1
+
+- Mount vms46-rp07.dsk at RP07 Unit 0  
+- Mount conspack.dsk (Console Pack) at Console RL02 (CSA1)  
+- Console RL02 Write Protect = On  
+- Boot VMS: Boot Device DBA0, Boot Flags 0 with user SYSTEM.
+- And write:
+ ```
+   $ RUN SYS$SYSTEM:SYSGEN
+   SYSGEN> CONNECT CONSOLE
+   SYSGEN> EXIT
+   $ SHOW DEVICE CSA1:
+   $ MOUNT/FOREIGN CSA1:
+   $ EXCHANGE DIRECTORY CSA1:
+   $ EXCHANGE COPY CSA1:NOTICE.TXT NOTICE.TXT
+   $ TYPE NOTICE.TXT
+   $ DISMOUNT CSA1:
+```
+
+SHOW DEVICE shows CSA1.  
+DIRECTORY lists 503 files (SWAP.SYS, RT11FB.SYS, DL.SYS, ... EVRMC.HLP).  
+TYPE shows the pack ("VAX 8600/8650 CNSL/DIAG RL02 BC-FI18J-DE V9.0").  
+
+NOTE: If EXCHANGE shows a format error, try "EXCHANGE DIRECTORY/VOLUME_FORMAT=RT11 CSA1:".  
+
+#### Backup
+
+- Copy rl02_blank.dsk to the SD as rl02_kit.dsk.  
+- Boot VMS V4.6 with CSA1:  
+- DISMOUNT CSA1: if conspack.dsk was mounted.  
+- Mount rl02_kit.dsk at "Console RL02 (CSA1)".  
+- Select Console RL02 Write Protect = Off.  
+- Write:
+ ```
+   $ @SYS$UPDATE:STABACKIT CSA1:
+ ```
+ 
+STABACKIT do CONNECT CONSOLE by itself and it knows RL02 from 8600 ("large console devices (e.g. the RL02 on the VAX8600)".  
+Then ask Yes to the proposed questions, it will start the volume and will make the backup (standalone).  
+When finish, mount conspack.dsk (Console Pack) again (it will mount as /NOWRITE).  
+- Shutdown @SYS$SYSTEM:SHUTDOWN (or Ctrl+P).  
+- Mount rl02_kit.dsk at Console RL02 (CSA1).  
+- Select Boot Device = CSA1.  
+- Select Boot Flags = 0.  
+- Select VMB Memory Test = Off
+- And boot with Boot (vmb.exe).  
+- VMB shows "Please remove the volume "..." from the console device" and  
+   "Insert the first standalone system volume and enter "YES" when ready:".  
+- If rl02_kit.dsk is mounted write: YES.  
+- Expected will be: "Resuming load operation on volume ..." and
+- Booting: Standalone BACKUP de VMS V4.6 (VMS banner with the date/time and BACKUP "$" prompt).
+
 ### Simh
 
 * [Simh Simulator](https://www.9track.net/simh/)
